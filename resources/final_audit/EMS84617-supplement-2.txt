@@ -1,0 +1,117 @@
+Supplementary discussion 
+Our study identified substantially rarer neuronal correlates of choice than previous studies. What differences might account for this discrepancy in observations? For previous studies that used go/nogo tasks, our results suggest an explanation: many neurons have non-specific action correlates, which in go/nogo tasks may be misidentified as being choice selective. Previous studies that used two-alternative tasks generally detected fewer choice-selective neurons than in go/nogo tasks, but still in some cases more than we found, e.g. (Celebrini and Newsome, 1994; Nienborg and Cumming, 2009; Li et al., 2015). We suggest that two differences likely account for this discrepancy: 1) Many previous studies selected neurons for analysis on the basis of pre- determined response properties, a process that likely enriched samples for neurons with sought- after properties; here, we included all neurons detected by spike sorting. 2) Many previous tasks had an extended delay period during which subjects may hold their choice in memory or develop a motor plan. In such studies, the choice-related information has indeed been observed to increase over the course of this period or to be larger late in the period (Nienborg and Cumming, 2009; Sachidhanandam et al., 2013; Li et al., 2015). To choose just one classic example, Celebrini and Newsome (1994) reported 52% of MST neurons had significant choice probability in a motion discrimination task, and their study exhibited both of these differences to ours. 
+The regions our study identifies in visual processing and choice include previously identified structures, such as visual and frontal cortex, basal ganglia, and superior colliculus, but also includes unexpected regions such as the Midbrain Reticular Nucleus (previously implicated in locomotion (Lee et al., 2014; Roseberry et al., 2016)) and Zona Incerta (previously implicated in food/fluid intake (Tonelli and Chiaraviglio, 1993, 1995) or sensory gating (Bartho et al., 2002; Trageser et al., 2006)). The strongly lateralized responses we found in multiple midbrain structures match previous reports of involvement of superior colliculus in multiple types of lateralized behaviors including saccades, locomotion, and directed licking (Mays and Sparks, 1980; Hikosaka et al., 2000; Felsen and Mainen, 2008; Duan et al., 2019). We hypothesize that the other midbrain structures we found to have lateralized firing in this task may be similarly involved in other lateralized behaviors. Also of note, a study that analyzed different types of frontal cortical pyramidal cells in a left/right licking task showed that IT cells (the most numerous type, which project only to cortex and striatum) equally encoded either contra- or ipsilateral choices, while amongst PT neurons (a less numerous type that also project unilaterally to midbrain), a majority (~ 60%) showed a preference for contralateral choices (Li et al., 2015). It is therefore possible that these cells play an important role in linking cortical and midbrain circuits with choice correlates. 
+The fact that activity builds up nonspecifically across the brain prior to action has two possible interpretations. In the first, this buildup reflects corollary discharge, resulting from a choice taken in a more focal circuit, but does not play a causal role in generating behavior. For example, global pre-movement modulation might reflect the activity of diffuse and nonspecific neuromodulatory or glutamatergic systems, which can show activity beginning hundreds of ms prior to initiation of voluntary movements (Clayton et al., 2004; Fuhrmann et al., 2015). The second possible interpretation is that choice-independent but action-related global activity does causally contribute to the decision to act, even if the decision on which specific action to perform is made by a smaller circuit. This second hypothesis would constitute a departure from the standard view that decisions on whether or not to act, and on which action to take, are made by the same circuits. The second interpretation is not inconsistent with the results of the current study. However, other work using optogenetic inactivation (Zatka-Haas et al., 2018) suggests that at least in dorsal cortex, the regions whose inactivation impacts task performance are largely the same ones we identified here as having activity that encodes left/right visual and choice signals. 
+The fact that midbrain neurons show exclusive contralateral selectivity, and frequently suppression by ipsilateral movements, suggests a that inter-hemispheric competition between these regions might play a key role in leading to a single choice outcome. This hypothesis would be consistent with proposed roles for SC in other decision-making tasks in rats (Felsen and Mainen, 2012; Duan et al., 2015), primates (Hikosaka et al., 2000; Horwitz et al., 2004), and fish (Fernandes et al., 2019). Such competition might arise from inhibitory circuitry within the SC (Knudsen, 2018), from inhibitory projections from SNr to SC (Hikosaka and Wurtz, 1983), or from other nuclei such as ZI, which exhibits strong cross-hemispheric connectivity (Power and Mitrofanis, 2001). Our results suggest these midbrain structures are involved in action selection rather than motor execution: their near-exclusive firing for contralateral choices (executed with both forelimbs) suggests a representation of the choice, rather than muscular contractions. Nevertheless, our results argue against the midbrain choice network as operating at the end of a feedforward pathway: choice encoding emerged simultaneously in forebrain, although with primarily non-competitive encoding. A parsimonious explanation of these results is thus that midbrain mediates a competition between wider recurrent circuits in each hemisphere (Extended Data Fig. 23a). 
+The hypothesis that choices are made by recurrent, self-exciting cell assemblies coupled by inter- network inhibition has been studied in computational models (Lo and Wang, 2006; Wang, 2008). In these models, each assembly generates all-or-none responses when its input exceeds a threshold, and mutual inhibition allows the assembly receiving more input to suppress the other. Engagement in the task correlated with a boost in pre-stimulus activity in these same structures, suggesting that engagement is accompanied by tonic input specifically to these networks. This boost in pre-stimulus activity input could come from dopamine or other neuromodulator systems (Palmiter, 2008), and might reflect either an activation of these networks specific to the current task, or a general increase in arousal. We hypothesize that only with this tonic input are sensory inputs sufficient to bring the network past threshold, explaining how sensory stimuli trigger movements only when subjects are engaged in the task (Extended Data Fig. 23b-d). 
+Bartho P, Freund TF, Acsády L (2002) Selective GABAergic innervation of thalamic nuclei from zona incerta. Eur J Neurosci 16:999–1014. 
+Celebrini S, Newsome WT (1994) Neuronal and psychophysical sensitivity to motion signals in extrastriate area MST of the macaque monkey. J Neurosci 14:4109–4124. 
+Clayton EC, Rajkowski J, Cohen JD, Aston-Jones G (2004) Phasic activation of monkey locus ceruleus neurons by simple decisions in a forced-choice task. J Neurosci 24:9914–9920. 
+Duan CA, Erlich JC, Brody CD (2015) Requirement of Prefrontal and Midbrain Regions for Rapid Executive Control of Behavior in the Rat. Neuron 86:1491–1503 
+Duan CA, Pan Y, Ma G, Zhou T, Zhang S, Xu N (2019) A cortico-collicular pathway for motor planning in a memory-dependent perceptual decision task. bioRxiv:709170. 
+Felsen G, Mainen ZF (2008) Neural Substrates of Sensory-Guided Locomotor Decisions in the Rat Superior Colliculus. Neuron 60:137–148 
+Felsen G, Mainen ZF (2012) Midbrain contributions to sensorimotor decision making. J Neurophysiol 108:135–147 
+Fernandes AM, Larsch J, Donovan JC, Helmbrecht TO, Mearns D, Kölsch Y, Dal Maschio M, Baier H (2019) Neuronal circuitry for stimulus selection in the visual system. bioRxiv:598383 
+Fuhrmann F, Justus D, Sosulina L, Kaneko H, Beutel T, Friedrichs D, Schoch S, Schwarz MK, Fuhrmann M, Remy S (2015) Locomotion, theta oscillations, and the speed-correlated firing of hippocampal neurons are controlled by a medial septal glutamatergic circuit. Neuron 86:1253–1264. 
+Hikosaka O, Takikawa Y, Kawagoe R (2000) Role of the basal ganglia in the control of purposive saccadic eye movements. Physiol Rev 80:953–978 
+Hikosaka O, Wurtz RH (1983) Visual and oculomotor functions of monkey substantia nigra pars reticulata. I. Relation of Visual and Auditory Responses to Saccades. J Neurophysiol 49:1230 
+Horwitz GD, Batista AP, Newsome WT (2004) Representation of an Abstract Perceptual Decision in Macaque Superior Colliculus. J Neurophysiol 91:2281–2296 
+Knudsen EI (2018) Neural Circuits That Mediate Selective Attention: A Comparative Perspective. Trends Neurosci 41:789–805 
+Lee AM, Hoy JL, Bonci A, Wilbrecht L, Stryker MP, Niell CM (2014) Identification of a brainstem circuit regulating visual cortical state in parallel with locomotion. Neuron 83:455–466 
+Li N, Chen TW, Guo Z, Gerfen CR, Svoboda K (2015) A motor cortex circuit for motor planning and movement. Nature 519:51–56 
+Lo CC, Wang XJ (2006) Cortico-basal ganglia circuit mechanism for a decision threshold in reaction time tasks. Nat Neurosci 9:956–963. 
+Mays LE, Sparks DL (1980) Dissociation of visual and saccade-related responses in superior colliculus neurons. J Neurophysiol 43:207–232. 
+Nienborg H, Cumming BG (2009) Decision-related activity in sensory neurons reflects more than a neuron’s causal effect. Nature 459:89 
+Palmiter RD (2008) Dopamine signaling in the dorsal striatum is essential for motivated behaviors: Lessons from dopamine-deficient mice. Ann N Y Acad Sci 1129:35–46. 
+Power BD, Mitrofanis J (2001) Zona incerta: substrate for contralateral interconnectivity in the thalamus of rats. J Comp Neurol 436:52–63. 
+Roseberry TK, Lee AM, Lalive AL, Wilbrecht L, Bonci A, Kreitzer AC (2016) Cell-Type-Specific Control of Brainstem Locomotor Circuits by Basal Ganglia. Cell 164:526–537 
+Sachidhanandam S, Sreenivasan V, Kyriakatos A, Kremer Y, Petersen CCH (2013) Membrane potential correlates of sensory perception in mouse barrel cortex. Nat Neurosci 16:1671–1677 
+Tonelli L, Chiaraviglio E (1993) Enhancement of water intake in rats after lidocaine injection in the zona incerta. Brain Res Bull 31:1–5. 
+Tonelli L, Chiaraviglio E (1995) Dopaminergic neurons in the zona incerta modulates ingestive behavior in rats. Physiol Behav 58:725–729. 
+Trageser JC, Burke KA, Masri R, Li Y, Sellers L, Keller A (2006) State-Dependent Gating of Sensory Inputs by Zona Incerta. J Neurophysiol 96:1456–1463 
+Wang X-J (2008) Decision Making in Recurrent Neuronal Circuits. Neuron 60:215–234 
+Zatka-Haas P, Steinmetz NA, Carandini M, Harris KD (2018) Distinct contributions of mouse cortical areas to visual discrimination. bioRxiv:501627. 
+
+
+
+
+Supplementary Table 1 | Subjects included in the study.
+
+
+
+
+Supplementary Table 2 | Recording sessions.
+
+
+
+
+Supplementary Table 3 | Simultaneously recorded areas. Each entry of this symmetric table gives the number of simultaneous recordings between each pair of areas in the dataset.
+
+
+
+
+Supplementary Figure 1 | Statistical tests to measure responsiveness in different task windows. a, Summary of all tests, superimposed on task timeline. Each row represents a different test; colored intervals represent periods over which firing rates were estimated, with test details to the right. b, Bar charts showing fraction of neurons in each region significant according to each test. The dark part of each bar represents neurons of significantly decreasing rate (i.e. higher baseline rate or, for ‘Pre-movement Left vs Right’, higher rates prior to Left Choices). The black bar represents the fraction of neurons for which at least one of the tests is significant (grey segment of this bar represents neurons of significantly decreasing rate).
+
+
+
+
+Supplementary Figure 2 | Statistically responsive neurons by firing rate and waveform amplitude. a, Summary of all tests, superimposed on task timeline. Each row represents a different test; colored intervals represent periods over which firing rates were estimated, see Supplementary Figure 1a for further details. b-g, scatter plots with one point per cell, showing mean pre-stimulus baseline firing rate (x-axis) and mean spike waveform amplitude (y-axis), color coded according to whether that cell showed significance in each test. Significant cells tend to have higher baseline firing rates (d’=0.350.04), while differences in spike amplitude are much smaller (d’=0.100.02).
+
+
+Supplementary Figure 3 | Engagement Index differs between Go and Miss trials even for otherwise non-responsive neurons. a, The difference in Engagement Index between Go and Miss trials (matched for stimulus contrast), for all neurons (left), task-responsive neurons (middle, i.e. those significantly modulated between stimulus onset and movement onset, and included in other analyses), and task-non-responsive neurons (right). All neurons show a significant difference in Engagement Index between Go and Miss trials (p-values inset). Figure conventions as in Fig 5f. b, The z-scored Engagement Index computed from each set of neurons significantly predicts P(Go) beyond other factors. Figure conventions as in Extended Data Figure 9l). 
+
+
+
+
+Supplementary Figure 4 | Hypothetical circuit organization and dynamics. a, Visual activity first arises in in SCs, visual thalamic nuclei and visual cortex, then propagates to a choice network containing frontal cortex, basal ganglia, and midbrain circuits. Arrowheads represent excitatory connections, and circles represent hypothetical inhibition. Arrow color represents time of activity during the task. Red outlines represent areas with pre-stimulus activity boosted during the task. b-d, A cartoon dynamical model of decision initiation (cf. Wong & Wang, J. Neurosci., 2006). X- and y-axes represent activity in right and left decision networks. The three panels represent dynamical trajectories in the passive condition, task condition on NoGo-biased trials, and task condition on movement-biased trials, characterized by progressively higher baseline activity in both decision networks. Stimulus onset increases activity in the two decision networks according to its contrast in the corresponding side. In the passive condition (b), baseline activity is so low that activity cannot cross threshold even for high-contrast stimuli. In the NoGo-biased task condition (c), high-contrast stimuli are sufficient to bring one decision network to threshold, which then suppresses activity in the other, but low contrast stimuli do not cause either network to cross threshold. In the movement-biased task condition (d), even low-contrast stimuli are sufficient to bring one or other decision network to threshold. 
+Subject ID | Sex | Genotype
+Cori | F | tetO-G6s x CaMK-tTA
+Forssmann | M | C57BL/6J
+Hench | M | tetO-G6s x CaMK-tTA
+Lederberg | F | Vglut1-IRES2-Cre-D
+Moniz | M | RCL-GCaMP6f x VGlut-Cre
+Muller | F | RCL-GCaMP6f x VGlut-Cre
+Radnitz | F | Snap25-GCaMP6s
+Richards | M | C57BL/6J
+Tatum | F | Vglut1-IRES2-Cre-D
+Theiler | F | RCL-GCaMP6f x VGlut-Cre
+Subject ID | Recording date | Subject age (weeks) | Areas recorded
+Cori | 2016-12-14 | 11 | ACA, CA3, DG, LS, MOs, SUB, VISp
+Cori | 2016-12-17 | 12 | CA1, POST, VISl, VISpm
+Cori | 2016-12-18 | 12 | CA1, DG, LP, MG, MRN, POST, VISam, VISp
+Radnitz | 2017-01-08 | 20 | ACA, ILA, MOs, MRN, OLF, PL, RSP, SCm, SCs, VISp
+Radnitz | 2017-01-09 | 20 | MOs, MRN, SCm, VISp
+Radnitz | 2017-01-10 | 20 | ACA, ACB, CA1, DG, LD, LP, MOs, PL, PO, VISam
+Radnitz | 2017-01-11 | 20 | APN, CA1, DG, LP, MRN, POL, RSP, SCm, SCs, VISpm
+Radnitz | 2017-01-12 | 20 | CP, MOp, SSp
+Muller | 2017-01-07 | 17 | ACA, ACB, MOs, MRN, OLF, PL, RSP, SCs, VISp
+Muller | 2017-01-08 | 17 | CA1, DG, LP, MOs, PO, VISam
+Muller | 2017-01-09 | 17 | CA1, MRN, RSP, SCm, SCs, VISpm, VISrl
+Moniz | 2017-05-15 | 30 | APN, CA1, DG, LP, POL, SUB, VISam, VISpm
+Moniz | 2017-05-16 | 30 | CA1, DG, LGd, LP, MG, SUB, VISa, VISp
+Moniz | 2017-05-18 | 30 | LD, MOp, SSp
+Hench | 2017-06-15 | 31 | CA1, CA3, DG, ILA, LD, LP, LS, MOs, OLF, PL, PO, SUB, VISa, VISp
+Hench | 2017-06-16 | 32 | CA1, CA3, LD, LS, OLF, ORB, PL, VISam, VISl, VPL
+Hench | 2017-06-17 | 32 | CA1, DG, GPe, MRN, POL, POST, SCm, SCs, VISl, VISp, VISrl
+Hench | 2017-06-18 | 32 | CP, LS, MOp
+Theiler | 2017-10-11 | 46 | ACA, CA1, DG, ILA, LP, MOs, PL, SUB, VISam, VISp
+Richards | 2017-10-29 | 26 | ACA, CA1, DG, LP, LS, MD, MOs, PO, RSP, SUB, VISa, VPM
+Richards | 2017-10-30 | 26 | CA3, MOs, OLF, ORB, POST, SCm, SNr
+Richards | 2017-10-31 | 26 | MOs, MRN, OLF, ORB, PAG, RSP, SCm, SCs
+Richards | 2017-11-01 | 26 | CA1, CA3, CP, LGd, SNr, VPM, ZI
+Richards | 2017-11-02 | 26 | LP, OLF, PO, RT
+Forssmann | 2017-11-01 | 26 | ACA, CA1, DG, LGd, LS, MOs, SUB, VISa, VISp, VPL
+Forssmann | 2017-11-02 | 26 | ACA, CA1, DG, MOs, OLF, ORB, PL, SUB, VISa
+Forssmann | 2017-11-04 | 27 | CA1, SSp
+Forssmann | 2017-11-05 | 27 | CA3, CP, LD, OLF, SSp, VPL
+Lederberg | 2017-12-05 | 15 | ACA, CA1, DG, LGd, MD, MOs, PL, SUB, VISam, VISp
+Lederberg | 2017-12-06 | 15 | ACA, CA1, DG, LGd, MOs, MRN, PL, SCm, SCs, VISam, ZI
+Lederberg | 2017-12-07 | 15 | CA1, MOs, MRN, ORB, PAG, RSP, SCm, SCs, VISp
+Lederberg | 2017-12-08 | 15 | BLA, CA3, GPe, LGd, VPM, ZI
+Lederberg | 2017-12-09 | 15 | CA3, LGd, SSp
+Lederberg | 2017-12-10 | 15 | LD, RT, VPL, VPM
+Lederberg | 2017-12-11 | 15 | ACB, CA3, CP, LGd, SNr, ZI
+Tatum | 2017-12-06 | 15 | ACA, CA1, DG, LGd, LP, LS, MD, MOs, RSP, VISam
+Tatum | 2017-12-07 | 15 | MOs, MRN, PL, SCm, SCs, VISam
+Tatum | 2017-12-08 | 15 | MOs, ORB, PAG, RSP, SCm, SCs, VISam
+Tatum | 2017-12-09 | 15 | BLA, CA3, GPe, LGd, SNr

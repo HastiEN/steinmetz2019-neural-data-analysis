@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "mode_receipts": {
+    "Review": {
+      "status": "passed",
+      "stages": 5
+    },
+    "Validate": {
+      "status": "passed",
+      "stages": 11
+    },
+    "Resume": {
+      "status": "passed",
+      "stages": 37
+    },
+    "Rebuild": {
+      "status": "passed",
+      "stages": 37
+    }
+  },
+  "full_rebuild_executed": true,
+  "resume_verified_cache_hits": {
+    "full": 39,
+    "exclude": 156,
+    "nested": 156,
+    "kernels": 39
+  },
+  "native_files_compared": 390,
+  "native_max_abs_error": 0.0,
+  "scientific_assets_compared": 96,
+  "regenerated_assets_byte_identical": 88,
+  "numeric_max_abs_error": 0.0,
+  "canonical_delivered_scientific_assets_preserved": 96,
+  "raw_arrays_verified_after_fresh_archive_extraction": 936,
+  "actual_runtime": "Windows, Python 3.13.9 with pinned packages, MATLAB 24.2.0.2712019 (R2024b), pinned glmnet Windows MEX",
+  "scope_note": "Clean scratch pipeline completed before the final cache-hit dispatch improvement. The final controller was then exercised on real missing-output recovery, verified cache hits and the Rebuild zero-work guard. A second entire 39-session scratch pass after that controller-only change was not repeated.",
+  "not_executed": [
+    "new 8.86-GB network transfer",
+    "positive full dependency installation in another clean environment",
+    "second computer/OS",
+    "paper-wide false-positive calibration",
+    "original nested ANOVA"
+  ]
+}

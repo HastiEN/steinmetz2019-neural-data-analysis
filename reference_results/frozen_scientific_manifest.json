@@ -1,0 +1,386 @@
+{
+  "data/processed/final_audit/full_model_results.csv": {
+    "bytes": 2446609,
+    "sha256": "c854fb6c47cc66ea7892c02dbaa3fd59955b3dab131ddb956dfa2ccf721f2926"
+  },
+  "figures/final_audit/baseline_mouse_means.csv": {
+    "bytes": 348304,
+    "sha256": "84fe7bfc3760ce49e31af7ac71717f215be5a5a0da8f3f180f32e5de7889768a"
+  },
+  "figures/final_audit/baseline_neurons_joint_CA1.csv": {
+    "bytes": 684253,
+    "sha256": "7a130323d808a93028c9d56f699d216d894f6db67627dda9378a9d624d6b28d2"
+  },
+  "figures/final_audit/baseline_neurons_joint_CP.csv": {
+    "bytes": 428345,
+    "sha256": "e0ceb17381bf96e681b3dd9eb30c526dd833b9f1b360302dc3219ce24f4fa0e1"
+  },
+  "figures/final_audit/baseline_neurons_joint_GPe.csv": {
+    "bytes": 217897,
+    "sha256": "c6786d44e1b6d83179ae4a692607fcf7f9323b052d466b36c8fb3a48cd1b406b"
+  },
+  "figures/final_audit/baseline_neurons_joint_LGd.csv": {
+    "bytes": 483675,
+    "sha256": "c7793e16ba926eaa647ca9ce91940faeef35400a8082c6c3b4757a9d9b37450e"
+  },
+  "figures/final_audit/baseline_neurons_joint_LP.csv": {
+    "bytes": 394012,
+    "sha256": "65b47d4d56a09221c8951bdb1e5890b11d1f69c194c3098c51275d3b6817d299"
+  },
+  "figures/final_audit/baseline_neurons_joint_MOs.csv": {
+    "bytes": 772900,
+    "sha256": "16d258c6c59dcae9b0a0d9ae4599da351c357d7b16ba9eca0f407c79d5c2e536"
+  },
+  "figures/final_audit/baseline_neurons_joint_MRN.csv": {
+    "bytes": 545492,
+    "sha256": "e25e195764de79455361f2614def607c856872506c3b22e90af1e23eaaca54a5"
+  },
+  "figures/final_audit/baseline_neurons_joint_SCm.csv": {
+    "bytes": 520115,
+    "sha256": "857a177336fc5350bdb732cc7da0500f185affb2a6cad5448fe7f38f00ebfb96"
+  },
+  "figures/final_audit/baseline_neurons_joint_SUB.csv": {
+    "bytes": 552632,
+    "sha256": "bbbe36522c4e82b65f4e6fe8b6fd20dd63f05c8df1236da36f1ea3c605ae8b6e"
+  },
+  "figures/final_audit/baseline_neurons_joint_VISa.csv": {
+    "bytes": 273432,
+    "sha256": "8c875626e35ca18b5bb372537a0163c196bb590df532b78e5f0761b77d425836"
+  },
+  "figures/final_audit/baseline_neurons_joint_VISp.csv": {
+    "bytes": 774676,
+    "sha256": "148193424748640b0976d9754d671fff8b1af2b83142e5fc1d3552f31f7b4b7f"
+  },
+  "figures/final_audit/baseline_neurons_joint_VISpm.csv": {
+    "bytes": 352806,
+    "sha256": "8f691835a07b28c54a25747e0dc3e57ae4f82adf9d8d4d2304079357dc2b4db5"
+  },
+  "figures/final_audit/baseline_neurons_joint_ZI.csv": {
+    "bytes": 111296,
+    "sha256": "ad42339beb1fef4b9161a7d3968e012681f33cae8a732a32198777121c1591b0"
+  },
+  "figures/final_audit/baseline_neurons_primary_CA1.csv": {
+    "bytes": 757082,
+    "sha256": "17c5a0430d402e9c50005ea2efb89f56e718c4607541c63dcc4af712020423ac"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_CA1.csv": {
+    "bytes": 801519,
+    "sha256": "c241a9e93d38571de0ce67759009ddf5e69335bf13191fc46c26f7f54412a945"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_CP.csv": {
+    "bytes": 500275,
+    "sha256": "768a4b2f673b06cbf05613abb3d0fda880229e4f4c3066b0ea92e88fcee60bf6"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_GPe.csv": {
+    "bytes": 248367,
+    "sha256": "d65178141dd065d0502ad9fc964259fff9414a0e96e1e910dcfaf9a608c14447"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_LGd.csv": {
+    "bytes": 554569,
+    "sha256": "9dfa779ff99892b18ba50100ff23190c6ab4c43a563217c1165fcbcba7b271a5"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_LP.csv": {
+    "bytes": 466615,
+    "sha256": "d1e539f58ffca98355372e028f56b8be5d612abd8092eff808667d5d7527e67e"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_MOs.csv": {
+    "bytes": 909453,
+    "sha256": "7df6b0d4f2ea941ca6b6f820f818029f5c34e745d4dd788bce6f259ee43661fa"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_MRN.csv": {
+    "bytes": 608056,
+    "sha256": "0c6b09030c2b0d8a262c87401acdd952470fa875a64b67fc2f5885f5c86ed375"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_SCm.csv": {
+    "bytes": 584843,
+    "sha256": "82dd0958721ee184104f66616127ab100089819923c532fad0b81312d7a0af0e"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_SUB.csv": {
+    "bytes": 640681,
+    "sha256": "9dadc78a9421eb69c76eb6033348e314f75bed0d3eceb251a6ed0c57355c953b"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_VISa.csv": {
+    "bytes": 321950,
+    "sha256": "143243db8c19bc7d103144590918966a8771aa7f1c029d5048465d6b768ff38f"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_VISp.csv": {
+    "bytes": 887355,
+    "sha256": "7fca6e428a1f516c4b2be3ea755666edd44b2786845580833aed81bb59fcfd3f"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_VISpm.csv": {
+    "bytes": 425188,
+    "sha256": "4eeddc8b187267d6e738b3afd9a30fde30f10a2fa43efe56f4921b24df1520b4"
+  },
+  "figures/final_audit/baseline_neurons_primary_common_joint_ZI.csv": {
+    "bytes": 137029,
+    "sha256": "b3f3d9b2763aa700ca38cf776e645d9a15f777f48fd0377dffda550c507ef23a"
+  },
+  "figures/final_audit/baseline_neurons_primary_CP.csv": {
+    "bytes": 757076,
+    "sha256": "c2890c2ad41ac409b8796a7f9afb6c7ab7a94b0671e047082f536c66c80897a9"
+  },
+  "figures/final_audit/baseline_neurons_primary_GPe.csv": {
+    "bytes": 224655,
+    "sha256": "ff17d5f709c2cf83926300ccf54b56955626b1f1275f21a85b8f45e09da171cc"
+  },
+  "figures/final_audit/baseline_neurons_primary_LGd.csv": {
+    "bytes": 580733,
+    "sha256": "d7fdcafafe678fd8e2954e836aaa6cdcfeeb6764ef99079d7e64b3890401f732"
+  },
+  "figures/final_audit/baseline_neurons_primary_LP.csv": {
+    "bytes": 587002,
+    "sha256": "9523ee7a124d1402aa21536d83915297dcdf7a01b1b3226f60357d9151db3c80"
+  },
+  "figures/final_audit/baseline_neurons_primary_MOs.csv": {
+    "bytes": 1090978,
+    "sha256": "9a3b90adacc8976994a2dd67f232a461140c528ff813c270fa73069463b76f31"
+  },
+  "figures/final_audit/baseline_neurons_primary_MRN.csv": {
+    "bytes": 811026,
+    "sha256": "80c2fdd71a640b465e4f99c11425952d02cb603b1ed1ed63a50be749dcec1ec9"
+  },
+  "figures/final_audit/baseline_neurons_primary_SCm.csv": {
+    "bytes": 814384,
+    "sha256": "78c20eaaabbf445daba078e133fa8a8d7fdf8050e0ce59465659148c29d0e67a"
+  },
+  "figures/final_audit/baseline_neurons_primary_SUB.csv": {
+    "bytes": 642422,
+    "sha256": "f26fbc8eaf7881c51b02177eeca187f746653f28aa16c8ea54698600f5a12ded"
+  },
+  "figures/final_audit/baseline_neurons_primary_VISa.csv": {
+    "bytes": 303804,
+    "sha256": "3731bb2ca241e218dc3594391374a632303a83af260df5566a5a60bb1ceec0a1"
+  },
+  "figures/final_audit/baseline_neurons_primary_VISp.csv": {
+    "bytes": 871002,
+    "sha256": "579830ee8b138fcc41e126c8d42b9ec57d7b5a3c597caf4775f91e0a74b3b2ce"
+  },
+  "figures/final_audit/baseline_neurons_primary_VISpm.csv": {
+    "bytes": 381508,
+    "sha256": "07308a1a5847ae034625f35eb3009f6026e6f6f2a60d68cc4a47849226c73e5c"
+  },
+  "figures/final_audit/baseline_neurons_primary_ZI.csv": {
+    "bytes": 248128,
+    "sha256": "342fae74e8ac0e0f79d019a5c7415fa6d25e8717daf17abe5bacba6a556cf0d3"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_CA1.csv": {
+    "bytes": 816698,
+    "sha256": "2705c6c4daed44403471cf4bf5427b6dcf2584369c45c42edd1afbf231422fe1"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_CP.csv": {
+    "bytes": 818528,
+    "sha256": "02908d2029f3586e68d08a9572c885cea30ad072c7bfdf4cf75bad6529f7fa63"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_GPe.csv": {
+    "bytes": 241071,
+    "sha256": "84836e4b13e010ff95bac818fedd9ad417ed930844a9627bcc2db2b77e6d7b1a"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_LGd.csv": {
+    "bytes": 623825,
+    "sha256": "a6de17f7388e6bd7ff337f9f0998a21bf85e3c250e4e8383b5a05ef9a99f0aae"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_LP.csv": {
+    "bytes": 631498,
+    "sha256": "6ee7666f2591a2b26c3c926f14a95bc4094adb0abcebab6bce7ec3de21e02c50"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_MOs.csv": {
+    "bytes": 1116172,
+    "sha256": "7e080adcd5dcfb3dc0e82580f2eaa501e41e34597289b35ef20d108830beb89c"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_MRN.csv": {
+    "bytes": 697434,
+    "sha256": "6b8777a65527f2bff18d52944b5addd9f47d0b92879ceda2ff685052b4825c8b"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_SCm.csv": {
+    "bytes": 700102,
+    "sha256": "3e5e23963690d2c5ffd6e7feaa5afee16ab58ef654d6a331ff0730fed82c2afc"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_SUB.csv": {
+    "bytes": 691454,
+    "sha256": "d9970bc6c04a737e338d8c65c1a9437124bac5090783c83cc68e1c37d5334a0c"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_VISa.csv": {
+    "bytes": 326160,
+    "sha256": "f0c96308bdd4e5e2e4f2ea7056db2338bd36181ee849353df0b2bd1282416f6d"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_VISp.csv": {
+    "bytes": 859563,
+    "sha256": "20784fa5dd10a6a124a57d5f2390d1622a23d2ef6d7d15e1132a71d9f3416b4e"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_VISpm.csv": {
+    "bytes": 411748,
+    "sha256": "69dbaedaf028ce2a9785276df3fed1793fb944d239b1bb7a17a4f65337f6f116"
+  },
+  "figures/final_audit/baseline_neurons_without_boundary_ZI.csv": {
+    "bytes": 266704,
+    "sha256": "a54d8eaaeb559c2cd0b781cb23215a252f113e8311df2b362c407c29764e3631"
+  },
+  "figures/final_audit/baseline_seed_sensitivity.csv": {
+    "bytes": 1463008,
+    "sha256": "d83cfc9ad612f138b6007f9ac2756699c7d852d77194e4e3f2c7bf03616b64c5"
+  },
+  "figures/final_audit/behavior_concordance.csv": {
+    "bytes": 2333,
+    "sha256": "a64f2735491e566116a54cd24fdf74d2128d9d174d4d12b9cde8a67a5e7ee397"
+  },
+  "figures/final_audit/example_neurons.csv": {
+    "bytes": 8278,
+    "sha256": "fc8e7e98df51fdc4adb15a56aa4f5d0fdb8f0970f9fd1a6fe194ec3c041f0278"
+  },
+  "figures/final_audit/extended_data_6b.pdf": {
+    "bytes": 51475,
+    "sha256": "798adbca3aae0182523a7acde6b26e458901016af0635cdf9f4f496f44000825"
+  },
+  "figures/final_audit/extended_data_6b.png": {
+    "bytes": 330378,
+    "sha256": "73a746186fd4f2fd05fc0f360b2c06b90213d0069244245274b630bfb9138650"
+  },
+  "figures/final_audit/figure_2abc.pdf": {
+    "bytes": 91984,
+    "sha256": "20d7d3802d083d40fa26368f1208c479c9b6eae7c792e2ec4e4fc04c9918fe40"
+  },
+  "figures/final_audit/figure_2abc.png": {
+    "bytes": 440196,
+    "sha256": "98058b505c681da65b18340399537a42bd4a9c369fa5bb8716a3d611ee10b733"
+  },
+  "figures/final_audit/figure_2abc_SUB767_alternative.pdf": {
+    "bytes": 98796,
+    "sha256": "b5a73ca15fc44d38530e9ded6b4f06e2dc702eb9dca427d9638c59d2b338c388"
+  },
+  "figures/final_audit/figure_2abc_SUB767_alternative.png": {
+    "bytes": 448355,
+    "sha256": "02bea74f3fc06856efd7decf483985cc7668bbe700fd3e981558e212f7ff2577"
+  },
+  "figures/final_audit/figure_4e.pdf": {
+    "bytes": 51808,
+    "sha256": "92d628f24c66bb20bc65c7a463a795445b28ff2822c503acb248ea4ed23bf1b2"
+  },
+  "figures/final_audit/figure_4e.png": {
+    "bytes": 662764,
+    "sha256": "9ff4824b5c040b1dd8cce98955937e3ad411496dd2fa1a9ec8eccdd2c626708d"
+  },
+  "figures/final_audit/figure_4e_curves.npz": {
+    "bytes": 27491,
+    "sha256": "7eb3b9c8b0aeb6e793d9f56a9d4faf4b12c3c09d5d016fb1d8e2c4a23bc65604"
+  },
+  "figures/final_audit/figure_5a.pdf": {
+    "bytes": 78982,
+    "sha256": "1816f388a22f6b16d93671797b78b6d29e7b48ed521e6f6660549f53b045d744"
+  },
+  "figures/final_audit/figure_5a.png": {
+    "bytes": 616279,
+    "sha256": "756338a9acf8996c4bde370319771e7fe702c61e7b941dbe6ba38ae326e24037"
+  },
+  "figures/final_audit/heldout_model_validation.csv": {
+    "bytes": 7427,
+    "sha256": "2212cfae76aa715fb1f9531558bff6f067b29c7ea0b132e7a4f30e440fd37989"
+  },
+  "figures/final_audit/heldout_raw_phenotypes.csv": {
+    "bytes": 14612,
+    "sha256": "e81398981471515c388484063ba81902e943cce751f8e7152ef79ead489234b5"
+  },
+  "figures/final_audit/ipsilateral_contrast_counts.csv": {
+    "bytes": 20270,
+    "sha256": "bd075c21eb9d7c393070523caf310d7bbc70d3eaf4bc1818fcde610b7486a3f5"
+  },
+  "figures/final_audit/kernel_components.pdf": {
+    "bytes": 73051,
+    "sha256": "3371e46847aa5adaefe050e081f722ef67ce67650425bdb1a01c42e06e6baa58"
+  },
+  "figures/final_audit/kernel_components.png": {
+    "bytes": 1575800,
+    "sha256": "d0a178858c5c1c41198eedff34afde4ff4439f3970860928b56999e431ed8a69"
+  },
+  "figures/final_audit/lambda_path_sensitivity.csv": {
+    "bytes": 1774,
+    "sha256": "9075e640141ac039b283ee74d770772572d419c03f9ae5091cf7d2d863630eb9"
+  },
+  "figures/final_audit/mouse_cluster_bootstrap.csv": {
+    "bytes": 66149,
+    "sha256": "c0e8f39a9f0dd12322c1f81b3b86fbf2ea85f05e711d595a06881f5f3b23bf25"
+  },
+  "figures/final_audit/neuron_selection_all_discovery.csv": {
+    "bytes": 4287518,
+    "sha256": "fe9df7a5916036d1b57753d489fa4e4d706080db12c30e5fc0c004482e775089"
+  },
+  "figures/final_audit/original_ED6b_curve_comparison.csv": {
+    "bytes": 6198,
+    "sha256": "6d6f1252e66737f2d724d9cd3047fd6ea245355fc215838ddc6fb1e709a0b6a4"
+  },
+  "figures/final_audit/original_ED6b_digitized_curves.csv": {
+    "bytes": 69404,
+    "sha256": "9d0caefae75f8a547467b0a335fc0ce5fa1384b7f009317e10b29760b28d6975"
+  },
+  "figures/final_audit/panel_decisions.csv": {
+    "bytes": 1284,
+    "sha256": "3f45fca3b2bcb992d41b06d946acfb8048bbdda284e4bfd17d5df6b6c8bb8747"
+  },
+  "figures/final_audit/population_curves.npz": {
+    "bytes": 399481,
+    "sha256": "43e0aac3a1232dc5f47aa6af30ec88945743b3523f0feba73af098248923d9bb"
+  },
+  "figures/final_audit/population_sensitivity.pdf": {
+    "bytes": 25793,
+    "sha256": "d6cffe4755ded45f1d00095c183dede2c0359065d2493572a13c828aaf86632a"
+  },
+  "figures/final_audit/population_sensitivity.png": {
+    "bytes": 207576,
+    "sha256": "3893569e7624b819c413fe1f23695f20eaad36ce53323af8b95eeeb24e94b612"
+  },
+  "figures/final_audit/population_unit_membership.csv": {
+    "bytes": 1470112,
+    "sha256": "ac157059259895e3e466870747e428e015439714b2d1c3c42348c67fde351b36"
+  },
+  "figures/final_audit/raster_condition_counts.csv": {
+    "bytes": 5079,
+    "sha256": "e515499f34c0fdb424ccf8e27e0c8b99469dd3c8bdbebe69c5a59af0725dadd5"
+  },
+  "figures/final_audit/raster_condition_counts_SUB767_alternative.csv": {
+    "bytes": 5111,
+    "sha256": "921a8776b454a425eb7b01feda3f72a265b6faff39a8e5c2d6a0c5fecabd7bb3"
+  },
+  "figures/final_audit/raster_event_audit.csv": {
+    "bytes": 47715,
+    "sha256": "aee65e3782b1467b14068dc433bbe7c772300b848b7a71af01175ac7cebb4c2e"
+  },
+  "figures/final_audit/raster_event_audit_SUB767_alternative.csv": {
+    "bytes": 57503,
+    "sha256": "258669c03f906814cf5ec89b642b055089829dc53d08de72d9a1aaa25e745a86"
+  },
+  "figures/final_audit/raw_vs_smoothed_baselines.csv": {
+    "bytes": 97785,
+    "sha256": "5b84c54d2d7694fda3a73b6312f669664fc0861143befcb12b9ff9bbc4f26c93"
+  },
+  "figures/final_audit/requested_neuron_reevaluation.csv": {
+    "bytes": 4343,
+    "sha256": "563be73302808b73cb44149d6f49854082c49bcc82765a9b55d01b758d8581ba"
+  },
+  "figures/final_audit/seed_direction_robustness.csv": {
+    "bytes": 18653,
+    "sha256": "a75030454d4d07dd868084f00090b683203fc35e018da374dc426579af09ec83"
+  },
+  "figures/final_audit/seed_robustness.csv": {
+    "bytes": 166106,
+    "sha256": "e02cd207cb96ed3bd624322c3c1d46d8491dda65b358be2d4251b565f59b0118"
+  },
+  "figures/final_audit/session_inclusion.csv": {
+    "bytes": 2231,
+    "sha256": "11b7161712c74c8e8312b693fb7693119f01c798d8bf59224cfc656bdb54d6a6"
+  },
+  "figures/final_audit/source_ED6b_comparison.pdf": {
+    "bytes": 31825,
+    "sha256": "c5deb9dc9a97047c4241b54cf5cb797fb035f795b81166c9ee1753fba37ef136"
+  },
+  "figures/final_audit/source_ED6b_comparison.png": {
+    "bytes": 357021,
+    "sha256": "cc3921cea03353d6692fa1a931dd4e296d5853f2ec824b662e5391801c37a5d1"
+  },
+  "figures/final_audit/unit_mask_vs_paper_counts.csv": {
+    "bytes": 2146,
+    "sha256": "5254a39c9737b6de265af16c32764b6e74cdce2bc6d89a01c4d1a452f2ce68ae"
+  },
+  "figures/final_audit/VISpm_late_model_results.csv": {
+    "bytes": 35749,
+    "sha256": "e79761dde7b05ce7152faaa1b08d237fd1df682e1f70cf584c96a347e599f660"
+  }
+}

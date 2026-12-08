@@ -1,0 +1,6 @@
+case,decision,reason
+SUB 594 versus 767,Retain 594; show 767 as an evaluated alternative,"767 has more Correct contra trials (23 versus 5), but unique Action EV falls from 5.03% discovery to 0.55% evaluation; 594 has 7.65%/8.23%. 767 also has an uncertain/small-sample Miss visual response. Greater n did not establish a cleaner nonvisual Action phenotype."
+VISpm 1097 versus 1145 and other eligible cells,Select 1145,"1145 passes the original contra-Vision criterion and the supplementary late Action criterion (11.04% discovery, 11.18% evaluation), with no detected late Choice contribution. 1097 late Action is 0%. The late model is explicitly outside the original pre-movement kernel specification."
+ZI 791,Retain 791,"Choice residual EV 15.95% discovery, 5.31% evaluation; raw contralateral movement response is large and ipsilateral response weak."
+CP 1025,Reject as a validated bilateral Choice example,"Choice EV 1.04% discovery, 1.62% evaluation, below the 2% criterion; contralateral raw activity is suppressed."
+CP 1217,Keep its frozen Figure 4 slot explicitly marked NOT CONFIRMED,It passed discovery Choice criterion (2.92%) but evaluation Choice EV is -0.56%. It is not counted among the seven confirmed examples and is not replaced after viewing evaluation data.

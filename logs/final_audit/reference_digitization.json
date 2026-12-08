@@ -1,0 +1,43 @@
+{
+  "source": "<PROJECT_ROOT>\\resources\\final_audit\\EMS84617-supplement-Extended_Data_Fig_6.jpg",
+  "calibration": {
+    "VISp": {
+      "x0": 313,
+      "pixels_per_second": 500,
+      "y0": 3014,
+      "y5": 2872,
+      "bounds": [
+        288,
+        2843,
+        464,
+        3014
+      ]
+    },
+    "LGd": {
+      "x0": 1681,
+      "pixels_per_second": 500,
+      "y0": 3014,
+      "y5": 2907,
+      "bounds": [
+        1655,
+        2843,
+        1831,
+        3014
+      ]
+    },
+    "LP": {
+      "x0": 1929,
+      "pixels_per_second": 500,
+      "y0": 3014,
+      "y5": 2907,
+      "bounds": [
+        1903,
+        2843,
+        2079,
+        3014
+      ]
+    }
+  },
+  "method": "Median color-specific trace pixels per column, calibrated against printed axis ticks; overlapping curves may interpolate across missing pixels.",
+  "limitations": "Raster image estimates, approximately one to two pixels of tracing/calibration uncertainty; no original numerical curves or matched-session membership available."
+}

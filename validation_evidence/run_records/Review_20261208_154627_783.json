@@ -1,0 +1,61 @@
+{
+  "full_rebuild_executed": false,
+  "stages": [
+    {
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "started_utc": "2026-12-08T15:46:27.8067286Z",
+      "finished_utc": "2026-12-08T15:46:29.9420614Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_preflight.py",
+        "--mode",
+        "Review"
+      ],
+      "exit_code": 0
+    },
+    {
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "started_utc": "2026-12-08T15:46:29.9474405Z",
+      "finished_utc": "2026-12-08T15:46:30.5042752Z",
+      "arguments": [
+        "-m",
+        "ipykernel",
+        "install",
+        "--user",
+        "--name",
+        "ipm-project",
+        "--display-name",
+        "Python IPM Project"
+      ],
+      "exit_code": 0
+    },
+    {
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "started_utc": "2026-12-08T15:46:30.5077174Z",
+      "finished_utc": "2026-12-08T15:46:34.6406835Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_intro_notebooks.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "started_utc": "2026-12-08T15:46:34.6413578Z",
+      "finished_utc": "2026-12-08T15:46:40.8533027Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_notebook.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "started_utc": "2026-12-08T15:46:40.8538048Z",
+      "finished_utc": "2026-12-08T15:46:42.7167738Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_report.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "mode": "Review",
+  "status": "passed"
+}

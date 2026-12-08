@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "mode": "Rebuild",
+  "errors": [
+    "936 raw arrays/tables missing. Download the official archive and run scripts/extract_analysis_files.py. First: data/original/sessions/Cori_2016-12-14/channels.brainLocation.tsv",
+    "Original archive missing: data/original/spikeAndBehavioralData.zip (required for published MD5 verification)."
+  ],
+  "details": {
+    "python_packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "pillow": "13.0.0",
+      "nbformat": "5.11.1",
+      "nbclient": "0.11.0",
+      "nbconvert": "7.17.2",
+      "ipykernel": "7.4.0",
+      "jupyter-client": "8.10.0",
+      "reportlab": "4.4.9",
+      "pypdf": "6.21.4",
+      "pypdfium2": "5.13.0"
+    },
+    "references": {
+      "steinmetz-et-al-2019": {
+        "commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+        "url": "https://github.com/nsteinme/steinmetz-et-al-2019",
+        "files_verified": 206,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      },
+      "glmnet_matlab": {
+        "commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+        "url": "https://github.com/lachioma/glmnet_matlab",
+        "files_verified": 40,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      }
+    },
+    "expected_raw_sessions": 39,
+    "matlab_executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe",
+    "matlab_live_probe": {
+      "exit_code": 0,
+      "output": "24.2.0.2712019 (R2024b)\n",
+      "stderr": ""
+    }
+  },
+  "scope": "Static prerequisites/source hashes. MATLAB license/MEX/function execution is separately tested by final_audit_matlab_fixture before reconstruction."
+}

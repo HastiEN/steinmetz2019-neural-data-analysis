@@ -1,0 +1,12 @@
+cluster_id,original_id,quality,peak_channel_1based,region_raw,region,anatomy_valid,author_included,session,mouse
+858,302,2,637,LP,LP,True,True,Richards_2017-11-02,Richards
+866,315,2,642,LP,LP,True,True,Richards_2017-11-02,Richards
+867,316,3,646,LP,LP,True,True,Richards_2017-11-02,Richards
+868,317,3,650,LP,LP,True,True,Richards_2017-11-02,Richards
+870,319,2,654,LP,LP,True,True,Richards_2017-11-02,Richards
+874,323,3,657,LP,LP,True,True,Richards_2017-11-02,Richards
+880,330,3,662,LP,LP,True,True,Richards_2017-11-02,Richards
+882,332,3,667,LP,LP,True,True,Richards_2017-11-02,Richards
+887,341,2,666,LP,LP,True,True,Richards_2017-11-02,Richards
+890,344,3,672,LP,LP,True,True,Richards_2017-11-02,Richards
+899,355,2,693,LP,LP,True,True,Richards_2017-11-02,Richards

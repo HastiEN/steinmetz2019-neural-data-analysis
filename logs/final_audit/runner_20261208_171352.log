@@ -1,0 +1,512 @@
+{
+  "status": "passed",
+  "mode": "Resume",
+  "errors": [],
+  "details": {
+    "python_packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "pillow": "13.0.0",
+      "nbformat": "5.11.1",
+      "nbclient": "0.11.0",
+      "nbconvert": "7.17.2",
+      "ipykernel": "7.4.0",
+      "jupyter-client": "8.10.0",
+      "reportlab": "4.4.9",
+      "pypdf": "6.21.4",
+      "pypdfium2": "5.13.0"
+    },
+    "references": {
+      "steinmetz-et-al-2019": {
+        "commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+        "url": "https://github.com/nsteinme/steinmetz-et-al-2019",
+        "files_verified": 206,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      },
+      "glmnet_matlab": {
+        "commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+        "url": "https://github.com/lachioma/glmnet_matlab",
+        "files_verified": 40,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      }
+    },
+    "expected_raw_sessions": 39,
+    "matlab_executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe",
+    "matlab_live_test": "Not executed by static preflight. The mandatory final_audit_matlab_fixture stage tests MATLAB licensing, gausswin and the native glmnet MEX before any model estimation."
+  },
+  "scope": "Static prerequisites/source hashes. MATLAB license/MEX/function execution is separately tested by final_audit_matlab_fixture before reconstruction."
+}
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Cori_2016-12-14\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Cori_2016-12-17\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Cori_2016-12-18\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-01\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-02\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-04\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-05\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-15\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-16\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-17\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-18\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-05\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-06\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-07\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-10\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-11\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Moniz_2017-05-15\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Moniz_2017-05-16\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Moniz_2017-05-18\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Muller_2017-01-07\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Muller_2017-01-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Muller_2017-01-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-10\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-11\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-12\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-10-29\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-10-30\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-10-31\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-11-01\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-11-02\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-06\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-07\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Theiler_2017-10-11\trials.csv
+           one_fit_seconds: 0.2106
+           ten_fit_seconds: 0.3364
+    first_smoothed_nonzero: 49
+
+{'rrr_error': 5.795364188543317e-14, 'smooth_error': 2.7755575615628914e-17, 'design_error': 4.440892098500721e-14}
+{
+  "status": "passed",
+  "native_matlab_version": "R2024b",
+  "native_matlab_full_version": "24.2.0.2712019 (R2024b)",
+  "rrr_rank5_max_abs_error": 5.795364188543317e-14,
+  "smoothing_max_abs_error": 2.7755575615628914e-17,
+  "predictor_max_abs_error": 4.440892098500721e-14,
+  "author_kernel_samples": 30,
+  "smoothing_lookahead_ms": 5,
+  "glmnet_seconds_per_fit_after_warmup": 0.03364183,
+  "note": "The author even-length convolution has one bin of look-ahead. Rasters use unsmoothed spikes. Strictly causal smoothing is reported as a baseline sensitivity."
+}
+All39 banks and discovery-only RRR bases complete.
+Archive MD5 independently rechecked.
+{
+  "archive_md5_rechecked": "e7b684888dfdc350e5b6a4baf04221e0",
+  "files_hashed": 1159,
+  "author_repository_commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+  "glmnet_repository_commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+  "reference_verification": {
+    "steinmetz-et-al-2019": {
+      "commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+      "url": "https://github.com/nsteinme/steinmetz-et-al-2019",
+      "files_verified": 206,
+      "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+    },
+    "glmnet_matlab": {
+      "commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+      "url": "https://github.com/lachioma/glmnet_matlab",
+      "files_verified": 40,
+      "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+    }
+  },
+  "input_hashes_compared_with_pinned_snapshot": 1159,
+  "printed_paper_neuron_counts_identical_to_released_masks": false,
+  "interpretation": "Released inclusion vectors are verified as source files, but do not by themselves establish identical final paper unit membership. Regional count discrepancies are retained and quantified."
+}
+full: 39 validated cached outputs; 0 will be computed.
+full: 39 complete native outputs sealed.
+Exclusion bases: 12164 discovery-eligible; 3493 full-CV predictable
+exclude: 156 validated cached outputs; 0 will be computed.
+exclude: 156 complete native outputs sealed.
+<PROJECT_ROOT>\scripts\final_audit_nested_bases.py:38: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  a=io.loadmat(p/'kernel_bank.mat',variable_names=['A','discovery'])
+Residual test bases complete for ['Choice', 'Action', 'ContraVision', 'IpsiVision']
+nested: 156 validated cached outputs; 0 will be computed.
+nested: 156 complete native outputs sealed.
+kernels: 39 validated cached outputs; 0 will be computed.
+kernels: 39 complete native outputs sealed.
+Population seed 2026: 52 area/policy groups, 10.1s
+Population seed 0: 52 area/policy groups, 8.1s
+Population seed 1: 52 area/policy groups, 7.5s
+Population seed 2: 52 area/policy groups, 7.7s
+Population seed 3: 52 area/policy groups, 7.6s
+Population seed 4: 52 area/policy groups, 7.4s
+Population seed 5: 52 area/policy groups, 7.4s
+Population seed 6: 52 area/policy groups, 7.6s
+Population seed 7: 52 area/policy groups, 7.6s
+Population seed 8: 52 area/policy groups, 7.2s
+Population seed 9: 52 area/policy groups, 7.5s
+Population seed 10: 52 area/policy groups, 7.6s
+Population seed 11: 52 area/policy groups, 7.1s
+Population seed 12: 52 area/policy groups, 7.3s
+Population seed 13: 52 area/policy groups, 6.6s
+Population seed 14: 52 area/policy groups, 7.4s
+Population seed 15: 52 area/policy groups, 7.4s
+Population seed 16: 52 area/policy groups, 7.0s
+Population seed 17: 52 area/policy groups, 7.1s
+Population seed 18: 52 area/policy groups, 7.5s
+Population seed 19: 52 area/policy groups, 7.2s
+{
+  "status": "passed",
+  "sessions_processed": 39,
+  "matched_primary_sessions": 35,
+  "matched_without_boundary_sessions": 34,
+  "joint_matched_sessions": 27,
+  "seeds": [
+    2026,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "same_population_across_conditions": true,
+  "sampling_without_replacement": true,
+  "contrast_count_equality_checked_every_seed": true,
+  "primary_seed_ids_equal_previous_verified_pipeline": true,
+  "windows": {
+    "pretrial_250_50ms": [
+      -0.25,
+      -0.05
+    ],
+    "engagement_200_0ms": [
+      -0.2,
+      0
+    ],
+    "legacy_100_0ms": [
+      -0.1,
+      0
+    ],
+    "visual_50_150ms": [
+      0.05,
+      0.15
+    ]
+  },
+  "paper_session_count_reason": "Not established. Exactly-10 boundary is a sensitivity, not a justified exclusion.",
+  "published_source_mask_use": "Exact released neuron masks for population figures; independent discovery-only eligibility for kernel example selection."
+}
+Bootstrap, seed directions and original-image curve comparisons saved.
+Completed late VISpm build
+Completed late VISpm stage1
+Completed late VISpm exclude
+Completed late VISpm stage2
+Completed late VISpm residual
+Completed late VISpm stage3
+      panel region              session  cluster_id  Choice_cv_ev  Action_cv_ev  ContraVision_cv_ev
+figure_2abc    SUB Forssmann_2017-11-02         767     -0.009428      0.050283            0.013256
+figure_2abc  VISpm      Cori_2016-12-17        1145     -0.000541     -0.000703            0.246606
+figure_2abc     ZI  Richards_2017-11-01         791      0.159455      0.115742           -0.004497
+  figure_4e    MRN     Tatum_2017-12-07         892      0.077130      0.040040           -0.011362
+  figure_4e    MRN   Radnitz_2017-01-09         832      0.072787      0.029327           -0.000294
+  figure_4e    SCm     Tatum_2017-12-07         651      0.198056      0.175036           -0.013147
+  figure_4e    SCm     Tatum_2017-12-07         665      0.090389      0.062379           -0.035617
+  figure_4e    MOs   Radnitz_2017-01-10         754      0.081548      0.159898            0.035746
+  figure_4e    MOs   Radnitz_2017-01-08         467      0.033667      0.060235            0.001531
+  figure_4e     CP     Hench_2017-06-18        1217      0.029180      0.038299            0.000444
+  figure_4e     CP     Hench_2017-06-18         440      0.030363      0.065336           -0.006428
+Unfilled roles: []
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:62: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  ld=io.loadmat(late/'bank.mat');lb=io.loadmat(BASE/'late_vispm'/'residual_bases.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:62: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  ld=io.loadmat(late/'bank.mat');lb=io.loadmat(BASE/'late_vispm'/'residual_bases.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+region              session  cluster_id       selected_panel  heldout_full_ev  heldout_Choice_ev  raw_pre_contra_change  raw_pre_ipsi_change
+ VISpm      Cori_2016-12-17        1097 comparison_candidate           0.3854            -0.0156                12.8947               5.2381
+ VISpm      Cori_2016-12-17        1145          figure_2abc           0.5137             0.0029                34.7368               5.0000
+   SUB Forssmann_2017-11-02         767          figure_2abc           0.0528             0.0000                29.6667              34.6154
+    CP     Hench_2017-06-18         440            figure_4e           0.3694             0.0329                 5.3125              13.7500
+    CP     Hench_2017-06-18        1217            figure_4e           0.1144            -0.0056                18.5938               9.0000
+   SUB     Moniz_2017-05-15         594 comparison_candidate           0.1513             0.0005                38.9286              36.1111
+   MOs   Radnitz_2017-01-08         467            figure_4e           0.3552             0.0481                 1.1842              16.2500
+   MRN   Radnitz_2017-01-09         832            figure_4e           0.2952             0.0826                38.0769               6.2500
+   MOs   Radnitz_2017-01-10         754            figure_4e           0.4615             0.0901                30.9259               8.2000
+    CP   Radnitz_2017-01-12        1025 comparison_candidate           0.1094             0.0162               -18.4615              -1.1111
+    ZI  Richards_2017-11-01         791          figure_2abc           0.2963             0.0531                47.3529               3.8889
+   SCm     Tatum_2017-12-07         651            figure_4e           0.3052             0.0732                35.0000               1.8519
+   SCm     Tatum_2017-12-07         665            figure_4e           0.1060             0.0413                25.0000              -3.5185
+   MRN     Tatum_2017-12-07         892            figure_4e           0.0764             0.0661                28.1818              -9.4444
+{
+  "status": "completed",
+  "selection_lock_sha256": "7a52e4e2c3c8616c242f8641c7f4ef1aa2b8047d0e85c5868db61f7e2d317678",
+  "selection_unchanged_after_evaluation": true,
+  "figure4_selected": 8,
+  "figure4_heldout_Choice_above_2pct": 7,
+  "figure4_not_confirmed_heldout": [
+    {
+      "session": "Hench_2017-06-18",
+      "cluster_id": 1217,
+      "heldout_Choice_ev": -0.0055595647617709965
+    }
+  ],
+  "note": "No reselection is permitted based on these evaluation results. Low or negative held-out EV remains a reported result; the paper false-positive rate is not transferred to this new split/cohort."
+}
+Lambda-path check Forssmann_2017-11-02 767: Choice direct -0.00943, path -0.00943
+Lambda-path check Cori_2016-12-17 1145: Choice direct -0.00054, path -0.00054
+Lambda-path check Richards_2017-11-01 791: Choice direct 0.15945, path 0.15946
+Lambda-path check Tatum_2017-12-07 892: Choice direct 0.07713, path 0.07713
+Lambda-path check Radnitz_2017-01-09 832: Choice direct 0.07279, path 0.07279
+Lambda-path check Tatum_2017-12-07 651: Choice direct 0.19806, path 0.19801
+Lambda-path check Tatum_2017-12-07 665: Choice direct 0.09039, path 0.09038
+Lambda-path check Radnitz_2017-01-10 754: Choice direct 0.08155, path 0.08152
+Lambda-path check Radnitz_2017-01-08 467: Choice direct 0.03367, path 0.03366
+Lambda-path check Hench_2017-06-18 1217: Choice direct 0.02918, path 0.02918
+Lambda-path check Hench_2017-06-18 440: Choice direct 0.03036, path 0.03036
+Lambda-path check Moniz_2017-05-15 594: Choice direct -0.00413, path -0.00413
+Lambda-path check Cori_2016-12-17 1097: Choice direct 0.00376, path 0.00377
+Lambda-path check Radnitz_2017-01-12 1025: Choice direct 0.01045, path 0.01045
+Final panels: [('figure_2abc', 'SUB', 'Moniz_2017-05-15', 594), ('figure_2abc', 'VISpm', 'Cori_2016-12-17', 1145), ('figure_2abc', 'ZI', 'Richards_2017-11-01', 791), ('figure_4e', 'MRN', 'Tatum_2017-12-07', 892), ('figure_4e', 'MRN', 'Radnitz_2017-01-09', 832), ('figure_4e', 'SCm', 'Tatum_2017-12-07', 651), ('figure_4e', 'SCm', 'Tatum_2017-12-07', 665), ('figure_4e', 'MOs', 'Radnitz_2017-01-10', 754), ('figure_4e', 'MOs', 'Radnitz_2017-01-08', 467), ('figure_4e', 'CP', 'Hench_2017-06-18', 1217), ('figure_4e', 'CP', 'Hench_2017-06-18', 440)]
+Figure 4 locked identities unchanged; 7/8 evaluation-confirmed.
+findfont: Failed to find font weight bold for HelveticaNeueLTStd-Roman2, now using 400.
+Audited high-resolution figures generated.
+{
+  "totals": {
+    "included_trials": 9538,
+    "valid_trials": 6474,
+    "source_NoGo_trials": 2775,
+    "source_NoGo_with_interval_overlap": 15,
+    "source_Go_trials": 3699,
+    "Go_final_choice_disagrees": 223,
+    "positive_feedback_unilateral_Go": 1763,
+    "positive_feedback_initial_incorrect": 3,
+    "initial_correct_final_negative_feedback": 31,
+    "passive_events": 4370,
+    "passive_events_with_interval_overlap": 634
+  },
+  "interpretation": "Released first-onset conditions are preserved. Physical interval overlap and final registered choice are distinct diagnostics. Correct rasters require unilateral stimulus, initial movement in the correct direction and positive feedback; this stricter display conjunction is documented."
+}
+<PROJECT_ROOT>\scripts\final_audit_validate_invariants.py:56: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat',variable_names=['A','Y','trial_id','discovery','cluster_ids'])
+Invariant checks passed: Cori_2016-12-14
+Invariant checks passed: Cori_2016-12-17
+Invariant checks passed: Cori_2016-12-18
+Invariant checks passed: Forssmann_2017-11-01
+Invariant checks passed: Forssmann_2017-11-02
+Invariant checks passed: Forssmann_2017-11-04
+Invariant checks passed: Forssmann_2017-11-05
+Invariant checks passed: Hench_2017-06-15
+Invariant checks passed: Hench_2017-06-16
+Invariant checks passed: Hench_2017-06-17
+Invariant checks passed: Hench_2017-06-18
+Invariant checks passed: Lederberg_2017-12-05
+Invariant checks passed: Lederberg_2017-12-06
+Invariant checks passed: Lederberg_2017-12-07
+Invariant checks passed: Lederberg_2017-12-08
+Invariant checks passed: Lederberg_2017-12-09
+Invariant checks passed: Lederberg_2017-12-10
+Invariant checks passed: Lederberg_2017-12-11
+Invariant checks passed: Moniz_2017-05-15
+Invariant checks passed: Moniz_2017-05-16
+Invariant checks passed: Moniz_2017-05-18
+Invariant checks passed: Muller_2017-01-07
+Invariant checks passed: Muller_2017-01-08
+Invariant checks passed: Muller_2017-01-09
+Invariant checks passed: Radnitz_2017-01-08
+Invariant checks passed: Radnitz_2017-01-09
+Invariant checks passed: Radnitz_2017-01-10
+Invariant checks passed: Radnitz_2017-01-11
+Invariant checks passed: Radnitz_2017-01-12
+Invariant checks passed: Richards_2017-10-29
+Invariant checks passed: Richards_2017-10-30
+Invariant checks passed: Richards_2017-10-31
+Invariant checks passed: Richards_2017-11-01
+Invariant checks passed: Richards_2017-11-02
+Invariant checks passed: Tatum_2017-12-06
+Invariant checks passed: Tatum_2017-12-07
+Invariant checks passed: Tatum_2017-12-08
+Invariant checks passed: Tatum_2017-12-09
+Invariant checks passed: Theiler_2017-10-11
+{
+  "status": "passed",
+  "sessions": 39,
+  "moment_cv_vs_direct_max_abs_error": 3.907985046680551e-14,
+  "raw_spike_baseline_max_abs_error": 1.4210854715202004e-14,
+  "source_masks_exact_sessions": 39,
+  "evaluation_trials_not_used_for_basis_or_ranking": true,
+  "independence_limit": "Legacy plots already viewed; new computational split is disjoint, not prospective blinding.",
+  "author_smoothing_lookahead_ms": 5,
+  "strict_smoothing_lookahead_ms": 0
+}
+{
+  "status": "passed",
+  "raw_raster_rows_checked": 1025,
+  "max_marker_time_error_s": 0.0,
+  "independent_CDF_curve_mean_max_error": 1.3904787294904963e-06,
+  "independent_CDF_curve_SEM_max_error": 6.293660952394475e-07,
+  "figure4_discovery_qualified": 8,
+  "figure4_evaluation_confirmed": 7,
+  "figure4_evaluation_failures": [
+    {
+      "session": "Hench_2017-06-18",
+      "cluster_id": 1217,
+      "heldout_Choice_ev": -0.0055595647617709965
+    }
+  ],
+  "figure4_evaluation_did_not_change_identities": true,
+  "lambda_path_Choice_EV_max_difference": 4.6134863474989185e-05,
+  "lambda_path_classifications_unchanged_for_checked_cells": true,
+  "SUB_decision": "Retain594;767 alternative not established as scientifically superior",
+  "VISpm_decision": "1145;late-window Action model supports the post-movement phenotype",
+  "not_claimed": [
+    "exact final paper session/unit membership",
+    "original example cell recovery",
+    "original random matching draws",
+    "paper-wide .33% false-positive calibration",
+    "original nested ANOVA",
+    "prospective blinding",
+    "causality"
+  ]
+}
+Exported fitted models: 14
+{
+  "status": "passed",
+  "files_compared": 96,
+  "byte_identical": 88,
+  "numerical_tolerance": {
+    "atol": 1e-10,
+    "rtol": 1e-10
+  },
+  "max_abs_numerical_error": 0.0,
+  "neuron_identities_unchanged": true,
+  "failures": [],
+  "scope": "Comparison against immutable v2 outputs. Expected data are used only for regression checks, never for fitting/matching or replacing failed outputs."
+}
+Installed kernelspec ipm-project in <USER_HOME>\AppData\Roaming\jupyter\kernels\ipm-project
+<PROJECT_ROOT>\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executed unified notebook: 01_inspect_data
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executed unified notebook: 02_analysis_walkthrough
+<PROJECT_ROOT>\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Converting notebook <PROJECT_ROOT>\notebooks\03_final_scientific_audit.ipynb to html
+[NbConvertApp] WARNING | Alternative text is missing on 6 image(s).
+[NbConvertApp] Writing 3859586 bytes to <PROJECT_ROOT>\deliverables\final_scientific_audit\Final_Scientific_Audit.html
+Executed notebook: <PROJECT_ROOT>\notebooks\03_final_scientific_audit.ipynb
+<PROJECT_ROOT>\deliverables\final_scientific_audit\Hasti_Ebrahimzadeh_Final_Scientific_Audit.pdf
+Six report pages; eight standalone figure pages.

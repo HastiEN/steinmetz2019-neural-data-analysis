@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "exit_code": 2,
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_preflight.py",
+        "--mode",
+        "Rebuild"
+      ],
+      "finished_utc": "2026-12-08T15:47:08.7206614Z",
+      "started_utc": "2026-12-08T15:46:59.3455283Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    }
+  ],
+  "mode": "Rebuild",
+  "full_rebuild_executed": false,
+  "status": "failed",
+  "error": "Stage failed with exit code 2"
+}

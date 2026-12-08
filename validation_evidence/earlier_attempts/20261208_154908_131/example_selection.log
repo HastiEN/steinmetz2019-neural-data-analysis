@@ -1,0 +1,13 @@
+      panel region              session  cluster_id  Choice_cv_ev  Action_cv_ev  ContraVision_cv_ev
+figure_2abc    SUB Forssmann_2017-11-02         767     -0.009428      0.050283            0.013256
+figure_2abc  VISpm      Cori_2016-12-17        1145     -0.000541     -0.000703            0.246606
+figure_2abc     ZI  Richards_2017-11-01         791      0.159455      0.115742           -0.004497
+  figure_4e    MRN     Tatum_2017-12-07         892      0.077130      0.040040           -0.011362
+  figure_4e    MRN   Radnitz_2017-01-09         832      0.072787      0.029327           -0.000294
+  figure_4e    SCm     Tatum_2017-12-07         651      0.198056      0.175036           -0.013147
+  figure_4e    SCm     Tatum_2017-12-07         665      0.090389      0.062379           -0.035617
+  figure_4e    MOs   Radnitz_2017-01-10         754      0.081548      0.159898            0.035746
+  figure_4e    MOs   Radnitz_2017-01-08         467      0.033667      0.060235            0.001531
+  figure_4e     CP     Hench_2017-06-18        1217      0.029180      0.038299            0.000444
+  figure_4e     CP     Hench_2017-06-18         440      0.030363      0.065336           -0.006428
+Unfilled roles: []

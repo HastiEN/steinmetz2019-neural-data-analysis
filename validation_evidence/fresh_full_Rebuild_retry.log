@@ -1,0 +1,1 @@
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_preflight.py --mode Rebuild

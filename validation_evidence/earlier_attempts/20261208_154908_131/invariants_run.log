@@ -1,0 +1,58 @@
+<PROJECT_ROOT>\scripts\final_audit_validate_invariants.py:56: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat',variable_names=['A','Y','trial_id','discovery','cluster_ids'])
+Invariant checks passed: Cori_2016-12-14
+Invariant checks passed: Cori_2016-12-17
+Invariant checks passed: Cori_2016-12-18
+Invariant checks passed: Forssmann_2017-11-01
+Invariant checks passed: Forssmann_2017-11-02
+Invariant checks passed: Forssmann_2017-11-04
+Invariant checks passed: Forssmann_2017-11-05
+Invariant checks passed: Hench_2017-06-15
+Invariant checks passed: Hench_2017-06-16
+Invariant checks passed: Hench_2017-06-17
+Invariant checks passed: Hench_2017-06-18
+Invariant checks passed: Lederberg_2017-12-05
+Invariant checks passed: Lederberg_2017-12-06
+Invariant checks passed: Lederberg_2017-12-07
+Invariant checks passed: Lederberg_2017-12-08
+Invariant checks passed: Lederberg_2017-12-09
+Invariant checks passed: Lederberg_2017-12-10
+Invariant checks passed: Lederberg_2017-12-11
+Invariant checks passed: Moniz_2017-05-15
+Invariant checks passed: Moniz_2017-05-16
+Invariant checks passed: Moniz_2017-05-18
+Invariant checks passed: Muller_2017-01-07
+Invariant checks passed: Muller_2017-01-08
+Invariant checks passed: Muller_2017-01-09
+Invariant checks passed: Radnitz_2017-01-08
+Invariant checks passed: Radnitz_2017-01-09
+Invariant checks passed: Radnitz_2017-01-10
+Invariant checks passed: Radnitz_2017-01-11
+Invariant checks passed: Radnitz_2017-01-12
+Invariant checks passed: Richards_2017-10-29
+Invariant checks passed: Richards_2017-10-30
+Invariant checks passed: Richards_2017-10-31
+Invariant checks passed: Richards_2017-11-01
+Invariant checks passed: Richards_2017-11-02
+Invariant checks passed: Tatum_2017-12-06
+Invariant checks passed: Tatum_2017-12-07
+Invariant checks passed: Tatum_2017-12-08
+Invariant checks passed: Tatum_2017-12-09
+Invariant checks passed: Theiler_2017-10-11
+{
+  "status": "passed",
+  "sessions": 39,
+  "moment_cv_vs_direct_max_abs_error": 3.907985046680551e-14,
+  "raw_spike_baseline_max_abs_error": 1.4210854715202004e-14,
+  "source_masks_exact_sessions": 39,
+  "evaluation_trials_not_used_for_basis_or_ranking": true,
+  "independence_limit": "Legacy plots already viewed; new computational split is disjoint, not prospective blinding.",
+  "author_smoothing_lookahead_ms": 5,
+  "strict_smoothing_lookahead_ms": 0
+}

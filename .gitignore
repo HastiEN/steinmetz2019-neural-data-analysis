@@ -1,0 +1,17 @@
+/.venv/
+/venv/
+**/__pycache__/
+*.py[cod]
+**/.ipynb_checkpoints/
+/data/original/
+/data/processed/final_audit_preprocessing/
+/data/processed/final_audit/*/kernel_bank.mat
+/data/processed/final_audit/*/event_rates.npy
+/data/processed/final_audit/*/baseline_estimators.npz
+/data/processed/final_audit/*/discovery_metrics.npz
+/data/processed/final_audit/*/covariance.npz
+/data/processed/final_audit/*/rrr_residual_*.mat
+/work/
+/deliverables/
+.env
+.env.*

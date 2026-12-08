@@ -1,0 +1,65 @@
+{
+  "status": "failed",
+  "stages": [
+    {
+      "finished_utc": "2026-12-08T15:49:08.1235853Z",
+      "exit_code": 0,
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_preflight.py",
+        "--mode",
+        "Rebuild"
+      ],
+      "started_utc": "2026-12-08T15:48:59.2251818Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "finished_utc": "2026-12-08T15:49:11.4772295Z",
+      "exit_code": 0,
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_preprocess.py"
+      ],
+      "started_utc": "2026-12-08T15:49:08.1512223Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "finished_utc": "2026-12-08T15:49:18.9059463Z",
+      "exit_code": 0,
+      "arguments": [
+        "-batch",
+        "addpath('<PROJECT_ROOT>/scripts'); final_audit_matlab_fixture"
+      ],
+      "started_utc": "2026-12-08T15:49:11.4797387Z",
+      "executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe"
+    },
+    {
+      "finished_utc": "2026-12-08T15:49:20.5683582Z",
+      "exit_code": 0,
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_validate_matlab.py"
+      ],
+      "started_utc": "2026-12-08T15:49:18.9065011Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "finished_utc": "2026-12-08T15:51:02.2482572Z",
+      "exit_code": 0,
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_build_bank.py"
+      ],
+      "started_utc": "2026-12-08T15:49:20.5703726Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "finished_utc": "2026-12-08T15:51:24.6354705Z",
+      "exit_code": 1,
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_source_integrity.py"
+      ],
+      "started_utc": "2026-12-08T15:51:02.2490774Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    }
+  ],
+  "error": "Stage failed with exit code 1",
+  "mode": "Rebuild",
+  "full_rebuild_executed": false
+}

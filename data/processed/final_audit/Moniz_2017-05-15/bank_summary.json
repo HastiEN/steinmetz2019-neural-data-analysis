@@ -1,0 +1,13 @@
+{
+  "session": "Moniz_2017-05-15",
+  "discovery_trials": 85,
+  "evaluation_trials": 72,
+  "train_eligible_units": 295,
+  "source_included_units": 380,
+  "source_only_units": 112,
+  "train_only_units": 27,
+  "rows": 12521,
+  "population_units": 145,
+  "elapsed_seconds": 1.5,
+  "subject_filter_applied": true
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "empty_python_environment_exit_code": 2,
+  "missing_python_dependencies_actionable": true,
+  "missing_matlab_exit_code": 2,
+  "git_free_snapshots_verified": true,
+  "modified_source_rejected": true,
+  "missing_MEX_rejected": true,
+  "scope": "Isolated negative prerequisite/source tests. No production source snapshot or scientific data changed."
+}

@@ -1,0 +1,79 @@
+{
+  "zero_plan_skipped_native_fit": true,
+  "status": "passed",
+  "scope": "Real Native-Phase integration on one removed model output among 39 valid session banks, not a second complete scratch rebuild",
+  "nonzero_plan_executed_native_fit": true,
+  "rebuild_zero_work_guard_rejected": true,
+  "stages": [
+    {
+      "finished_utc": "2026-12-08T17:23:19.1730936Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+        "full"
+      ],
+      "started_utc": "2026-12-08T17:23:17.5339871Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "finished_utc": "2026-12-08T17:24:11.5064050Z",
+      "arguments": [
+        "-batch",
+        "addpath('<PROJECT_ROOT>/work/standalone_audit_evidence/cache_fault_case/scripts'); final_audit_rrr_phase1"
+      ],
+      "started_utc": "2026-12-08T17:23:19.1918073Z",
+      "executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe",
+      "exit_code": 0
+    },
+    {
+      "finished_utc": "2026-12-08T17:24:12.9049430Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+        "full",
+        "--seal"
+      ],
+      "started_utc": "2026-12-08T17:24:11.5080682Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "finished_utc": "2026-12-08T17:24:13.8887928Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+        "full"
+      ],
+      "started_utc": "2026-12-08T17:24:12.9061088Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "execution": "cache_reused",
+      "phase": "full",
+      "validated_outputs": 39,
+      "computed_outputs": 0,
+      "exit_code": 0
+    },
+    {
+      "finished_utc": "2026-12-08T17:24:14.8156094Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+        "full",
+        "--seal"
+      ],
+      "started_utc": "2026-12-08T17:24:13.8983822Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "finished_utc": "2026-12-08T17:24:15.7334417Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+        "full"
+      ],
+      "started_utc": "2026-12-08T17:24:14.8164682Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    }
+  ],
+  "recovered_full_cv_max_abs_error": 0.0
+}

@@ -1,0 +1,13 @@
+{
+  "session": "Radnitz_2017-01-10",
+  "discovery_trials": 83,
+  "evaluation_trials": 92,
+  "train_eligible_units": 196,
+  "source_included_units": 277,
+  "source_only_units": 98,
+  "train_only_units": 17,
+  "rows": 13386,
+  "population_units": 59,
+  "elapsed_seconds": 2.46,
+  "subject_filter_applied": true
+}

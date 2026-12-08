@@ -1,0 +1,19 @@
+Rebuilding Cori_2016-12-14: ValueError: missing/empty baseline_estimators.npz
+<USER_HOME>\Documents\Codex\2026-12-07\https-sanayeilab-godaddysites-com-positions-https\work\test_bank_cache_faults.py:33: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  expected=io.loadmat(dest/'kernel_bank.mat');(dest/'baseline_estimators.npz').unlink()
+{"session": "Cori_2016-12-14", "discovery_trials": 66, "evaluation_trials": 65, "train_eligible_units": 323, "source_included_units": 419, "source_only_units": 127, "train_only_units": 31, "rows": 9134, "population_units": 227, "elapsed_seconds": 2.11}
+<USER_HOME>\Documents\Codex\2026-12-07\https-sanayeilab-godaddysites-com-positions-https\work\test_bank_cache_faults.py:36: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  actual=io.loadmat(dest/'kernel_bank.mat')
+Cache fault tests passed: 14 rejections and one actual automatic rebuild.

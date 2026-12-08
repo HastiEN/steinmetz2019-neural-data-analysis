@@ -1,0 +1,124 @@
+STEINMETZ2019 STANDALONE V3 — COMPUTATIONAL VALIDATION
+Audit date: 8 December 2026
+
+RESULT
+The corrected computational pipeline completed from raw inputs in a fresh
+extracted working tree, without historical author_aligned files or .git.
+No scientific result, selected neuron, statistical criterion or final figure
+was changed. This is a reproducibility/packaging correction, not a claim of
+exact numerical recovery of the original published paper.
+
+FIXES ACTUALLY APPLIED
+- Raw ALF trial/wheel arrays and released author masks generate trial tables in
+  a documented preprocessing stage. No historical processed tables are read.
+- Banks require every CSV/MAT/NPY/NPZ, consistent dimensions/IDs, readable data,
+  content hashes and raw/code fingerprints. A summary alone is insufficient.
+  Incomplete/stale banks rebuild and invalidate dependent pooled model fits.
+- Native outputs are checked before reuse. Verified zero-work stages explicitly
+  record cache_reused and do not launch unnecessary MATLAB fitting processes.
+  Rebuild refuses an unexpected zero-work model stage.
+- Git-free snapshots verify all 206 author and 40 glmnet source/artifact hashes;
+  pinned commit provenance is preserved. Original checkouts were clean.
+- A dependency preflight and installation guide document Python, MATLAB,
+  glmnet, fonts, original archive, extraction, caches and every execution mode.
+  Missing prerequisites fail with a nonzero exit; no missing work is called done.
+- Notebook roots are isolated from stale IPM_PROJECT_ROOT settings during runner
+  execution. All three notebooks share one final manifest and version.
+
+EXECUTED TESTS
+1. A clean Rebuild completed 37 required stages, including all 39-session
+   full/exclusion/nested/kernel fits, supplementary VISpm model, 21-seed population
+   analyses, selection/evaluation, raw checks, figures and notebooks/report.
+   The test tree had no historical processed directory and no .git metadata.
+   Raw input bytes were supplied from an already verified download via NTFS
+   hardlinks; the pipeline read them without modifying them.
+2. Validate completed 11 stages on the reconstructed working tree.
+3. Resume completed 37 stages. It explicitly reused 39 full, 156 exclusion,
+   156 nested and 39 kernel outputs after validation, without refitting them.
+4. With raw inputs absent, Review succeeded with explicit SKIPPED raw checks;
+   Validate/Resume/Rebuild failed at prerequisites. Final ZIP-specific results
+   are recorded in the accompanying STANDALONE_VALIDATION_REPORT.txt.
+5. Cache fault tests rejected all nine missing required files and five corrupted
+   MAT/NPY/NPZ cases. A missing NPZ with its summary still present triggered real
+   recomputation; design/responses/IDs/baselines matched exactly. Truncated and
+   nonfinite native MAT outputs were rejected.
+6. Final native dispatch was tested with one actual missing Cori model output:
+   38 outputs reused, one genuinely fitted, full CV difference 0. A subsequent
+   zero-work call skipped MATLAB; the Rebuild zero-work guard rejected reuse.
+7. An empty Python environment and an invalid MATLAB path produced actionable
+   prerequisite failures. Altered reference source and absent MEX were rejected.
+8. The official nested archive was actually re-extracted after MD5 verification.
+   All 936 raw arrays/tables matched pinned SHA-256; 39 newly derived
+   preprocessing CSVs were byte-identical to the clean model inputs.
+9. All three notebooks executed: 4/4, 7/7 and 12/12 code cells, zero errors.
+   All eight figure PDFs render pixel-identically; all six report pages match
+   the previously visually inspected renders pixel-for-pixel.
+
+NUMERICAL PRESERVATION
+- 390 native output files across 39 sessions compared against prior computed
+  banks: maximum absolute numerical difference 0.0 (including CV, residuals,
+  coefficients, ranks, folds and IDs). MAT timestamp headers were excluded.
+- 96 regenerated scientific assets compared: 88 byte-identical, eight PDFs with
+  metadata/serialization changes only and identical drawing commands/pixels.
+  Maximum numerical difference 0.0; neuron identities unchanged.
+- The submitted canonical 96 scientific assets are copied byte-for-byte from v2.
+- The fitting core, figure generator, four native RRR stages, supplementary
+  native VISpm model and lambda check are byte-identical to v2.
+- The independent native fixture reports RRR error 5.795e-14, design error
+  4.441e-14 and smoothing error 2.776e-17 on the recorded R2024b installation.
+
+SOURCE AND COMPARISON SCOPE
+resources/reference_provenance.json binds distributed sources to recorded clean
+checkouts by hashes. Without .git, the recorded commit is not falsely presented
+as a fresh git rev-parse result. resources/input_sha256_manifest.json verifies
+raw/source inputs. SCRIPT_DEPENDENCIES.json inventories 31 Python and seven
+native project scripts. Included upstream repositories are pinned references;
+unrelated upstream exploratory scripts are not claimed to be runnable pipelines.
+
+The optional final_audit_compare_models.py accepts explicit reference/candidate
+bank directories and reproduces the 390-file audit. Old large residual banks
+remain in the original working project and are not shipped. The main standalone
+pipeline does not need them; its delivered regression test uses the included
+96 frozen output assets. Frozen values are never inserted into fits or used to
+replace a failed new computation.
+
+FAILED ATTEMPTS AND LIMITS
+- An initial clean run exposed a missing output-directory creation assumption;
+  it was fixed and the scratch pipeline rerun successfully. Failed receipts/logs
+  are retained in validation_evidence/.
+- An optional small MATLAB probe timed out; its cause was not independently
+  diagnosed. It was not counted as passed. The mandatory author-method numerical
+  fixture and actual full-data fits succeeded. Static preflight explicitly
+  delegates live licensing/function/MEX checks to that mandatory fixture.
+- Initial Resume stalled in a needless cache-hit native launch. It was stopped,
+  recorded as failed, and the explicit zero-work dispatch fix was tested.
+- The full scratch pass preceded that last controller-only optimization. A
+  second entire 39-session scratch pass afterward was not repeated. The final
+  compute/hit/rejection dispatch branches were exercised with real model caches;
+  mathematical model code and numerical outputs did not change.
+- The 8.86-GB network transfer was not repeated. A second-machine/OS execution
+  and a positive dependency installation into another clean environment were
+  not performed; the pinned installed environment was reused, and missing-package
+  behavior was tested in an empty environment.
+
+SCIENTIFIC LIMITATIONS PRESERVED
+CP 1217 remains unconfirmed on even trials; seven of eight examples pass the
+fixed evaluation criterion. The 35-versus-34 session discrepancy is unresolved;
+the exactly-10-trial Radnitz omission is a sensitivity, not a recovered rule.
+Shared bases are learned on all odd trials, not within inner folds. Historical
+plots had already been seen. The paper-wide 0.33% false-positive calibration
+and original nested ANOVA were not rerun. Sparse SUB trials, supplementary VISpm
+window, neuron nesting, Passive/time drift and image-derived reference uncertainty
+remain documented. No causal inference or exact published cohort recovery is
+claimed. Read the unchanged scientific PDF for the complete limitations.
+
+PACKAGE BOUNDARY
+The submission includes code, source snapshots/licenses, frozen regression
+references, compact model parameters, all scientific outputs, executed notebooks
+and validation evidence. It excludes MATLAB, .venv, the original raw archive,
+extracted raw arrays and large computational banks. Review works without raw
+inputs. Restore the official dataset and run Resume/Rebuild before Validate.
+
+This report covers computation before final archive assembly. The accompanying
+STANDALONE_VALIDATION_REPORT.txt records the exact final ZIP checksum and its
+post-packaging extraction/mode tests. No final-archive test is invented here.

@@ -1,0 +1,115 @@
+{
+  "mode": "Validate",
+  "stages": [
+    {
+      "started_utc": "2026-12-08T16:55:07.3696291Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_preflight.py",
+        "--mode",
+        "Validate"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:55:29.7917021Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:55:29.7983971Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_source_integrity.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:55:54.6466143Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:55:54.6477107Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_behavior_concordance.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:55:55.4809442Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:55:55.4816351Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_validate_invariants.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:07.0655734Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:07.0665047Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_validate_artifacts.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:10.1447012Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:10.1452531Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_export_models.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:11.0514930Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:11.0522047Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_compare_frozen.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:11.8044636Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:11.8049963Z",
+      "arguments": [
+        "-m",
+        "ipykernel",
+        "install",
+        "--user",
+        "--name",
+        "ipm-project",
+        "--display-name",
+        "Python IPM Project"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:12.3623897Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:12.3630488Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_intro_notebooks.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:16.7610426Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:16.7616604Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_notebook.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:22.3933676Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:22.3938516Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_report.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:24.1087489Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    }
+  ],
+  "full_rebuild_executed": false,
+  "status": "passed"
+}

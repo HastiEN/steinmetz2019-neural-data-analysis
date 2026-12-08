@@ -1,0 +1,13 @@
+{
+  "session": "Theiler_2017-10-11",
+  "discovery_trials": 125,
+  "evaluation_trials": 128,
+  "train_eligible_units": 383,
+  "source_included_units": 769,
+  "source_only_units": 413,
+  "train_only_units": 27,
+  "rows": 19123,
+  "population_units": 192,
+  "elapsed_seconds": 4.47,
+  "subject_filter_applied": true
+}

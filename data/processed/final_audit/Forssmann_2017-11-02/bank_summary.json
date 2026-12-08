@@ -1,0 +1,13 @@
+{
+  "session": "Forssmann_2017-11-02",
+  "discovery_trials": 73,
+  "evaluation_trials": 88,
+  "train_eligible_units": 238,
+  "source_included_units": 618,
+  "source_only_units": 405,
+  "train_only_units": 25,
+  "rows": 12398,
+  "population_units": 196,
+  "elapsed_seconds": 3.24,
+  "subject_filter_applied": true
+}

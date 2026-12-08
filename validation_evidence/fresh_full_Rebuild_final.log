@@ -1,0 +1,38 @@
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_preflight.py --mode Rebuild
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_preprocess.py
+Running: C:\Program Files\MATLAB\R2024b\bin\matlab.exe -batch addpath('<PROJECT_ROOT>/scripts'); final_audit_matlab_fixture
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_validate_matlab.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_build_bank.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_source_integrity.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_cache.py full
+Running: C:\Program Files\MATLAB\R2024b\bin\matlab.exe -batch addpath('<PROJECT_ROOT>/scripts'); final_audit_rrr_phase1
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_cache.py full --seal
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_nested_bases.py exclude
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_cache.py exclude
+Running: C:\Program Files\MATLAB\R2024b\bin\matlab.exe -batch addpath('<PROJECT_ROOT>/scripts'); final_audit_rrr_phase2
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_cache.py exclude --seal
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_nested_bases.py residual
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_cache.py nested
+Running: C:\Program Files\MATLAB\R2024b\bin\matlab.exe -batch addpath('<PROJECT_ROOT>/scripts'); final_audit_rrr_phase3
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_cache.py nested --seal
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_cache.py kernels
+Running: C:\Program Files\MATLAB\R2024b\bin\matlab.exe -batch addpath('<PROJECT_ROOT>/scripts'); final_audit_rrr_phase4
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_cache.py kernels --seal
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_population.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_population_summary.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_late_vispm.py all
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_select_examples.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py
+Running: C:\Program Files\MATLAB\R2024b\bin\matlab.exe -batch addpath('<PROJECT_ROOT>/scripts'); final_audit_lambda_sensitivity
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_finalize_panels.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_figures.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_behavior_concordance.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_validate_invariants.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_validate_artifacts.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_export_models.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_compare_frozen.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe -m ipykernel install --user --name ipm-project --display-name Python IPM Project
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_intro_notebooks.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_notebook.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_report.py
+Completed mode Rebuild. Receipt: <PROJECT_ROOT>\work\run_records\Rebuild_20261208_160001_463.json

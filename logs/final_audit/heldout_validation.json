@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "selection_lock_sha256": "7a52e4e2c3c8616c242f8641c7f4ef1aa2b8047d0e85c5868db61f7e2d317678",
+  "selection_unchanged_after_evaluation": true,
+  "figure4_selected": 8,
+  "figure4_heldout_Choice_above_2pct": 7,
+  "figure4_not_confirmed_heldout": [
+    {
+      "session": "Hench_2017-06-18",
+      "cluster_id": 1217,
+      "heldout_Choice_ev": -0.0055595647617709965
+    }
+  ],
+  "note": "No reselection is permitted based on these evaluation results. Low or negative held-out EV remains a reported result; the paper false-positive rate is not transferred to this new split/cohort."
+}

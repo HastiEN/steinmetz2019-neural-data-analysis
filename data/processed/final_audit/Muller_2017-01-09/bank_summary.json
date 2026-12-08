@@ -1,0 +1,13 @@
+{
+  "session": "Muller_2017-01-09",
+  "discovery_trials": 58,
+  "evaluation_trials": 55,
+  "train_eligible_units": 281,
+  "source_included_units": 445,
+  "source_only_units": 216,
+  "train_only_units": 52,
+  "rows": 9188,
+  "population_units": 237,
+  "elapsed_seconds": 1.99,
+  "subject_filter_applied": true
+}

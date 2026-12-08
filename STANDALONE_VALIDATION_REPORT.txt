@@ -1,0 +1,117 @@
+STEINMETZ2019_STANDALONE_V3 — FINAL REPRODUCIBILITY / PACKAGING AUDIT
+Date: 8 December 2026
+Result: PASS for the executed tests below, with the explicit limits listed here.
+
+FINAL ARTIFACT
+File: Steinmetz2019_Standalone_v3.zip
+Bytes: 136,837,744
+SHA-256: 0e3205abe9a59d0cf16efaa01abaf0810d3ed4259d7edc8489ca5b99fd999800
+Archive members: 1,111. Every member passed CRC and SHA-256 checks.
+All 96 canonical scientific assets in the submission remain byte-identical to v2.
+
+EXECUTED, NOT MERELY INSPECTED
+* The corrected raw-data computational pipeline completed a clean 37-stage
+  Rebuild in a fresh extracted working tree without author_aligned files or .git.
+  All 39-session full/exclusion/nested/kernel fits, supplementary VISpm model,
+  population analyses, raw checks, figures and notebooks/report actually ran.
+* Validate passed on that reconstructed tree (11 stages). Corrected Resume
+  passed (37 stages), explicitly reusing 39 full, 156 exclusion, 156 nested and
+  39 kernel outputs only after structural/signature validation.
+* The exact final ZIP identified above was extracted into a new path containing
+  spaces, without raw data, historical processed files or .git. Review passed
+  all 23 notebook code cells, zero errors, and explicitly marked missing raw
+  checks SKIPPED. A deliberately stale IPM_PROJECT_ROOT did not redirect execution.
+* On that exact extraction, Validate, Resume and Rebuild correctly failed at
+  preflight because the official raw archive/arrays were absent. They did not
+  claim completed computation or destroy bundled scientific results.
+* Nine missing bank files and five corrupted MAT/NPY/NPZ cases were rejected.
+  A missing NPZ with its summary still present caused actual automatic bank
+  recomputation; recovered design/responses/IDs/baselines were exactly equal.
+* Truncated/nonfinite native MAT outputs were rejected. A separate real cache
+  recovery refitted one missing native model, reused 38 others, and reproduced
+  its full CV exactly. The final controller's nonzero, verified zero-work and
+  Rebuild-reuse rejection branches were exercised with real model caches.
+* Missing Python packages, invalid MATLAB path, altered source and missing MEX
+  produced explicit failures. Git-free source verification passed against 206
+  author and 40 glmnet pinned file hashes. Original source checkouts were clean.
+* The existing official nested archive was actually re-extracted after its
+  published MD5 check. All 936 raw arrays/tables matched pinned SHA-256 hashes;
+  39 trial CSVs derived directly from those arrays/masks matched the clean model
+  inputs byte-for-byte. No historical trial tables are required by the pipeline.
+
+NUMERICAL AND VISUAL PRESERVATION
+390 newly computed native output files were compared against previous full,
+exclusion, nested and kernel results: maximum numerical difference 0.0. All
+12,164 eligible / 3,493 predictable neurons, selected IDs, criteria and results
+remain unchanged. The portable comparison utility is included; its reference
+bank directory must be supplied explicitly and is not a fitting dependency.
+
+All 96 regenerated scientific assets passed regression comparison: 88 were
+byte-identical and eight PDFs differed only in metadata/serialization. Their
+drawing commands and rendered pixels were identical; numerical difference 0.0.
+The final ZIP delivers the original canonical 96 scientific assets byte-for-byte.
+All eight figure PDFs render identically and all six report pages match the
+previously visually reviewed pages pixel-for-pixel. Three notebooks executed
+4/4, 7/7 and 12/12 cells, with one shared profile, version and panel manifest.
+
+The mathematical fitting core, figure generator, four native RRR programs,
+native VISpm model and lambda check are byte-identical to v2. Corrections concern
+input generation, runtime dependencies, validation, caching and packaging.
+
+WHAT WAS FIXED
+Raw/mask preprocessing replaces historical processed-file reads. Computational
+banks require actual complete files, dimensions, hashes and raw/code fingerprints.
+Changed banks invalidate dependent pooled fits. Source checks preserve commit
+provenance and verify distributed hashes without requiring .git. Static preflight
+and mandatory native fixtures distinguish package availability from real MATLAB
+license/function/MEX execution. Roots are inferred/configurable, stale notebook
+environment settings are isolated, and missing fonts point to the bundled asset.
+Installation instructions and a 31-Python / seven-native-script dependency
+inventory are supplied. Native fixture metadata records the actual R2024b version.
+
+FAILED ATTEMPTS AND VERIFICATION LIMITS
+An initial clean run exposed an output-directory creation assumption; it was
+fixed and the scratch pipeline completed. An optional small MATLAB probe timed
+out; no cause was asserted and it was not counted as passed. The mandatory
+author-method numerical fixture and real-data fits succeeded. An initial Resume
+stalled in an unnecessary zero-work native launch; it was recorded as failed,
+and the explicit verified-cache dispatch correction then passed Resume/recovery.
+Failed receipts and available logs are included in validation_evidence/.
+
+The full scratch pass preceded the last cache-hit controller optimization. A
+second entire 39-session scratch pass after that controller-only change was not
+repeated. Its final compute/cache/guard branches were tested with real native
+recovery; mathematical stage code and numerical results did not change. The exact
+final ZIP was tested as described above; a full raw rebuild from that last ZIP
+extraction was not repeated. These scopes must not be presented as broader tests.
+
+This audit reused the pinned installed Windows Python environment and licensed
+MATLAB 24.2.0.2712019 (R2024b). It did not perform a second-computer/OS test, a
+positive full dependency installation into another clean environment, or a new
+8.86-GB network transfer. The archive was supplied from a verified prior download;
+fresh archive extraction was tested. Missing-dependency behavior was tested in
+an empty environment. Old large reference residual banks used in the 390-file
+comparison remain in the original working project and are not shipped; the
+delivered 96-asset frozen comparison is self-contained and rerunnable.
+
+SCIENTIFIC LIMITATIONS ARE PRESERVED
+CP 1217 remains unconfirmed on even trials; seven of eight examples pass the
+fixed evaluation criterion. The 35-versus-34 session discrepancy is unresolved;
+dropping the exactly-10-trial Radnitz session is a sensitivity, not a recovered
+author rule. Bases are learned across all odd trials, not within inner folds;
+historical figures had been viewed. The paper-wide 0.33% false-positive calibration
+and original nested ANOVA were not rerun. Sparse SUB display, supplementary late
+VISpm window, nesting of neurons within mice, Passive/time drift and image-trace
+uncertainty remain documented. This audit establishes repeatability of this
+project's stated analysis, not exact recovery of the original paper's cohort,
+example cells, random draws, all panel settings or causal/statistical conclusions.
+
+USING THE SUBMISSION
+The ZIP includes all analysis code, pinned reference snapshots/licenses, frozen
+regression assets, compact models, scientific outputs, executed notebooks and
+validation evidence. It excludes MATLAB, .venv, the 8.86-GB raw archive, extracted
+raw arrays and large computational banks. Review works with the documented
+Python environment. Restore the official dataset and run Resume/Rebuild before
+Validate; the supplied compact review files are not claimed as complete banks.
+Read STANDALONE_INSTALLATION.txt and COMPUTATIONAL_VALIDATION_REPORT.txt in the
+ZIP. Machine-readable evidence accompanies this report and the archive.

@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "mode": "Review",
+  "errors": [
+    "Missing Python package numpy; install both requirements-final-audit*.txt files.",
+    "Missing Python package scipy; install both requirements-final-audit*.txt files.",
+    "Missing Python package pandas; install both requirements-final-audit*.txt files.",
+    "Missing Python package matplotlib; install both requirements-final-audit*.txt files.",
+    "Missing Python package pillow; install both requirements-final-audit*.txt files.",
+    "Missing Python package nbformat; install both requirements-final-audit*.txt files.",
+    "Missing Python package nbclient; install both requirements-final-audit*.txt files.",
+    "Missing Python package nbconvert; install both requirements-final-audit*.txt files.",
+    "Missing Python package ipykernel; install both requirements-final-audit*.txt files.",
+    "Missing Python package jupyter-client; install both requirements-final-audit*.txt files.",
+    "Missing Python package reportlab; install both requirements-final-audit*.txt files.",
+    "Missing Python package pypdf; install both requirements-final-audit*.txt files.",
+    "Missing Python package pypdfium2; install both requirements-final-audit*.txt files.",
+    "Review output missing: logs/final_audit/audit_summary.json; use Resume with the raw dataset.",
+    "Review output missing: logs/final_audit/final_panel_manifest.json; use Resume with the raw dataset.",
+    "Review output missing: figures/final_audit/example_neurons.csv; use Resume with the raw dataset.",
+    "Review output missing: data/processed/final_audit/full_model_results.csv; use Resume with the raw dataset."
+  ],
+  "details": {
+    "python_packages": {},
+    "references": {
+      "steinmetz-et-al-2019": {
+        "commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+        "url": "https://github.com/nsteinme/steinmetz-et-al-2019",
+        "files_verified": 206,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      },
+      "glmnet_matlab": {
+        "commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+        "url": "https://github.com/lachioma/glmnet_matlab",
+        "files_verified": 40,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      }
+    }
+  },
+  "scope": "Static prerequisites/source hashes. MATLAB license/MEX/function execution is separately tested by final_audit_matlab_fixture before reconstruction."
+}

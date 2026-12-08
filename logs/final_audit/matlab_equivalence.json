@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "native_matlab_version": "R2024b",
+  "native_matlab_full_version": "24.2.0.2712019 (R2024b)",
+  "rrr_rank5_max_abs_error": 5.795364188543317e-14,
+  "smoothing_max_abs_error": 2.7755575615628914e-17,
+  "predictor_max_abs_error": 4.440892098500721e-14,
+  "author_kernel_samples": 30,
+  "smoothing_lookahead_ms": 5,
+  "glmnet_seconds_per_fit_after_warmup": 0.03364183,
+  "note": "The author even-length convolution has one bin of look-ahead. Rasters use unsmoothed spikes. Strictly causal smoothing is reported as a baseline sensitivity."
+}

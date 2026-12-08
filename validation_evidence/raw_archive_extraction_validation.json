@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "archive_extraction_executed": true,
+  "published_archive_md5_verified_before_writes": true,
+  "raw_arrays_tables_sha256_verified": 936,
+  "raw_sessions": 39,
+  "preprocessing_from_newly_extracted_raw_sessions": 39,
+  "preprocessing_CSVs_byte_identical_to_clean_model_inputs": true,
+  "network_download_repeated": false,
+  "scope": "Fresh isolated extraction of the existing verified official nested archive, followed by direct raw/mask preprocessing. No historical processed files used."
+}

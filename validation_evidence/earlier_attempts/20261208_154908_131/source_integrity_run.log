@@ -1,0 +1,9 @@
+Archive MD5 independently rechecked.
+{
+  "archive_md5_rechecked": "e7b684888dfdc350e5b6a4baf04221e0",
+  "files_hashed": 1159,
+  "author_repository_commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+  "glmnet_repository_commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+  "printed_paper_neuron_counts_identical_to_released_masks": false,
+  "interpretation": "Released inclusion vectors are verified as source files, but do not by themselves establish identical final paper unit membership. Regional count discrepancies are retained and quantified."
+}

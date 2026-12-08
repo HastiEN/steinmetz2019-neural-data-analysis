@@ -1,0 +1,13 @@
+{
+  "session": "Lederberg_2017-12-08",
+  "discovery_trials": 136,
+  "evaluation_trials": 116,
+  "train_eligible_units": 358,
+  "source_included_units": 460,
+  "source_only_units": 128,
+  "train_only_units": 26,
+  "rows": 16817,
+  "population_units": 205,
+  "elapsed_seconds": 2.35,
+  "subject_filter_applied": true
+}

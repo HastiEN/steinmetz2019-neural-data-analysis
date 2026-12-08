@@ -1,0 +1,358 @@
+{
+  "stages": [
+    {
+      "started_utc": "2026-12-08T17:13:52.4422415Z",
+      "finished_utc": "2026-12-08T17:13:53.8225164Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_preflight.py",
+        "--mode",
+        "Resume"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:13:53.8281913Z",
+      "finished_utc": "2026-12-08T17:13:56.7397261Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_preprocess.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:13:56.7443922Z",
+      "finished_utc": "2026-12-08T17:14:10.4520487Z",
+      "arguments": [
+        "-batch",
+        "addpath('<PROJECT_ROOT>/scripts'); final_audit_matlab_fixture"
+      ],
+      "executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:14:10.4533505Z",
+      "finished_utc": "2026-12-08T17:14:12.1412987Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_validate_matlab.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:14:12.1424799Z",
+      "finished_utc": "2026-12-08T17:14:41.2659531Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_build_bank.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:14:41.2667463Z",
+      "finished_utc": "2026-12-08T17:15:06.9357480Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_source_integrity.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:06.9393858Z",
+      "finished_utc": "2026-12-08T17:15:08.2029590Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_cache.py",
+        "full"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "computed_outputs": 0,
+      "validated_outputs": 39,
+      "phase": "full",
+      "execution": "cache_reused",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:08.2160643Z",
+      "finished_utc": "2026-12-08T17:15:09.1138284Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_cache.py",
+        "full",
+        "--seal"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:09.1143358Z",
+      "finished_utc": "2026-12-08T17:15:15.8847056Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_nested_bases.py",
+        "exclude"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:15.8854975Z",
+      "finished_utc": "2026-12-08T17:15:20.5618325Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_cache.py",
+        "exclude"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "computed_outputs": 0,
+      "validated_outputs": 156,
+      "phase": "exclude",
+      "execution": "cache_reused",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:20.5724875Z",
+      "finished_utc": "2026-12-08T17:15:24.9582942Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_cache.py",
+        "exclude",
+        "--seal"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:24.9587755Z",
+      "finished_utc": "2026-12-08T17:15:31.1462755Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_nested_bases.py",
+        "residual"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:31.1468866Z",
+      "finished_utc": "2026-12-08T17:15:32.6573956Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_cache.py",
+        "nested"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "computed_outputs": 0,
+      "validated_outputs": 156,
+      "phase": "nested",
+      "execution": "cache_reused",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:32.6636650Z",
+      "finished_utc": "2026-12-08T17:15:34.0772319Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_cache.py",
+        "nested",
+        "--seal"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:34.0777113Z",
+      "finished_utc": "2026-12-08T17:15:35.0785607Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_cache.py",
+        "kernels"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "computed_outputs": 0,
+      "validated_outputs": 39,
+      "phase": "kernels",
+      "execution": "cache_reused",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:35.0860230Z",
+      "finished_utc": "2026-12-08T17:15:36.0753147Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_cache.py",
+        "kernels",
+        "--seal"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:15:36.0759229Z",
+      "finished_utc": "2026-12-08T17:18:15.1061968Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_population.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:18:15.1067241Z",
+      "finished_utc": "2026-12-08T17:18:16.4533282Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_population_summary.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:18:16.4540914Z",
+      "finished_utc": "2026-12-08T17:19:09.2381282Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_late_vispm.py",
+        "all"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:19:09.2387199Z",
+      "finished_utc": "2026-12-08T17:19:14.0771276Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_select_examples.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:19:14.0776556Z",
+      "finished_utc": "2026-12-08T17:19:18.2052371Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_evaluate_locked.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:19:18.2058609Z",
+      "finished_utc": "2026-12-08T17:19:41.1349928Z",
+      "arguments": [
+        "-batch",
+        "addpath('<PROJECT_ROOT>/scripts'); final_audit_lambda_sensitivity"
+      ],
+      "executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:19:41.1353616Z",
+      "finished_utc": "2026-12-08T17:19:41.7980477Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_finalize_panels.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:19:41.7985449Z",
+      "finished_utc": "2026-12-08T17:19:55.8252351Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_figures.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:19:55.8263147Z",
+      "finished_utc": "2026-12-08T17:19:56.4803584Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_behavior_concordance.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:19:56.4809525Z",
+      "finished_utc": "2026-12-08T17:20:07.3228393Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_validate_invariants.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:20:07.3233619Z",
+      "finished_utc": "2026-12-08T17:20:10.4886330Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_validate_artifacts.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:20:10.4893159Z",
+      "finished_utc": "2026-12-08T17:20:11.4561175Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_export_models.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:20:11.4564565Z",
+      "finished_utc": "2026-12-08T17:20:12.6541935Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_compare_frozen.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:20:12.6545831Z",
+      "finished_utc": "2026-12-08T17:20:13.1667369Z",
+      "arguments": [
+        "-m",
+        "ipykernel",
+        "install",
+        "--user",
+        "--name",
+        "ipm-project",
+        "--display-name",
+        "Python IPM Project"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:20:13.1671172Z",
+      "finished_utc": "2026-12-08T17:20:17.1931086Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_intro_notebooks.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:20:17.1935846Z",
+      "finished_utc": "2026-12-08T17:20:22.5461646Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_notebook.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    },
+    {
+      "started_utc": "2026-12-08T17:20:22.5464851Z",
+      "finished_utc": "2026-12-08T17:20:24.2578256Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_report.py"
+      ],
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "exit_code": 0
+    }
+  ],
+  "status": "passed",
+  "full_rebuild_executed": false,
+  "mode": "Resume"
+}

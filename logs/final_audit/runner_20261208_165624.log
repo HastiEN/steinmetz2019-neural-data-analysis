@@ -1,0 +1,122 @@
+{
+  "status": "passed",
+  "mode": "Resume",
+  "errors": [],
+  "details": {
+    "python_packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "pillow": "13.0.0",
+      "nbformat": "5.11.1",
+      "nbclient": "0.11.0",
+      "nbconvert": "7.17.2",
+      "ipykernel": "7.4.0",
+      "jupyter-client": "8.10.0",
+      "reportlab": "4.4.9",
+      "pypdf": "6.21.4",
+      "pypdfium2": "5.13.0"
+    },
+    "references": {
+      "steinmetz-et-al-2019": {
+        "commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+        "url": "https://github.com/nsteinme/steinmetz-et-al-2019",
+        "files_verified": 206,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      },
+      "glmnet_matlab": {
+        "commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+        "url": "https://github.com/lachioma/glmnet_matlab",
+        "files_verified": 40,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      }
+    },
+    "expected_raw_sessions": 39,
+    "matlab_executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe",
+    "matlab_live_test": "Not executed by static preflight. The mandatory final_audit_matlab_fixture stage tests MATLAB licensing, gausswin and the native glmnet MEX before any model estimation."
+  },
+  "scope": "Static prerequisites/source hashes. MATLAB license/MEX/function execution is separately tested by final_audit_matlab_fixture before reconstruction."
+}
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Cori_2016-12-14\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Cori_2016-12-17\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Cori_2016-12-18\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-01\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-02\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-04\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-05\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-15\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-16\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-17\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-18\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-05\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-06\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-07\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-10\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-11\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Moniz_2017-05-15\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Moniz_2017-05-16\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Moniz_2017-05-18\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Muller_2017-01-07\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Muller_2017-01-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Muller_2017-01-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-10\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-11\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-12\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-10-29\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-10-30\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-10-31\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-11-01\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-11-02\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-06\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-07\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Theiler_2017-10-11\trials.csv
+           one_fit_seconds: 0.2034
+           ten_fit_seconds: 0.1958
+    first_smoothed_nonzero: 49
+
+{'rrr_error': 5.795364188543317e-14, 'smooth_error': 2.7755575615628914e-17, 'design_error': 4.440892098500721e-14}
+{
+  "status": "passed",
+  "native_matlab_version": "R2024b",
+  "native_matlab_full_version": "24.2.0.2712019 (R2024b)",
+  "rrr_rank5_max_abs_error": 5.795364188543317e-14,
+  "smoothing_max_abs_error": 2.7755575615628914e-17,
+  "predictor_max_abs_error": 4.440892098500721e-14,
+  "author_kernel_samples": 30,
+  "smoothing_lookahead_ms": 5,
+  "glmnet_seconds_per_fit_after_warmup": 0.01957735,
+  "note": "The author even-length convolution has one bin of look-ahead. Rasters use unsmoothed spikes. Strictly causal smoothing is reported as a baseline sensitivity."
+}
+All39 banks and discovery-only RRR bases complete.
+Archive MD5 independently rechecked.
+{
+  "archive_md5_rechecked": "e7b684888dfdc350e5b6a4baf04221e0",
+  "files_hashed": 1159,
+  "author_repository_commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+  "glmnet_repository_commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+  "reference_verification": {
+    "steinmetz-et-al-2019": {
+      "commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+      "url": "https://github.com/nsteinme/steinmetz-et-al-2019",
+      "files_verified": 206,
+      "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+    },
+    "glmnet_matlab": {
+      "commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+      "url": "https://github.com/lachioma/glmnet_matlab",
+      "files_verified": 40,
+      "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+    }
+  },
+  "input_hashes_compared_with_pinned_snapshot": 1159,
+  "printed_paper_neuron_counts_identical_to_released_masks": false,
+  "interpretation": "Released inclusion vectors are verified as source files, but do not by themselves establish identical final paper unit membership. Regional count discrepancies are retained and quantified."
+}
+full: 39 validated cached outputs; 0 will be computed.

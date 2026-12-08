@@ -1,0 +1,34 @@
+[
+  {
+    "mode": "Review",
+    "inputs": "fresh extracted package; no raw dataset; no .git; no historical processed data",
+    "exit_code": 0,
+    "expected": "success with explicit raw skips",
+    "test_passed": true,
+    "log": "<PROJECT_ROOT>\\work\\standalone_audit_evidence\\fresh_without_raw_Review.log"
+  },
+  {
+    "mode": "Validate",
+    "inputs": "fresh extracted package; no raw dataset; no .git; no historical processed data",
+    "exit_code": 1,
+    "expected": "fail before computation, missing raw inputs",
+    "test_passed": true,
+    "log": "<PROJECT_ROOT>\\work\\standalone_audit_evidence\\fresh_without_raw_Validate.log"
+  },
+  {
+    "mode": "Resume",
+    "inputs": "fresh extracted package; no raw dataset; no .git; no historical processed data",
+    "exit_code": 1,
+    "expected": "fail before computation, missing raw inputs",
+    "test_passed": true,
+    "log": "<PROJECT_ROOT>\\work\\standalone_audit_evidence\\fresh_without_raw_Resume.log"
+  },
+  {
+    "mode": "Rebuild",
+    "inputs": "fresh extracted package; no raw dataset; no .git; no historical processed data",
+    "exit_code": 1,
+    "expected": "fail before computation, missing raw inputs",
+    "test_passed": true,
+    "log": "<PROJECT_ROOT>\\work\\standalone_audit_evidence\\fresh_without_raw_Rebuild.log"
+  }
+]

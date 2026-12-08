@@ -1,0 +1,480 @@
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Cori_2016-12-14\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Cori_2016-12-17\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Cori_2016-12-18\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-01\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-02\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-04\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Forssmann_2017-11-05\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-15\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-16\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-17\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Hench_2017-06-18\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-05\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-06\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-07\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-10\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Lederberg_2017-12-11\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Moniz_2017-05-15\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Moniz_2017-05-16\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Moniz_2017-05-18\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Muller_2017-01-07\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Muller_2017-01-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Muller_2017-01-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-10\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-11\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Radnitz_2017-01-12\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-10-29\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-10-30\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-10-31\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-11-01\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Richards_2017-11-02\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-06\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-07\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-08\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Tatum_2017-12-09\trials.csv
+<PROJECT_ROOT>\data\processed\final_audit_preprocessing\Theiler_2017-10-11\trials.csv
+           one_fit_seconds: 0.0775
+           ten_fit_seconds: 0.1392
+    first_smoothed_nonzero: 49
+
+{'rrr_error': 5.795364188543317e-14, 'smooth_error': 2.7755575615628914e-17, 'design_error': 4.440892098500721e-14}
+{
+  "status": "passed",
+  "native_matlab_version": "R2024b",
+  "rrr_rank5_max_abs_error": 5.795364188543317e-14,
+  "smoothing_max_abs_error": 2.7755575615628914e-17,
+  "predictor_max_abs_error": 4.440892098500721e-14,
+  "author_kernel_samples": 30,
+  "smoothing_lookahead_ms": 5,
+  "glmnet_seconds_per_fit_after_warmup": 0.013923830000000002,
+  "note": "The author even-length convolution has one bin of look-ahead. Rasters use unsmoothed spikes. Strictly causal smoothing will be evaluated as sensitivity."
+}
+Rebuilding Cori_2016-12-14: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Cori_2016-12-14\\bank_summary.json'
+{"session": "Cori_2016-12-14", "discovery_trials": 66, "evaluation_trials": 65, "train_eligible_units": 323, "source_included_units": 419, "source_only_units": 127, "train_only_units": 31, "rows": 9134, "population_units": 227, "elapsed_seconds": 1.73}
+Rebuilding Cori_2016-12-17: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Cori_2016-12-17\\bank_summary.json'
+{"session": "Cori_2016-12-17", "discovery_trials": 81, "evaluation_trials": 77, "train_eligible_units": 374, "source_included_units": 584, "source_only_units": 243, "train_only_units": 33, "rows": 11564, "population_units": 261, "elapsed_seconds": 1.88}
+Rebuilding Cori_2016-12-18: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Cori_2016-12-18\\bank_summary.json'
+{"session": "Cori_2016-12-18", "discovery_trials": 71, "evaluation_trials": 82, "train_eligible_units": 270, "source_included_units": 346, "source_only_units": 104, "train_only_units": 28, "rows": 10981, "population_units": 119, "elapsed_seconds": 1.63}
+Rebuilding Forssmann_2017-11-01: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Forssmann_2017-11-01\\bank_summary.json'
+{"session": "Forssmann_2017-11-01", "discovery_trials": 76, "evaluation_trials": 74, "train_eligible_units": 786, "source_included_units": 921, "source_only_units": 226, "train_only_units": 91, "rows": 12144, "population_units": 277, "elapsed_seconds": 3.49}
+Rebuilding Forssmann_2017-11-02: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Forssmann_2017-11-02\\bank_summary.json'
+{"session": "Forssmann_2017-11-02", "discovery_trials": 73, "evaluation_trials": 88, "train_eligible_units": 238, "source_included_units": 618, "source_only_units": 405, "train_only_units": 25, "rows": 12398, "population_units": 196, "elapsed_seconds": 2.54}
+Rebuilding Forssmann_2017-11-04: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Forssmann_2017-11-04\\bank_summary.json'
+{"session": "Forssmann_2017-11-04", "discovery_trials": 106, "evaluation_trials": 105, "train_eligible_units": 212, "source_included_units": 604, "source_only_units": 418, "train_only_units": 26, "rows": 15900, "population_units": 18, "elapsed_seconds": 2.63}
+Rebuilding Forssmann_2017-11-05: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Forssmann_2017-11-05\\bank_summary.json'
+{"session": "Forssmann_2017-11-05", "discovery_trials": 104, "evaluation_trials": 97, "train_eligible_units": 211, "source_included_units": 325, "source_only_units": 133, "train_only_units": 19, "rows": 15768, "population_units": 20, "elapsed_seconds": 1.43}
+Rebuilding Hench_2017-06-15: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Hench_2017-06-15\\bank_summary.json'
+{"session": "Hench_2017-06-15", "discovery_trials": 75, "evaluation_trials": 79, "train_eligible_units": 658, "source_included_units": 761, "source_only_units": 150, "train_only_units": 47, "rows": 10823, "population_units": 275, "elapsed_seconds": 3.11}
+Rebuilding Hench_2017-06-16: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Hench_2017-06-16\\bank_summary.json'
+{"session": "Hench_2017-06-16", "discovery_trials": 118, "evaluation_trials": 129, "train_eligible_units": 421, "source_included_units": 501, "source_only_units": 114, "train_only_units": 34, "rows": 16861, "population_units": 52, "elapsed_seconds": 2.87}
+Rebuilding Hench_2017-06-17: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Hench_2017-06-17\\bank_summary.json'
+{"session": "Hench_2017-06-17", "discovery_trials": 159, "evaluation_trials": 167, "train_eligible_units": 518, "source_included_units": 647, "source_only_units": 173, "train_only_units": 44, "rows": 25041, "population_units": 184, "elapsed_seconds": 4.45}
+Rebuilding Hench_2017-06-18: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Hench_2017-06-18\\bank_summary.json'
+{"session": "Hench_2017-06-18", "discovery_trials": 114, "evaluation_trials": 123, "train_eligible_units": 495, "source_included_units": 555, "source_only_units": 80, "train_only_units": 20, "rows": 16632, "population_units": 161, "elapsed_seconds": 2.86}
+Rebuilding Lederberg_2017-12-05: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Lederberg_2017-12-05\\bank_summary.json'
+{"session": "Lederberg_2017-12-05", "discovery_trials": 97, "evaluation_trials": 96, "train_eligible_units": 293, "source_included_units": 410, "source_only_units": 140, "train_only_units": 23, "rows": 11880, "population_units": 164, "elapsed_seconds": 2.25}
+Rebuilding Lederberg_2017-12-06: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Lederberg_2017-12-06\\bank_summary.json'
+{"session": "Lederberg_2017-12-06", "discovery_trials": 105, "evaluation_trials": 100, "train_eligible_units": 432, "source_included_units": 596, "source_only_units": 206, "train_only_units": 42, "rows": 12746, "population_units": 206, "elapsed_seconds": 2.7}
+Rebuilding Lederberg_2017-12-07: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Lederberg_2017-12-07\\bank_summary.json'
+{"session": "Lederberg_2017-12-07", "discovery_trials": 83, "evaluation_trials": 78, "train_eligible_units": 329, "source_included_units": 382, "source_only_units": 90, "train_only_units": 37, "rows": 10183, "population_units": 240, "elapsed_seconds": 2.02}
+Rebuilding Lederberg_2017-12-08: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Lederberg_2017-12-08\\bank_summary.json'
+{"session": "Lederberg_2017-12-08", "discovery_trials": 136, "evaluation_trials": 116, "train_eligible_units": 358, "source_included_units": 460, "source_only_units": 128, "train_only_units": 26, "rows": 16817, "population_units": 205, "elapsed_seconds": 2.21}
+Rebuilding Lederberg_2017-12-09: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Lederberg_2017-12-09\\bank_summary.json'
+{"session": "Lederberg_2017-12-09", "discovery_trials": 90, "evaluation_trials": 86, "train_eligible_units": 215, "source_included_units": 279, "source_only_units": 80, "train_only_units": 16, "rows": 11485, "population_units": 46, "elapsed_seconds": 1.28}
+Rebuilding Lederberg_2017-12-10: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Lederberg_2017-12-10\\bank_summary.json'
+{"session": "Lederberg_2017-12-10", "discovery_trials": 83, "evaluation_trials": 70, "train_eligible_units": 106, "source_included_units": 270, "source_only_units": 172, "train_only_units": 8, "rows": 9570, "population_units": 0, "elapsed_seconds": 0.89}
+Rebuilding Lederberg_2017-12-11: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Lederberg_2017-12-11\\bank_summary.json'
+{"session": "Lederberg_2017-12-11", "discovery_trials": 109, "evaluation_trials": 105, "train_eligible_units": 417, "source_included_units": 591, "source_only_units": 210, "train_only_units": 36, "rows": 13403, "population_units": 208, "elapsed_seconds": 2.7}
+Rebuilding Moniz_2017-05-15: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Moniz_2017-05-15\\bank_summary.json'
+{"session": "Moniz_2017-05-15", "discovery_trials": 85, "evaluation_trials": 72, "train_eligible_units": 295, "source_included_units": 380, "source_only_units": 112, "train_only_units": 27, "rows": 12521, "population_units": 145, "elapsed_seconds": 1.23}
+Rebuilding Moniz_2017-05-16: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Moniz_2017-05-16\\bank_summary.json'
+{"session": "Moniz_2017-05-16", "discovery_trials": 84, "evaluation_trials": 89, "train_eligible_units": 310, "source_included_units": 453, "source_only_units": 181, "train_only_units": 38, "rows": 14482, "population_units": 246, "elapsed_seconds": 1.77}
+Rebuilding Moniz_2017-05-18: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Moniz_2017-05-18\\bank_summary.json'
+{"session": "Moniz_2017-05-18", "discovery_trials": 41, "evaluation_trials": 34, "train_eligible_units": 243, "source_included_units": 327, "source_only_units": 106, "train_only_units": 22, "rows": 6099, "population_units": 0, "elapsed_seconds": 0.67}
+Rebuilding Muller_2017-01-07: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Muller_2017-01-07\\bank_summary.json'
+{"session": "Muller_2017-01-07", "discovery_trials": 157, "evaluation_trials": 157, "train_eligible_units": 328, "source_included_units": 391, "source_only_units": 82, "train_only_units": 19, "rows": 22977, "population_units": 199, "elapsed_seconds": 2.5}
+Rebuilding Muller_2017-01-08: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Muller_2017-01-08\\bank_summary.json'
+{"session": "Muller_2017-01-08", "discovery_trials": 47, "evaluation_trials": 51, "train_eligible_units": 241, "source_included_units": 551, "source_only_units": 364, "train_only_units": 54, "rows": 7436, "population_units": 109, "elapsed_seconds": 1.66}
+Rebuilding Muller_2017-01-09: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Muller_2017-01-09\\bank_summary.json'
+{"session": "Muller_2017-01-09", "discovery_trials": 58, "evaluation_trials": 55, "train_eligible_units": 312, "source_included_units": 445, "source_only_units": 195, "train_only_units": 62, "rows": 9188, "population_units": 237, "elapsed_seconds": 1.94}
+Rebuilding Radnitz_2017-01-08: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Radnitz_2017-01-08\\bank_summary.json'
+{"session": "Radnitz_2017-01-08", "discovery_trials": 88, "evaluation_trials": 99, "train_eligible_units": 470, "source_included_units": 553, "source_only_units": 115, "train_only_units": 32, "rows": 13335, "population_units": 366, "elapsed_seconds": 2.55}
+Rebuilding Radnitz_2017-01-09: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Radnitz_2017-01-09\\bank_summary.json'
+{"session": "Radnitz_2017-01-09", "discovery_trials": 69, "evaluation_trials": 61, "train_eligible_units": 455, "source_included_units": 682, "source_only_units": 250, "train_only_units": 23, "rows": 8970, "population_units": 522, "elapsed_seconds": 1.65}
+Rebuilding Radnitz_2017-01-10: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Radnitz_2017-01-10\\bank_summary.json'
+{"session": "Radnitz_2017-01-10", "discovery_trials": 83, "evaluation_trials": 92, "train_eligible_units": 196, "source_included_units": 277, "source_only_units": 98, "train_only_units": 17, "rows": 13386, "population_units": 59, "elapsed_seconds": 2.11}
+Rebuilding Radnitz_2017-01-11: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Radnitz_2017-01-11\\bank_summary.json'
+{"session": "Radnitz_2017-01-11", "discovery_trials": 36, "evaluation_trials": 40, "train_eligible_units": 199, "source_included_units": 282, "source_only_units": 103, "train_only_units": 20, "rows": 6193, "population_units": 171, "elapsed_seconds": 0.91}
+Rebuilding Radnitz_2017-01-12: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Radnitz_2017-01-12\\bank_summary.json'
+{"session": "Radnitz_2017-01-12", "discovery_trials": 32, "evaluation_trials": 33, "train_eligible_units": 328, "source_included_units": 430, "source_only_units": 123, "train_only_units": 21, "rows": 4665, "population_units": 158, "elapsed_seconds": 1.03}
+Rebuilding Richards_2017-10-29: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Richards_2017-10-29\\bank_summary.json'
+{"session": "Richards_2017-10-29", "discovery_trials": 25, "evaluation_trials": 37, "train_eligible_units": 266, "source_included_units": 407, "source_only_units": 201, "train_only_units": 60, "rows": 4718, "population_units": 160, "elapsed_seconds": 1.43}
+Rebuilding Richards_2017-10-30: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Richards_2017-10-30\\bank_summary.json'
+{"session": "Richards_2017-10-30", "discovery_trials": 81, "evaluation_trials": 73, "train_eligible_units": 459, "source_included_units": 540, "source_only_units": 132, "train_only_units": 51, "rows": 10603, "population_units": 200, "elapsed_seconds": 2.2}
+Rebuilding Richards_2017-10-31: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Richards_2017-10-31\\bank_summary.json'
+{"session": "Richards_2017-10-31", "discovery_trials": 85, "evaluation_trials": 89, "train_eligible_units": 225, "source_included_units": 281, "source_only_units": 82, "train_only_units": 26, "rows": 12364, "population_units": 99, "elapsed_seconds": 1.08}
+Rebuilding Richards_2017-11-01: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Richards_2017-11-01\\bank_summary.json'
+{"session": "Richards_2017-11-01", "discovery_trials": 64, "evaluation_trials": 66, "train_eligible_units": 225, "source_included_units": 290, "source_only_units": 91, "train_only_units": 26, "rows": 9822, "population_units": 227, "elapsed_seconds": 1.16}
+Rebuilding Richards_2017-11-02: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Richards_2017-11-02\\bank_summary.json'
+{"session": "Richards_2017-11-02", "discovery_trials": 73, "evaluation_trials": 93, "train_eligible_units": 192, "source_included_units": 315, "source_only_units": 149, "train_only_units": 26, "rows": 13758, "population_units": 11, "elapsed_seconds": 1.17}
+Rebuilding Tatum_2017-12-06: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Tatum_2017-12-06\\bank_summary.json'
+{"session": "Tatum_2017-12-06", "discovery_trials": 91, "evaluation_trials": 85, "train_eligible_units": 381, "source_included_units": 473, "source_only_units": 124, "train_only_units": 32, "rows": 11269, "population_units": 76, "elapsed_seconds": 2.41}
+Rebuilding Tatum_2017-12-07: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Tatum_2017-12-07\\bank_summary.json'
+{"session": "Tatum_2017-12-07", "discovery_trials": 63, "evaluation_trials": 64, "train_eligible_units": 224, "source_included_units": 326, "source_only_units": 127, "train_only_units": 25, "rows": 8649, "population_units": 138, "elapsed_seconds": 1.92}
+Rebuilding Tatum_2017-12-08: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Tatum_2017-12-08\\bank_summary.json'
+{"session": "Tatum_2017-12-08", "discovery_trials": 54, "evaluation_trials": 38, "train_eligible_units": 349, "source_included_units": 444, "source_only_units": 142, "train_only_units": 47, "rows": 6132, "population_units": 166, "elapsed_seconds": 2.33}
+Rebuilding Tatum_2017-12-09: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Tatum_2017-12-09\\bank_summary.json'
+{"session": "Tatum_2017-12-09", "discovery_trials": 49, "evaluation_trials": 45, "train_eligible_units": 130, "source_included_units": 363, "source_only_units": 254, "train_only_units": 21, "rows": 6634, "population_units": 94, "elapsed_seconds": 1.06}
+Rebuilding Theiler_2017-10-11: FileNotFoundError: [Errno 2] No such file or directory: 'D:\\IPM-PROJECT\\work\\standalone_v3_1796744740675829600\\submission\\data\\processed\\final_audit\\Theiler_2017-10-11\\bank_summary.json'
+{"session": "Theiler_2017-10-11", "discovery_trials": 125, "evaluation_trials": 128, "train_eligible_units": 383, "source_included_units": 769, "source_only_units": 413, "train_only_units": 27, "rows": 19123, "population_units": 192, "elapsed_seconds": 4.11}
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+<PROJECT_ROOT>\scripts\final_audit_build_bank.py:154: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(dest/'kernel_bank.mat')
+All39 banks and discovery-only RRR bases complete.
+Archive MD5 independently rechecked.
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\scripts\final_audit_source_integrity.py", line 36, in <module>
+    pd.DataFrame(rows).to_csv(ROOT/'figures'/'final_audit'/'unit_mask_vs_paper_counts.csv',index=False)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv\Lib\site-packages\pandas\core\generic.py", line 4026, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PROJECT_ROOT>\.venv\Lib\site-packages\pandas\io\formats\format.py", line 1027, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<PROJECT_ROOT>\.venv\Lib\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "<PROJECT_ROOT>\.venv\Lib\site-packages\pandas\io\common.py", line 805, in get_handle
+    check_parent_directory(str(handle))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\.venv\Lib\site-packages\pandas\io\common.py", line 662, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: '<PROJECT_ROOT>\figures\final_audit'

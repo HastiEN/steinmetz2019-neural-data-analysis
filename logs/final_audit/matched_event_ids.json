@@ -1,0 +1,9991 @@
+{
+  "Cori_2016-12-14": {
+    "primary": {
+      "Go": [
+        1,
+        2,
+        9,
+        15,
+        17,
+        42,
+        45,
+        50,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        60,
+        61,
+        65,
+        74,
+        76,
+        83,
+        84,
+        88,
+        94,
+        104,
+        106,
+        123,
+        124,
+        134,
+        140,
+        155
+      ],
+      "Miss": [
+        69,
+        78,
+        80,
+        81,
+        82,
+        98,
+        100,
+        107,
+        108,
+        126,
+        130,
+        132,
+        139,
+        141,
+        142,
+        143,
+        144,
+        149,
+        157,
+        162,
+        164,
+        169,
+        172,
+        175,
+        176,
+        178,
+        185,
+        187,
+        189,
+        193
+      ],
+      "Passive": [
+        10,
+        30,
+        31,
+        35,
+        37,
+        38,
+        42,
+        50,
+        55,
+        57,
+        61,
+        63,
+        65,
+        73,
+        79,
+        89,
+        90,
+        94,
+        106,
+        107,
+        110,
+        111,
+        112,
+        113,
+        116,
+        118,
+        131,
+        138,
+        144,
+        149
+      ]
+    },
+    "joint": {
+      "Go": [
+        1,
+        2,
+        30,
+        38,
+        42,
+        45,
+        50,
+        54,
+        56,
+        58,
+        59,
+        60,
+        65,
+        74,
+        88,
+        94,
+        104,
+        114,
+        124,
+        127,
+        165
+      ],
+      "Miss": [
+        69,
+        80,
+        81,
+        82,
+        107,
+        108,
+        126,
+        130,
+        132,
+        141,
+        142,
+        143,
+        144,
+        149,
+        157,
+        162,
+        164,
+        169,
+        178,
+        189,
+        193
+      ],
+      "Passive": [
+        0,
+        6,
+        26,
+        29,
+        46,
+        54,
+        63,
+        65,
+        86,
+        89,
+        90,
+        94,
+        99,
+        100,
+        107,
+        116,
+        129,
+        136,
+        137,
+        138,
+        147
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 13,
+        "available_Miss": 3,
+        "available_Passive": 40,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 13,
+        "available_Miss": 13,
+        "available_Passive": 40,
+        "selected_each": 13
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 20,
+        "available_Miss": 14,
+        "available_Passive": 40,
+        "selected_each": 14
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 6,
+        "available_Miss": 9,
+        "available_Passive": 10,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 12,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 4,
+        "available_Miss": 9,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Cori_2016-12-17": {
+    "primary": {
+      "Go": [
+        0,
+        12,
+        13,
+        15,
+        16,
+        25,
+        32,
+        41,
+        44,
+        45,
+        53,
+        56,
+        63,
+        67,
+        72,
+        74,
+        79,
+        80,
+        82,
+        83,
+        85,
+        100,
+        110,
+        115,
+        130,
+        166,
+        185,
+        194,
+        202,
+        210,
+        211,
+        213,
+        215,
+        218,
+        228,
+        240
+      ],
+      "Miss": [
+        75,
+        90,
+        91,
+        92,
+        97,
+        101,
+        112,
+        123,
+        131,
+        134,
+        136,
+        138,
+        139,
+        140,
+        144,
+        160,
+        161,
+        163,
+        176,
+        178,
+        182,
+        187,
+        188,
+        191,
+        192,
+        200,
+        201,
+        206,
+        212,
+        216,
+        217,
+        220,
+        224,
+        230,
+        231,
+        235
+      ],
+      "Passive": [
+        5,
+        6,
+        9,
+        15,
+        18,
+        23,
+        24,
+        27,
+        36,
+        43,
+        46,
+        53,
+        59,
+        63,
+        68,
+        71,
+        72,
+        82,
+        83,
+        86,
+        89,
+        94,
+        100,
+        102,
+        107,
+        109,
+        124,
+        126,
+        128,
+        133,
+        139,
+        142,
+        145,
+        146,
+        147,
+        149
+      ]
+    },
+    "joint": {
+      "Go": [
+        10,
+        12,
+        13,
+        15,
+        16,
+        22,
+        25,
+        41,
+        44,
+        53,
+        56,
+        63,
+        65,
+        72,
+        74,
+        79,
+        80,
+        82,
+        83,
+        85,
+        100,
+        103,
+        110,
+        115,
+        130,
+        166,
+        202,
+        210,
+        213,
+        218,
+        228,
+        240
+      ],
+      "Miss": [
+        90,
+        91,
+        92,
+        97,
+        101,
+        112,
+        134,
+        136,
+        138,
+        139,
+        143,
+        144,
+        160,
+        161,
+        163,
+        176,
+        178,
+        182,
+        187,
+        189,
+        191,
+        192,
+        193,
+        200,
+        201,
+        204,
+        212,
+        216,
+        217,
+        220,
+        230,
+        231
+      ],
+      "Passive": [
+        0,
+        19,
+        24,
+        27,
+        36,
+        38,
+        41,
+        50,
+        51,
+        54,
+        62,
+        63,
+        68,
+        71,
+        73,
+        74,
+        75,
+        82,
+        86,
+        88,
+        89,
+        104,
+        108,
+        109,
+        114,
+        115,
+        133,
+        136,
+        138,
+        141,
+        143,
+        147
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 13,
+        "available_Miss": 13,
+        "available_Passive": 40,
+        "selected_each": 13
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 11,
+        "available_Miss": 15,
+        "available_Passive": 40,
+        "selected_each": 11
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 19,
+        "available_Miss": 12,
+        "available_Passive": 40,
+        "selected_each": 12
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 7,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 9,
+        "available_Miss": 7,
+        "available_Passive": 10,
+        "selected_each": 7
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 6,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Cori_2016-12-18": {
+    "primary": {
+      "Go": [
+        4,
+        6,
+        7,
+        12,
+        13,
+        17,
+        21,
+        38,
+        44,
+        53,
+        55,
+        68,
+        75,
+        76,
+        82,
+        106,
+        110,
+        119,
+        120,
+        122,
+        145,
+        159,
+        161,
+        167,
+        190
+      ],
+      "Miss": [
+        66,
+        80,
+        85,
+        86,
+        90,
+        92,
+        94,
+        141,
+        160,
+        162,
+        168,
+        176,
+        178,
+        182,
+        185,
+        189,
+        191,
+        193,
+        194,
+        207,
+        208,
+        211,
+        212,
+        213,
+        219
+      ],
+      "Passive": [
+        4,
+        7,
+        11,
+        18,
+        22,
+        26,
+        30,
+        34,
+        43,
+        50,
+        53,
+        57,
+        64,
+        77,
+        79,
+        84,
+        86,
+        89,
+        91,
+        99,
+        114,
+        116,
+        138,
+        141,
+        146
+      ]
+    },
+    "joint": {
+      "Go": [
+        6,
+        7,
+        12,
+        16,
+        17,
+        19,
+        44,
+        46,
+        54,
+        55,
+        69,
+        75,
+        106,
+        110,
+        119,
+        130,
+        145,
+        150,
+        157,
+        167,
+        186,
+        190
+      ],
+      "Miss": [
+        80,
+        85,
+        86,
+        90,
+        92,
+        141,
+        162,
+        168,
+        176,
+        178,
+        182,
+        189,
+        191,
+        193,
+        194,
+        207,
+        208,
+        211,
+        212,
+        213,
+        217,
+        219
+      ],
+      "Passive": [
+        5,
+        9,
+        11,
+        16,
+        22,
+        27,
+        38,
+        48,
+        50,
+        56,
+        65,
+        71,
+        86,
+        100,
+        103,
+        110,
+        116,
+        124,
+        126,
+        131,
+        145,
+        146
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 10,
+        "available_Miss": 11,
+        "available_Passive": 40,
+        "selected_each": 10
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 17,
+        "available_Miss": 9,
+        "available_Passive": 40,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 24,
+        "available_Miss": 6,
+        "available_Passive": 40,
+        "selected_each": 6
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 0,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 6,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 11,
+        "available_Miss": 7,
+        "available_Passive": 10,
+        "selected_each": 7
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 9,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 6,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      }
+    ]
+  },
+  "Forssmann_2017-11-01": {
+    "primary": {
+      "Go": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        8,
+        9,
+        10,
+        15,
+        25,
+        27,
+        30,
+        31,
+        35,
+        38,
+        45,
+        47,
+        53,
+        66,
+        73,
+        75,
+        78,
+        79,
+        89,
+        90,
+        92,
+        94,
+        95,
+        96,
+        98,
+        115,
+        116,
+        129,
+        131,
+        135,
+        137
+      ],
+      "Miss": [
+        18,
+        26,
+        55,
+        56,
+        82,
+        117,
+        125,
+        128,
+        138,
+        139,
+        145,
+        155,
+        156,
+        158,
+        161,
+        165,
+        172,
+        175,
+        181,
+        185,
+        187,
+        188,
+        190,
+        191,
+        194,
+        197,
+        199,
+        205,
+        207,
+        219,
+        220,
+        222,
+        225,
+        230,
+        238,
+        242
+      ],
+      "Passive": [
+        3,
+        7,
+        15,
+        16,
+        21,
+        23,
+        24,
+        25,
+        30,
+        31,
+        32,
+        33,
+        38,
+        45,
+        49,
+        50,
+        51,
+        52,
+        54,
+        59,
+        61,
+        62,
+        63,
+        64,
+        66,
+        67,
+        71,
+        73,
+        77,
+        79,
+        87,
+        89,
+        92,
+        103,
+        105,
+        109
+      ]
+    },
+    "joint": {
+      "Go": [
+        1,
+        8,
+        10,
+        25,
+        35,
+        38,
+        45,
+        53,
+        65,
+        66,
+        79,
+        89,
+        95,
+        98,
+        101,
+        116,
+        127,
+        135,
+        167
+      ],
+      "Miss": [
+        18,
+        22,
+        26,
+        58,
+        97,
+        117,
+        128,
+        161,
+        172,
+        175,
+        185,
+        188,
+        190,
+        194,
+        207,
+        219,
+        225,
+        238,
+        243
+      ],
+      "Passive": [
+        3,
+        7,
+        12,
+        15,
+        32,
+        33,
+        46,
+        48,
+        50,
+        57,
+        62,
+        69,
+        72,
+        73,
+        76,
+        77,
+        92,
+        99,
+        109
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 12,
+        "available_Miss": 21,
+        "available_Passive": 20,
+        "selected_each": 12
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 18,
+        "available_Miss": 10,
+        "available_Passive": 20,
+        "selected_each": 10
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 24,
+        "available_Miss": 14,
+        "available_Passive": 60,
+        "selected_each": 14
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 4,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 0,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 6,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 8,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 5,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 6,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 7,
+        "available_Miss": 5,
+        "available_Passive": 50,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Forssmann_2017-11-02": {
+    "primary": {
+      "Go": [
+        13,
+        15,
+        33,
+        36,
+        38,
+        55,
+        58,
+        65,
+        66,
+        72,
+        79,
+        80,
+        83,
+        88,
+        96,
+        97,
+        100,
+        104,
+        110,
+        115,
+        119,
+        131,
+        140,
+        141,
+        147,
+        150,
+        151,
+        153,
+        155,
+        156,
+        162,
+        164,
+        165,
+        166,
+        167,
+        170,
+        180,
+        193
+      ],
+      "Miss": [
+        2,
+        28,
+        29,
+        30,
+        41,
+        52,
+        56,
+        63,
+        95,
+        99,
+        108,
+        120,
+        136,
+        144,
+        145,
+        163,
+        168,
+        169,
+        174,
+        176,
+        178,
+        185,
+        194,
+        197,
+        198,
+        199,
+        206,
+        216,
+        218,
+        220,
+        223,
+        224,
+        227,
+        230,
+        234,
+        240,
+        244,
+        246
+      ],
+      "Passive": [
+        1,
+        4,
+        5,
+        8,
+        10,
+        13,
+        14,
+        19,
+        25,
+        30,
+        34,
+        37,
+        38,
+        45,
+        46,
+        48,
+        50,
+        51,
+        52,
+        61,
+        62,
+        63,
+        66,
+        68,
+        71,
+        75,
+        78,
+        81,
+        82,
+        84,
+        86,
+        88,
+        92,
+        93,
+        95,
+        103,
+        107,
+        108
+      ]
+    },
+    "joint": {
+      "Go": [
+        0,
+        15,
+        55,
+        72,
+        79,
+        97,
+        100,
+        151,
+        152,
+        155,
+        162,
+        165,
+        166,
+        167,
+        180
+      ],
+      "Miss": [
+        144,
+        145,
+        163,
+        168,
+        169,
+        178,
+        185,
+        198,
+        199,
+        206,
+        216,
+        218,
+        224,
+        227,
+        240
+      ],
+      "Passive": [
+        1,
+        9,
+        10,
+        15,
+        19,
+        21,
+        37,
+        61,
+        71,
+        72,
+        81,
+        84,
+        88,
+        93,
+        105
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 14,
+        "available_Miss": 13,
+        "available_Passive": 20,
+        "selected_each": 13
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 18,
+        "available_Miss": 15,
+        "available_Passive": 20,
+        "selected_each": 15
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 37,
+        "available_Miss": 10,
+        "available_Passive": 60,
+        "selected_each": 10
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 6,
+        "available_Miss": 7,
+        "available_Passive": 10,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 8,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 5,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 1,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 12,
+        "available_Miss": 3,
+        "available_Passive": 50,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 11,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 9,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 5,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      }
+    ]
+  },
+  "Forssmann_2017-11-04": {
+    "primary": {
+      "Go": [
+        3,
+        8,
+        15,
+        22,
+        26,
+        34,
+        38,
+        41,
+        43,
+        46,
+        71,
+        78,
+        79,
+        84,
+        85,
+        88,
+        96,
+        97,
+        98,
+        101,
+        102,
+        104,
+        105,
+        107,
+        114,
+        115,
+        122,
+        123,
+        124,
+        128,
+        133,
+        134,
+        137,
+        153,
+        156,
+        158,
+        159,
+        165,
+        170,
+        179,
+        183,
+        184,
+        196,
+        199,
+        209,
+        224,
+        226,
+        236,
+        282
+      ],
+      "Miss": [
+        27,
+        33,
+        39,
+        42,
+        51,
+        52,
+        56,
+        59,
+        65,
+        108,
+        109,
+        120,
+        127,
+        129,
+        144,
+        150,
+        151,
+        167,
+        173,
+        185,
+        204,
+        207,
+        210,
+        214,
+        216,
+        217,
+        219,
+        220,
+        225,
+        227,
+        229,
+        237,
+        238,
+        240,
+        241,
+        244,
+        259,
+        260,
+        262,
+        264,
+        265,
+        266,
+        267,
+        268,
+        270,
+        271,
+        283,
+        285,
+        287
+      ],
+      "Passive": [
+        3,
+        5,
+        8,
+        9,
+        10,
+        15,
+        17,
+        21,
+        22,
+        25,
+        26,
+        28,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        38,
+        39,
+        41,
+        43,
+        46,
+        51,
+        52,
+        53,
+        54,
+        61,
+        63,
+        65,
+        68,
+        71,
+        72,
+        75,
+        78,
+        81,
+        82,
+        85,
+        86,
+        87,
+        88,
+        90,
+        92,
+        97,
+        100,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    "joint": {
+      "Go": [
+        26,
+        34,
+        46,
+        62,
+        68,
+        79,
+        84,
+        88,
+        101,
+        104,
+        114,
+        123,
+        133,
+        137,
+        159,
+        164,
+        192,
+        199,
+        213,
+        226,
+        235,
+        236
+      ],
+      "Miss": [
+        33,
+        39,
+        42,
+        56,
+        120,
+        127,
+        144,
+        150,
+        151,
+        173,
+        216,
+        220,
+        225,
+        237,
+        238,
+        259,
+        260,
+        270,
+        271,
+        274,
+        283,
+        287
+      ],
+      "Passive": [
+        4,
+        8,
+        10,
+        12,
+        17,
+        21,
+        22,
+        31,
+        34,
+        46,
+        52,
+        54,
+        60,
+        62,
+        70,
+        71,
+        72,
+        74,
+        88,
+        90,
+        102,
+        105
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 26,
+        "available_Miss": 21,
+        "available_Passive": 20,
+        "selected_each": 20
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 23,
+        "available_Miss": 16,
+        "available_Passive": 20,
+        "selected_each": 16
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 35,
+        "available_Miss": 13,
+        "available_Passive": 60,
+        "selected_each": 13
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 8,
+        "available_Miss": 7,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 12,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 6,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 6,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 8,
+        "available_Miss": 4,
+        "available_Passive": 50,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 12,
+        "available_Miss": 5,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Forssmann_2017-11-05": {
+    "primary": {
+      "Go": [
+        6,
+        8,
+        15,
+        27,
+        29,
+        42,
+        44,
+        52,
+        65,
+        76,
+        79,
+        84,
+        100,
+        103,
+        113,
+        114,
+        115,
+        127,
+        130,
+        133,
+        137,
+        140,
+        141,
+        149,
+        160,
+        168,
+        170,
+        180,
+        182,
+        187,
+        200,
+        205,
+        229
+      ],
+      "Miss": [
+        0,
+        17,
+        28,
+        54,
+        70,
+        120,
+        132,
+        143,
+        144,
+        154,
+        156,
+        157,
+        162,
+        163,
+        167,
+        197,
+        198,
+        199,
+        203,
+        204,
+        206,
+        211,
+        212,
+        213,
+        214,
+        217,
+        218,
+        219,
+        221,
+        224,
+        235,
+        236,
+        237
+      ],
+      "Passive": [
+        2,
+        4,
+        6,
+        10,
+        15,
+        16,
+        19,
+        22,
+        28,
+        30,
+        32,
+        34,
+        39,
+        40,
+        43,
+        45,
+        60,
+        62,
+        65,
+        66,
+        72,
+        73,
+        85,
+        87,
+        88,
+        92,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        105
+      ]
+    },
+    "joint": {
+      "Go": [
+        27,
+        30,
+        44,
+        79,
+        99,
+        113,
+        114,
+        116,
+        127,
+        129,
+        130,
+        133,
+        137,
+        140,
+        141,
+        178,
+        186,
+        200,
+        229
+      ],
+      "Miss": [
+        0,
+        17,
+        28,
+        54,
+        157,
+        162,
+        163,
+        167,
+        199,
+        204,
+        206,
+        211,
+        212,
+        217,
+        218,
+        221,
+        235,
+        236,
+        237
+      ],
+      "Passive": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8,
+        15,
+        19,
+        23,
+        43,
+        55,
+        59,
+        62,
+        82,
+        84,
+        92,
+        100,
+        103,
+        107
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 24,
+        "available_Miss": 6,
+        "available_Passive": 20,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 26,
+        "available_Miss": 14,
+        "available_Passive": 20,
+        "selected_each": 14
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 25,
+        "available_Miss": 13,
+        "available_Passive": 60,
+        "selected_each": 13
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 10,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 10,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 7,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 9,
+        "available_Miss": 5,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 5,
+        "available_Passive": 50,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 7,
+        "available_Miss": 6,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 10,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      }
+    ]
+  },
+  "Hench_2017-06-15": {
+    "primary": {
+      "Go": [
+        6,
+        8,
+        11,
+        13,
+        17,
+        22,
+        24,
+        34,
+        56,
+        63,
+        76,
+        80,
+        89,
+        92,
+        100,
+        116,
+        122,
+        125,
+        133,
+        139,
+        156,
+        160,
+        223
+      ],
+      "Miss": [
+        0,
+        12,
+        45,
+        69,
+        78,
+        79,
+        85,
+        101,
+        106,
+        119,
+        149,
+        161,
+        165,
+        181,
+        182,
+        202,
+        204,
+        207,
+        209,
+        218,
+        222,
+        233,
+        234
+      ],
+      "Passive": [
+        0,
+        4,
+        5,
+        23,
+        27,
+        28,
+        41,
+        46,
+        55,
+        57,
+        58,
+        62,
+        69,
+        81,
+        85,
+        88,
+        89,
+        94,
+        95,
+        97,
+        102,
+        105,
+        106
+      ]
+    },
+    "joint": {
+      "Go": [
+        8,
+        19,
+        28,
+        34,
+        35,
+        56,
+        58,
+        76,
+        80,
+        89,
+        92,
+        94,
+        116,
+        123,
+        125,
+        135,
+        144,
+        173,
+        205
+      ],
+      "Miss": [
+        0,
+        12,
+        45,
+        69,
+        78,
+        79,
+        101,
+        106,
+        119,
+        161,
+        165,
+        181,
+        182,
+        202,
+        204,
+        218,
+        222,
+        233,
+        234
+      ],
+      "Passive": [
+        3,
+        5,
+        13,
+        30,
+        42,
+        44,
+        45,
+        52,
+        54,
+        55,
+        56,
+        62,
+        67,
+        69,
+        74,
+        75,
+        81,
+        90,
+        105
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 14,
+        "available_Miss": 7,
+        "available_Passive": 20,
+        "selected_each": 7
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 19,
+        "available_Miss": 8,
+        "available_Passive": 20,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 25,
+        "available_Miss": 8,
+        "available_Passive": 60,
+        "selected_each": 8
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 10,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 8,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 12,
+        "available_Miss": 5,
+        "available_Passive": 50,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 9,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Hench_2017-06-16": {
+    "primary": {
+      "Go": [
+        18,
+        26,
+        33,
+        37,
+        43,
+        44,
+        46,
+        77,
+        83,
+        93,
+        101,
+        113,
+        119,
+        153,
+        172,
+        180,
+        210,
+        217,
+        229,
+        232,
+        238,
+        240,
+        245,
+        250,
+        252,
+        285,
+        289,
+        293,
+        336
+      ],
+      "Miss": [
+        0,
+        53,
+        79,
+        89,
+        129,
+        131,
+        139,
+        152,
+        157,
+        161,
+        176,
+        205,
+        208,
+        224,
+        254,
+        259,
+        260,
+        287,
+        295,
+        296,
+        298,
+        299,
+        313,
+        316,
+        319,
+        330,
+        343,
+        349,
+        353
+      ],
+      "Passive": [
+        3,
+        8,
+        9,
+        12,
+        17,
+        19,
+        23,
+        24,
+        31,
+        33,
+        52,
+        57,
+        59,
+        64,
+        68,
+        72,
+        73,
+        77,
+        85,
+        86,
+        87,
+        88,
+        90,
+        97,
+        101,
+        103,
+        105,
+        108,
+        109
+      ]
+    },
+    "joint": {
+      "Go": [
+        18,
+        42,
+        46,
+        49,
+        67,
+        83,
+        84,
+        186,
+        212,
+        226,
+        233,
+        240,
+        251,
+        252,
+        258,
+        271,
+        285,
+        293,
+        302,
+        317,
+        339,
+        346
+      ],
+      "Miss": [
+        0,
+        79,
+        89,
+        129,
+        131,
+        139,
+        152,
+        157,
+        161,
+        176,
+        205,
+        208,
+        287,
+        295,
+        296,
+        298,
+        299,
+        313,
+        316,
+        343,
+        349,
+        353
+      ],
+      "Passive": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        13,
+        18,
+        23,
+        29,
+        32,
+        52,
+        54,
+        55,
+        63,
+        77,
+        81,
+        87,
+        93,
+        95,
+        104,
+        105,
+        108
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 41,
+        "available_Miss": 13,
+        "available_Passive": 20,
+        "selected_each": 13
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 27,
+        "available_Miss": 6,
+        "available_Passive": 20,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 31,
+        "available_Miss": 10,
+        "available_Passive": 60,
+        "selected_each": 10
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 11,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 25,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 14,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 6,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 13,
+        "available_Miss": 8,
+        "available_Passive": 50,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 10,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Hench_2017-06-17": {
+    "primary": {
+      "Go": [
+        0,
+        6,
+        16,
+        18,
+        26,
+        27,
+        36,
+        46,
+        49,
+        57,
+        61,
+        90,
+        99,
+        101,
+        115,
+        127,
+        129,
+        130,
+        131,
+        135,
+        141,
+        142,
+        143,
+        146,
+        147,
+        153,
+        157,
+        159,
+        160,
+        168,
+        182,
+        188,
+        199,
+        206,
+        212,
+        214,
+        225,
+        229,
+        232,
+        241,
+        242,
+        246,
+        247,
+        250,
+        278,
+        294,
+        296,
+        301,
+        304,
+        325,
+        345,
+        361,
+        363,
+        364,
+        367,
+        380,
+        383,
+        390,
+        400,
+        403
+      ],
+      "Miss": [
+        1,
+        3,
+        5,
+        17,
+        30,
+        38,
+        56,
+        82,
+        84,
+        85,
+        92,
+        102,
+        107,
+        112,
+        117,
+        126,
+        128,
+        138,
+        164,
+        166,
+        185,
+        203,
+        226,
+        240,
+        245,
+        257,
+        260,
+        270,
+        273,
+        277,
+        280,
+        284,
+        287,
+        289,
+        291,
+        292,
+        308,
+        321,
+        323,
+        335,
+        339,
+        344,
+        350,
+        351,
+        353,
+        366,
+        371,
+        373,
+        381,
+        384,
+        391,
+        392,
+        396,
+        397,
+        399,
+        401,
+        402,
+        420,
+        421,
+        435
+      ],
+      "Passive": [
+        0,
+        1,
+        2,
+        5,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        19,
+        22,
+        24,
+        25,
+        27,
+        28,
+        29,
+        31,
+        33,
+        34,
+        37,
+        38,
+        42,
+        48,
+        49,
+        50,
+        51,
+        52,
+        54,
+        55,
+        56,
+        61,
+        64,
+        65,
+        66,
+        70,
+        71,
+        72,
+        73,
+        75,
+        77,
+        79,
+        80,
+        82,
+        85,
+        86,
+        88,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        104,
+        105,
+        106,
+        107
+      ]
+    },
+    "joint": {
+      "Go": [
+        0,
+        2,
+        14,
+        16,
+        18,
+        26,
+        36,
+        48,
+        49,
+        72,
+        99,
+        122,
+        130,
+        131,
+        141,
+        143,
+        146,
+        147,
+        153,
+        160,
+        172,
+        182,
+        188,
+        195,
+        206,
+        214,
+        225,
+        246,
+        325,
+        333,
+        360,
+        361,
+        380,
+        389,
+        390
+      ],
+      "Miss": [
+        1,
+        3,
+        5,
+        13,
+        30,
+        38,
+        39,
+        82,
+        85,
+        107,
+        112,
+        128,
+        138,
+        164,
+        185,
+        203,
+        240,
+        272,
+        273,
+        277,
+        291,
+        308,
+        323,
+        339,
+        344,
+        347,
+        381,
+        384,
+        391,
+        392,
+        396,
+        397,
+        402,
+        421,
+        435
+      ],
+      "Passive": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        17,
+        25,
+        27,
+        31,
+        33,
+        34,
+        38,
+        39,
+        41,
+        46,
+        51,
+        55,
+        56,
+        65,
+        71,
+        72,
+        74,
+        76,
+        77,
+        79,
+        86,
+        97,
+        100,
+        102,
+        106
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 25,
+        "available_Miss": 28,
+        "available_Passive": 20,
+        "selected_each": 20
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 22,
+        "available_Miss": 20,
+        "available_Passive": 20,
+        "selected_each": 20
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 37,
+        "available_Miss": 20,
+        "available_Passive": 60,
+        "selected_each": 20
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 9,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 4,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 5,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 12,
+        "available_Miss": 11,
+        "available_Passive": 10,
+        "selected_each": 10
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 13,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 4,
+        "available_Miss": 5,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 9,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 14,
+        "available_Miss": 12,
+        "available_Passive": 50,
+        "selected_each": 12
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 8,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Hench_2017-06-18": {
+    "primary": {
+      "Go": [
+        7,
+        8,
+        32,
+        48,
+        69,
+        78,
+        112,
+        113,
+        140,
+        145,
+        156,
+        182,
+        188,
+        191,
+        200,
+        207,
+        210,
+        229,
+        236,
+        243,
+        259,
+        274,
+        275,
+        284,
+        311
+      ],
+      "Miss": [
+        1,
+        42,
+        68,
+        84,
+        102,
+        108,
+        136,
+        151,
+        168,
+        179,
+        204,
+        228,
+        237,
+        249,
+        251,
+        254,
+        269,
+        272,
+        285,
+        293,
+        297,
+        303,
+        310,
+        316,
+        328
+      ],
+      "Passive": [
+        0,
+        4,
+        14,
+        18,
+        20,
+        37,
+        42,
+        50,
+        55,
+        57,
+        61,
+        64,
+        70,
+        71,
+        73,
+        77,
+        79,
+        84,
+        85,
+        87,
+        96,
+        100,
+        102,
+        103,
+        108
+      ]
+    },
+    "joint": {
+      "Go": [
+        20,
+        33,
+        48,
+        63,
+        70,
+        71,
+        117,
+        135,
+        169,
+        173,
+        182,
+        198,
+        210,
+        212,
+        224,
+        284,
+        333
+      ],
+      "Miss": [
+        1,
+        102,
+        108,
+        151,
+        168,
+        179,
+        204,
+        228,
+        237,
+        249,
+        251,
+        254,
+        272,
+        285,
+        297,
+        310,
+        316
+      ],
+      "Passive": [
+        0,
+        8,
+        25,
+        34,
+        37,
+        40,
+        41,
+        46,
+        49,
+        54,
+        60,
+        67,
+        73,
+        90,
+        96,
+        99,
+        102
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 26,
+        "available_Miss": 9,
+        "available_Passive": 20,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 28,
+        "available_Miss": 8,
+        "available_Passive": 20,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 43,
+        "available_Miss": 8,
+        "available_Passive": 60,
+        "selected_each": 8
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 6,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 6,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 12,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 19,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 22,
+        "available_Miss": 3,
+        "available_Passive": 50,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 8,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      }
+    ]
+  },
+  "Lederberg_2017-12-05": {
+    "primary": {
+      "Go": [
+        104
+      ],
+      "Miss": [
+        192
+      ],
+      "Passive": [
+        51
+      ]
+    },
+    "joint": {
+      "Go": [
+        233
+      ],
+      "Miss": [
+        192
+      ],
+      "Passive": [
+        51
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 34,
+        "available_Miss": 1,
+        "available_Passive": 20,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 33,
+        "available_Miss": 0,
+        "available_Passive": 20,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 34,
+        "available_Miss": 0,
+        "available_Passive": 60,
+        "selected_each": 0
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 6,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 10,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 15,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 15,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 12,
+        "available_Miss": 0,
+        "available_Passive": 50,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 14,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Lederberg_2017-12-06": {
+    "primary": {
+      "Go": [
+        56,
+        154,
+        159,
+        204,
+        290
+      ],
+      "Miss": [
+        220,
+        279,
+        285,
+        288,
+        289
+      ],
+      "Passive": [
+        27,
+        30,
+        80,
+        93,
+        95
+      ]
+    },
+    "joint": {
+      "Go": [
+        63,
+        72,
+        162,
+        219
+      ],
+      "Miss": [
+        220,
+        279,
+        285,
+        289
+      ],
+      "Passive": [
+        36,
+        51,
+        59,
+        61
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 42,
+        "available_Miss": 2,
+        "available_Passive": 20,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 33,
+        "available_Miss": 2,
+        "available_Passive": 20,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 42,
+        "available_Miss": 1,
+        "available_Passive": 60,
+        "selected_each": 1
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 9,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 9,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 21,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 13,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 8,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 19,
+        "available_Miss": 1,
+        "available_Passive": 50,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 14,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Lederberg_2017-12-07": {
+    "primary": {
+      "Go": [
+        66,
+        103,
+        159,
+        177,
+        194,
+        220
+      ],
+      "Miss": [
+        5,
+        15,
+        116,
+        209,
+        213,
+        230
+      ],
+      "Passive": [
+        29,
+        36,
+        56,
+        81,
+        101,
+        104
+      ]
+    },
+    "joint": {
+      "Go": [
+        133,
+        154,
+        194
+      ],
+      "Miss": [
+        15,
+        213,
+        230
+      ],
+      "Passive": [
+        45,
+        101,
+        104
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 21,
+        "available_Miss": 1,
+        "available_Passive": 20,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 35,
+        "available_Miss": 4,
+        "available_Passive": 20,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 31,
+        "available_Miss": 1,
+        "available_Passive": 60,
+        "selected_each": 1
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 9,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 18,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 12,
+        "available_Miss": 0,
+        "available_Passive": 50,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 10,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Lederberg_2017-12-08": {
+    "primary": {
+      "Go": [
+        12,
+        17,
+        22,
+        70,
+        73,
+        74,
+        86,
+        97,
+        107,
+        109,
+        119,
+        129,
+        137,
+        145,
+        149,
+        157,
+        167,
+        193,
+        200,
+        205,
+        229,
+        231,
+        236,
+        240,
+        244,
+        252,
+        256,
+        282,
+        294,
+        299,
+        304,
+        317,
+        334,
+        370,
+        373,
+        390
+      ],
+      "Miss": [
+        121,
+        228,
+        309,
+        311,
+        312,
+        318,
+        321,
+        325,
+        328,
+        329,
+        339,
+        340,
+        343,
+        344,
+        346,
+        347,
+        348,
+        352,
+        353,
+        357,
+        359,
+        362,
+        367,
+        368,
+        371,
+        375,
+        376,
+        378,
+        381,
+        382,
+        383,
+        386,
+        391,
+        393,
+        394,
+        396
+      ],
+      "Passive": [
+        4,
+        6,
+        8,
+        9,
+        13,
+        15,
+        18,
+        19,
+        23,
+        27,
+        28,
+        29,
+        30,
+        32,
+        34,
+        38,
+        40,
+        44,
+        45,
+        46,
+        48,
+        54,
+        56,
+        61,
+        62,
+        64,
+        67,
+        69,
+        70,
+        73,
+        75,
+        86,
+        90,
+        96,
+        97,
+        105
+      ]
+    },
+    "joint": {
+      "Go": [
+        28,
+        55,
+        86,
+        107,
+        118,
+        137,
+        139,
+        145,
+        149,
+        152,
+        165,
+        167,
+        171,
+        172,
+        194,
+        227,
+        230,
+        251,
+        288,
+        294,
+        334,
+        361,
+        366,
+        384
+      ],
+      "Miss": [
+        121,
+        228,
+        309,
+        311,
+        312,
+        325,
+        328,
+        339,
+        340,
+        343,
+        344,
+        346,
+        347,
+        348,
+        352,
+        353,
+        375,
+        376,
+        378,
+        381,
+        383,
+        391,
+        393,
+        394
+      ],
+      "Passive": [
+        8,
+        12,
+        16,
+        23,
+        25,
+        28,
+        29,
+        32,
+        36,
+        40,
+        45,
+        50,
+        54,
+        55,
+        61,
+        66,
+        67,
+        72,
+        73,
+        78,
+        80,
+        86,
+        93,
+        103
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 34,
+        "available_Miss": 15,
+        "available_Passive": 20,
+        "selected_each": 15
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 27,
+        "available_Miss": 6,
+        "available_Passive": 20,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 49,
+        "available_Miss": 15,
+        "available_Passive": 60,
+        "selected_each": 15
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 7,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 6,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 18,
+        "available_Miss": 9,
+        "available_Passive": 10,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 14,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 9,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 19,
+        "available_Miss": 8,
+        "available_Passive": 50,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 19,
+        "available_Miss": 5,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 8,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Lederberg_2017-12-09": {
+    "primary": {
+      "Go": [
+        0,
+        6,
+        15,
+        24,
+        28,
+        38,
+        49,
+        98,
+        115,
+        122,
+        180,
+        181,
+        184,
+        203,
+        204,
+        207,
+        213,
+        216,
+        223,
+        226
+      ],
+      "Miss": [
+        37,
+        78,
+        178,
+        219,
+        225,
+        228,
+        230,
+        231,
+        232,
+        236,
+        245,
+        246,
+        248,
+        250,
+        252,
+        253,
+        255,
+        257,
+        258,
+        268
+      ],
+      "Passive": [
+        4,
+        9,
+        14,
+        24,
+        26,
+        28,
+        42,
+        48,
+        51,
+        58,
+        62,
+        65,
+        66,
+        67,
+        78,
+        96,
+        100,
+        106,
+        107,
+        109
+      ]
+    },
+    "joint": {
+      "Go": [
+        0,
+        24,
+        33,
+        43,
+        49,
+        98,
+        132,
+        139,
+        143,
+        145,
+        184,
+        216,
+        260
+      ],
+      "Miss": [
+        37,
+        178,
+        219,
+        232,
+        236,
+        246,
+        248,
+        252,
+        253,
+        255,
+        257,
+        258,
+        268
+      ],
+      "Passive": [
+        0,
+        1,
+        9,
+        36,
+        47,
+        71,
+        77,
+        79,
+        85,
+        95,
+        96,
+        100,
+        103
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 22,
+        "available_Miss": 9,
+        "available_Passive": 20,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 20,
+        "available_Miss": 6,
+        "available_Passive": 20,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 34,
+        "available_Miss": 5,
+        "available_Passive": 60,
+        "selected_each": 5
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 0,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 7,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 11,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 11,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 11,
+        "available_Miss": 2,
+        "available_Passive": 50,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 14,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Lederberg_2017-12-10": {
+    "primary": {
+      "Go": [
+        34,
+        53,
+        74,
+        85,
+        111,
+        128,
+        163,
+        165,
+        173
+      ],
+      "Miss": [
+        147,
+        153,
+        181,
+        186,
+        198,
+        200,
+        203,
+        207,
+        212
+      ],
+      "Passive": [
+        10,
+        16,
+        17,
+        19,
+        73,
+        79,
+        102,
+        105,
+        106
+      ]
+    },
+    "joint": {
+      "Go": [
+        76,
+        100,
+        101,
+        106,
+        135,
+        148,
+        185
+      ],
+      "Miss": [
+        147,
+        153,
+        181,
+        186,
+        198,
+        200,
+        207
+      ],
+      "Passive": [
+        11,
+        17,
+        45,
+        66,
+        77,
+        105,
+        107
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 31,
+        "available_Miss": 0,
+        "available_Passive": 20,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 22,
+        "available_Miss": 5,
+        "available_Passive": 20,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 37,
+        "available_Miss": 4,
+        "available_Passive": 60,
+        "selected_each": 4
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 18,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 7,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 16,
+        "available_Miss": 1,
+        "available_Passive": 50,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 15,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Lederberg_2017-12-11": {
+    "primary": {
+      "Go": [
+        18,
+        86,
+        106,
+        121,
+        126,
+        161,
+        165,
+        179,
+        212,
+        243,
+        258,
+        272
+      ],
+      "Miss": [
+        34,
+        57,
+        66,
+        234,
+        238,
+        283,
+        284,
+        292,
+        294,
+        311,
+        312,
+        313
+      ],
+      "Passive": [
+        0,
+        13,
+        15,
+        18,
+        29,
+        35,
+        59,
+        65,
+        66,
+        68,
+        71,
+        75
+      ]
+    },
+    "joint": {
+      "Go": [
+        205,
+        224,
+        240,
+        241
+      ],
+      "Miss": [
+        34,
+        57,
+        292,
+        311
+      ],
+      "Passive": [
+        43,
+        44,
+        69,
+        76
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 30,
+        "available_Miss": 3,
+        "available_Passive": 20,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 31,
+        "available_Miss": 4,
+        "available_Passive": 20,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 40,
+        "available_Miss": 5,
+        "available_Passive": 60,
+        "selected_each": 5
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 8,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 13,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 11,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 10,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 17,
+        "available_Miss": 2,
+        "available_Passive": 50,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 18,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Moniz_2017-05-15": {
+    "primary": {
+      "Go": [
+        9,
+        16,
+        19,
+        27,
+        29,
+        34,
+        37,
+        38,
+        45,
+        46,
+        50,
+        53,
+        54,
+        65,
+        66,
+        68,
+        76,
+        80,
+        96,
+        97,
+        102,
+        125,
+        132,
+        136,
+        139,
+        150,
+        159,
+        173,
+        174,
+        194,
+        195,
+        203
+      ],
+      "Miss": [
+        0,
+        7,
+        18,
+        63,
+        67,
+        75,
+        99,
+        100,
+        101,
+        103,
+        105,
+        109,
+        117,
+        128,
+        131,
+        134,
+        135,
+        152,
+        153,
+        157,
+        163,
+        171,
+        172,
+        185,
+        188,
+        198,
+        199,
+        207,
+        213,
+        215,
+        221,
+        226
+      ],
+      "Passive": [
+        6,
+        8,
+        15,
+        17,
+        23,
+        28,
+        33,
+        37,
+        43,
+        44,
+        45,
+        47,
+        49,
+        58,
+        59,
+        63,
+        64,
+        65,
+        67,
+        69,
+        70,
+        74,
+        81,
+        82,
+        84,
+        85,
+        90,
+        92,
+        98,
+        101,
+        106,
+        109
+      ]
+    },
+    "joint": {
+      "Go": [
+        9,
+        16,
+        29,
+        37,
+        68,
+        76,
+        80,
+        96,
+        150,
+        159,
+        195,
+        203
+      ],
+      "Miss": [
+        67,
+        100,
+        109,
+        117,
+        131,
+        157,
+        185,
+        191,
+        199,
+        205,
+        207,
+        215
+      ],
+      "Passive": [
+        2,
+        8,
+        17,
+        24,
+        26,
+        47,
+        59,
+        70,
+        85,
+        94,
+        99,
+        107
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 4,
+        "available_Miss": 11,
+        "available_Passive": 20,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 12,
+        "available_Miss": 12,
+        "available_Passive": 20,
+        "selected_each": 12
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 16,
+        "available_Miss": 19,
+        "available_Passive": 60,
+        "selected_each": 16
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 1,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 0,
+        "available_Miss": 6,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 0,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 9,
+        "available_Passive": 50,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 4,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 6,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      }
+    ]
+  },
+  "Moniz_2017-05-16": {
+    "primary": {
+      "Go": [
+        0,
+        22,
+        24,
+        25,
+        35,
+        38,
+        41,
+        46,
+        48,
+        55,
+        61,
+        87,
+        108,
+        112,
+        113,
+        114,
+        120,
+        123,
+        129,
+        133,
+        135,
+        137,
+        138,
+        144,
+        145,
+        150,
+        165,
+        166,
+        178,
+        182,
+        190,
+        197,
+        198,
+        206
+      ],
+      "Miss": [
+        4,
+        13,
+        51,
+        59,
+        60,
+        68,
+        75,
+        76,
+        77,
+        78,
+        79,
+        82,
+        85,
+        88,
+        93,
+        95,
+        96,
+        100,
+        102,
+        118,
+        124,
+        132,
+        146,
+        151,
+        157,
+        170,
+        174,
+        177,
+        191,
+        209,
+        214,
+        215,
+        222,
+        226
+      ],
+      "Passive": [
+        2,
+        3,
+        5,
+        10,
+        11,
+        12,
+        15,
+        16,
+        20,
+        21,
+        23,
+        24,
+        32,
+        33,
+        36,
+        37,
+        40,
+        43,
+        49,
+        50,
+        53,
+        57,
+        60,
+        62,
+        63,
+        66,
+        80,
+        81,
+        82,
+        84,
+        85,
+        92,
+        94,
+        101
+      ]
+    },
+    "joint": {
+      "Go": [
+        0,
+        24,
+        46,
+        87,
+        112,
+        113,
+        129,
+        135,
+        137,
+        138,
+        150,
+        167,
+        178,
+        198,
+        206
+      ],
+      "Miss": [
+        4,
+        75,
+        76,
+        78,
+        79,
+        82,
+        88,
+        93,
+        95,
+        118,
+        134,
+        177,
+        191,
+        192,
+        218
+      ],
+      "Passive": [
+        3,
+        4,
+        8,
+        16,
+        19,
+        25,
+        30,
+        31,
+        33,
+        38,
+        47,
+        51,
+        89,
+        97,
+        105
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 9,
+        "available_Miss": 33,
+        "available_Passive": 20,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 9,
+        "available_Miss": 23,
+        "available_Passive": 20,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 20,
+        "available_Miss": 16,
+        "available_Passive": 60,
+        "selected_each": 16
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 0,
+        "available_Miss": 8,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 5,
+        "available_Miss": 9,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 10,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 9,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 4,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 10,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 4,
+        "available_Miss": 5,
+        "available_Passive": 50,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 5,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 6,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 5
+      }
+    ]
+  },
+  "Moniz_2017-05-18": {
+    "primary": {
+      "Go": [
+        2,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        19,
+        27,
+        32,
+        34,
+        36,
+        38,
+        39,
+        44,
+        45,
+        57
+      ],
+      "Miss": [
+        0,
+        1,
+        16,
+        22,
+        25,
+        41,
+        42,
+        47,
+        49,
+        51,
+        52,
+        60,
+        66,
+        71,
+        79,
+        81,
+        89,
+        90,
+        104
+      ],
+      "Passive": [
+        1,
+        4,
+        7,
+        15,
+        20,
+        21,
+        33,
+        34,
+        35,
+        37,
+        44,
+        46,
+        52,
+        56,
+        58,
+        65,
+        67,
+        68,
+        69
+      ]
+    },
+    "joint": {
+      "Go": [
+        2,
+        8,
+        12,
+        33,
+        34,
+        44
+      ],
+      "Miss": [
+        41,
+        52,
+        66,
+        79,
+        81,
+        104
+      ],
+      "Passive": [
+        1,
+        12,
+        17,
+        33,
+        64,
+        69
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 6,
+        "available_Miss": 12,
+        "available_Passive": 20,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 10,
+        "available_Miss": 9,
+        "available_Passive": 20,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 6,
+        "available_Miss": 4,
+        "available_Passive": 20,
+        "selected_each": 4
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 0,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 0,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 0,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Muller_2017-01-07": {
+    "primary": {
+      "Go": [
+        2,
+        29,
+        37,
+        49,
+        55,
+        58,
+        65,
+        71,
+        76,
+        79,
+        80,
+        85,
+        86,
+        93,
+        103,
+        106,
+        110,
+        111,
+        118,
+        122,
+        123,
+        126,
+        132,
+        133,
+        140,
+        169,
+        200,
+        203,
+        210,
+        213,
+        214,
+        217,
+        220,
+        222,
+        223,
+        234,
+        236,
+        239,
+        240,
+        249,
+        265,
+        273,
+        280,
+        285,
+        291,
+        292,
+        301,
+        310,
+        317,
+        333,
+        334,
+        359,
+        363,
+        373,
+        380,
+        383,
+        388,
+        402,
+        420
+      ],
+      "Miss": [
+        3,
+        9,
+        22,
+        38,
+        57,
+        61,
+        63,
+        64,
+        68,
+        94,
+        104,
+        124,
+        139,
+        141,
+        144,
+        168,
+        173,
+        221,
+        229,
+        235,
+        246,
+        248,
+        264,
+        269,
+        270,
+        274,
+        279,
+        286,
+        294,
+        303,
+        318,
+        319,
+        336,
+        350,
+        351,
+        368,
+        375,
+        376,
+        377,
+        382,
+        384,
+        385,
+        386,
+        387,
+        389,
+        391,
+        397,
+        398,
+        401,
+        403,
+        404,
+        413,
+        414,
+        424,
+        427,
+        431,
+        433,
+        435,
+        441
+      ],
+      "Passive": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        11,
+        12,
+        16,
+        18,
+        21,
+        23,
+        24,
+        27,
+        28,
+        29,
+        30,
+        31,
+        34,
+        35,
+        37,
+        39,
+        42,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        55,
+        56,
+        57,
+        58,
+        62,
+        63,
+        66,
+        71,
+        72,
+        73,
+        74,
+        75,
+        81,
+        82,
+        85,
+        86,
+        89,
+        90,
+        91,
+        93,
+        95,
+        96,
+        97,
+        99,
+        103,
+        106,
+        107,
+        108,
+        109
+      ]
+    },
+    "joint": {
+      "Go": [
+        2,
+        23,
+        27,
+        29,
+        35,
+        74,
+        86,
+        111,
+        127,
+        137,
+        161,
+        169,
+        170,
+        188,
+        212,
+        213,
+        223,
+        236,
+        240,
+        244,
+        249,
+        292,
+        301,
+        316,
+        317,
+        327,
+        328,
+        363,
+        408,
+        420
+      ],
+      "Miss": [
+        3,
+        9,
+        22,
+        61,
+        63,
+        64,
+        94,
+        104,
+        124,
+        139,
+        144,
+        168,
+        173,
+        221,
+        235,
+        264,
+        270,
+        279,
+        294,
+        368,
+        384,
+        385,
+        386,
+        387,
+        398,
+        413,
+        414,
+        433,
+        435,
+        441
+      ],
+      "Passive": [
+        1,
+        4,
+        7,
+        8,
+        11,
+        24,
+        29,
+        30,
+        31,
+        35,
+        42,
+        46,
+        47,
+        49,
+        51,
+        55,
+        61,
+        64,
+        66,
+        68,
+        72,
+        76,
+        85,
+        90,
+        95,
+        96,
+        97,
+        98,
+        103,
+        108
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 31,
+        "available_Miss": 14,
+        "available_Passive": 20,
+        "selected_each": 14
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 42,
+        "available_Miss": 25,
+        "available_Passive": 20,
+        "selected_each": 20
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 42,
+        "available_Miss": 25,
+        "available_Passive": 60,
+        "selected_each": 25
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 8,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 6,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 8,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 15,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 14,
+        "available_Miss": 12,
+        "available_Passive": 10,
+        "selected_each": 10
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 7,
+        "available_Miss": 7,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 11,
+        "available_Miss": 5,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 10,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 15,
+        "available_Miss": 16,
+        "available_Passive": 50,
+        "selected_each": 15
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 8,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 12,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Muller_2017-01-08": {
+    "primary": {
+      "Go": [
+        1,
+        3,
+        4,
+        5,
+        10,
+        15,
+        17,
+        18,
+        23,
+        26,
+        28,
+        29,
+        32,
+        38,
+        42,
+        46,
+        50,
+        54,
+        66,
+        76,
+        78,
+        110,
+        126
+      ],
+      "Miss": [
+        9,
+        13,
+        31,
+        45,
+        53,
+        55,
+        57,
+        82,
+        83,
+        87,
+        94,
+        97,
+        101,
+        102,
+        103,
+        109,
+        114,
+        116,
+        117,
+        118,
+        119,
+        122,
+        124
+      ],
+      "Passive": [
+        0,
+        9,
+        10,
+        15,
+        17,
+        19,
+        23,
+        27,
+        32,
+        41,
+        42,
+        45,
+        54,
+        56,
+        61,
+        67,
+        68,
+        70,
+        73,
+        75,
+        76,
+        79,
+        96
+      ]
+    },
+    "joint": {
+      "Go": [
+        1,
+        3,
+        5,
+        15,
+        18,
+        23,
+        26,
+        66,
+        73,
+        78
+      ],
+      "Miss": [
+        9,
+        31,
+        45,
+        57,
+        85,
+        94,
+        97,
+        114,
+        122,
+        124
+      ],
+      "Passive": [
+        16,
+        26,
+        41,
+        55,
+        57,
+        61,
+        70,
+        73,
+        83,
+        102
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 8,
+        "available_Miss": 4,
+        "available_Passive": 20,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 11,
+        "available_Miss": 11,
+        "available_Passive": 20,
+        "selected_each": 11
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 8,
+        "available_Miss": 11,
+        "available_Passive": 60,
+        "selected_each": 8
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 0,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 0,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 6,
+        "available_Miss": 4,
+        "available_Passive": 50,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 0,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 0,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Muller_2017-01-09": {
+    "primary": {
+      "Go": [
+        0,
+        3,
+        4,
+        8,
+        11,
+        13,
+        14,
+        15,
+        16,
+        19,
+        21,
+        28,
+        33,
+        39,
+        44,
+        53,
+        70,
+        76,
+        81,
+        108,
+        120,
+        126,
+        135,
+        150,
+        153
+      ],
+      "Miss": [
+        26,
+        29,
+        45,
+        48,
+        52,
+        71,
+        74,
+        77,
+        79,
+        82,
+        90,
+        94,
+        96,
+        115,
+        119,
+        123,
+        127,
+        130,
+        133,
+        136,
+        139,
+        142,
+        156,
+        160,
+        173
+      ],
+      "Passive": [
+        2,
+        11,
+        13,
+        15,
+        24,
+        27,
+        35,
+        40,
+        44,
+        48,
+        52,
+        57,
+        61,
+        62,
+        64,
+        65,
+        66,
+        68,
+        75,
+        78,
+        86,
+        89,
+        92,
+        95,
+        109
+      ]
+    },
+    "joint": {
+      "Go": [
+        0,
+        3,
+        8,
+        13,
+        14,
+        15,
+        16,
+        21,
+        44,
+        53,
+        70,
+        81,
+        108,
+        126,
+        135,
+        153
+      ],
+      "Miss": [
+        26,
+        29,
+        48,
+        69,
+        71,
+        74,
+        77,
+        92,
+        97,
+        115,
+        127,
+        130,
+        144,
+        160,
+        171,
+        173
+      ],
+      "Passive": [
+        4,
+        10,
+        15,
+        24,
+        28,
+        33,
+        45,
+        46,
+        48,
+        69,
+        82,
+        84,
+        89,
+        91,
+        93,
+        95
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 5,
+        "available_Miss": 10,
+        "available_Passive": 20,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 5,
+        "available_Miss": 10,
+        "available_Passive": 20,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 15,
+        "available_Miss": 17,
+        "available_Passive": 60,
+        "selected_each": 15
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 0,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 1,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 9,
+        "available_Miss": 9,
+        "available_Passive": 50,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 4,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 0,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      }
+    ]
+  },
+  "Radnitz_2017-01-08": {
+    "primary": {
+      "Go": [
+        6,
+        9,
+        11,
+        20,
+        88,
+        96,
+        174,
+        196,
+        239,
+        248
+      ],
+      "Miss": [
+        31,
+        73,
+        89,
+        102,
+        149,
+        166,
+        168,
+        198,
+        226,
+        243
+      ],
+      "Passive": [
+        15,
+        20,
+        42,
+        71,
+        72,
+        75,
+        82,
+        93,
+        96,
+        98
+      ]
+    },
+    "joint": {
+      "Go": [
+        10,
+        46,
+        115,
+        162,
+        192,
+        248
+      ],
+      "Miss": [
+        31,
+        102,
+        149,
+        168,
+        198,
+        243
+      ],
+      "Passive": [
+        16,
+        43,
+        55,
+        92,
+        96,
+        105
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 15,
+        "available_Miss": 3,
+        "available_Passive": 20,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 29,
+        "available_Miss": 5,
+        "available_Passive": 20,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 47,
+        "available_Miss": 2,
+        "available_Passive": 60,
+        "selected_each": 2
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 12,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 6,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 28,
+        "available_Miss": 0,
+        "available_Passive": 50,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 11,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Radnitz_2017-01-09": {
+    "primary": {
+      "Go": [
+        9,
+        12,
+        13,
+        34,
+        35,
+        37,
+        53,
+        56,
+        61,
+        65,
+        74,
+        76,
+        88,
+        102,
+        110,
+        114,
+        133,
+        145
+      ],
+      "Miss": [
+        27,
+        29,
+        30,
+        38,
+        40,
+        41,
+        94,
+        107,
+        135,
+        137,
+        142,
+        151,
+        152,
+        154,
+        155,
+        156,
+        157,
+        158
+      ],
+      "Passive": [
+        6,
+        7,
+        10,
+        12,
+        23,
+        26,
+        42,
+        54,
+        61,
+        66,
+        73,
+        76,
+        83,
+        88,
+        95,
+        97,
+        105,
+        106
+      ]
+    },
+    "joint": {
+      "Go": [
+        3,
+        11,
+        34,
+        57,
+        76,
+        78,
+        102,
+        103,
+        111,
+        128,
+        132
+      ],
+      "Miss": [
+        27,
+        38,
+        41,
+        94,
+        135,
+        137,
+        151,
+        154,
+        155,
+        157,
+        158
+      ],
+      "Passive": [
+        7,
+        11,
+        12,
+        30,
+        37,
+        54,
+        61,
+        71,
+        88,
+        99,
+        100
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 12,
+        "available_Miss": 2,
+        "available_Passive": 20,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 23,
+        "available_Miss": 9,
+        "available_Passive": 20,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 32,
+        "available_Miss": 7,
+        "available_Passive": 60,
+        "selected_each": 7
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 12,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 17,
+        "available_Miss": 4,
+        "available_Passive": 50,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 7,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Radnitz_2017-01-10": {
+    "primary": {
+      "Go": [
+        1,
+        7,
+        10,
+        15,
+        26,
+        31,
+        34,
+        45,
+        52,
+        53,
+        58,
+        59,
+        65,
+        68,
+        78,
+        86,
+        106,
+        107,
+        109,
+        126,
+        132,
+        137,
+        138,
+        164,
+        165,
+        167,
+        174,
+        188,
+        203,
+        206,
+        232
+      ],
+      "Miss": [
+        20,
+        37,
+        81,
+        94,
+        95,
+        104,
+        113,
+        125,
+        127,
+        131,
+        141,
+        144,
+        152,
+        155,
+        157,
+        159,
+        170,
+        171,
+        185,
+        187,
+        195,
+        197,
+        201,
+        202,
+        219,
+        220,
+        226,
+        233,
+        239,
+        243,
+        245
+      ],
+      "Passive": [
+        3,
+        5,
+        13,
+        15,
+        18,
+        19,
+        22,
+        24,
+        38,
+        39,
+        41,
+        44,
+        51,
+        56,
+        57,
+        59,
+        66,
+        71,
+        72,
+        80,
+        83,
+        86,
+        88,
+        92,
+        96,
+        98,
+        99,
+        103,
+        105,
+        107,
+        109
+      ]
+    },
+    "joint": {
+      "Go": [
+        1,
+        4,
+        14,
+        16,
+        26,
+        31,
+        38,
+        45,
+        78,
+        108,
+        109,
+        126,
+        138,
+        160,
+        176,
+        188,
+        206,
+        236
+      ],
+      "Miss": [
+        20,
+        94,
+        130,
+        131,
+        141,
+        152,
+        155,
+        159,
+        170,
+        171,
+        195,
+        197,
+        201,
+        202,
+        219,
+        226,
+        233,
+        243
+      ],
+      "Passive": [
+        0,
+        8,
+        15,
+        17,
+        23,
+        25,
+        53,
+        59,
+        67,
+        68,
+        76,
+        80,
+        88,
+        91,
+        92,
+        94,
+        98,
+        108
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 11,
+        "available_Miss": 13,
+        "available_Passive": 20,
+        "selected_each": 11
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 21,
+        "available_Miss": 8,
+        "available_Passive": 20,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 32,
+        "available_Miss": 12,
+        "available_Passive": 60,
+        "selected_each": 12
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 11,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 18,
+        "available_Miss": 7,
+        "available_Passive": 50,
+        "selected_each": 7
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 9,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Radnitz_2017-01-11": {
+    "primary": {
+      "Go": [
+        3,
+        5,
+        7,
+        8,
+        14,
+        21,
+        23,
+        29,
+        36,
+        42,
+        43,
+        56,
+        61,
+        69,
+        70,
+        73,
+        78,
+        98,
+        105,
+        124
+      ],
+      "Miss": [
+        1,
+        11,
+        25,
+        38,
+        44,
+        45,
+        52,
+        55,
+        57,
+        63,
+        64,
+        82,
+        84,
+        86,
+        99,
+        104,
+        116,
+        118,
+        120,
+        134
+      ],
+      "Passive": [
+        11,
+        18,
+        23,
+        28,
+        29,
+        31,
+        44,
+        45,
+        49,
+        54,
+        65,
+        66,
+        67,
+        70,
+        72,
+        74,
+        85,
+        91,
+        95,
+        109
+      ]
+    },
+    "joint": {
+      "Go": [
+        3,
+        5,
+        7,
+        8,
+        14,
+        29,
+        56,
+        61,
+        73,
+        78,
+        105
+      ],
+      "Miss": [
+        1,
+        11,
+        34,
+        55,
+        63,
+        68,
+        84,
+        86,
+        90,
+        99,
+        116
+      ],
+      "Passive": [
+        6,
+        8,
+        21,
+        29,
+        37,
+        44,
+        54,
+        64,
+        80,
+        99,
+        104
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 3,
+        "available_Miss": 7,
+        "available_Passive": 20,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 7,
+        "available_Miss": 12,
+        "available_Passive": 20,
+        "selected_each": 7
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 11,
+        "available_Miss": 10,
+        "available_Passive": 60,
+        "selected_each": 10
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 0,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 4,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 1,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 5,
+        "available_Passive": 50,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 5,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Radnitz_2017-01-12": {
+    "primary": {
+      "Go": [
+        0,
+        1,
+        13,
+        14,
+        16,
+        17,
+        19,
+        27,
+        37,
+        77,
+        102
+      ],
+      "Miss": [
+        29,
+        44,
+        53,
+        55,
+        58,
+        60,
+        71,
+        74,
+        90,
+        117,
+        118
+      ],
+      "Passive": [
+        3,
+        16,
+        18,
+        22,
+        28,
+        39,
+        49,
+        57,
+        61,
+        91,
+        94
+      ]
+    },
+    "joint": {
+      "Go": [
+        0,
+        12,
+        13
+      ],
+      "Miss": [
+        60,
+        71,
+        118
+      ],
+      "Passive": [
+        16,
+        51,
+        65
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 12,
+        "available_Miss": 4,
+        "available_Passive": 20,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 10,
+        "available_Miss": 4,
+        "available_Passive": 20,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 11,
+        "available_Miss": 3,
+        "available_Passive": 60,
+        "selected_each": 3
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 0,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 9,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 6,
+        "available_Miss": 1,
+        "available_Passive": 50,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 0,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Richards_2017-10-29": {
+    "primary": {
+      "Go": [
+        2,
+        32,
+        34,
+        41,
+        44,
+        68,
+        84,
+        86,
+        87,
+        90,
+        98,
+        123
+      ],
+      "Miss": [
+        8,
+        52,
+        65,
+        66,
+        80,
+        81,
+        85,
+        88,
+        103,
+        126,
+        128,
+        132
+      ],
+      "Passive": [
+        0,
+        2,
+        21,
+        22,
+        31,
+        39,
+        51,
+        74,
+        87,
+        90,
+        95,
+        108
+      ]
+    },
+    "joint": {
+      "Go": [
+        5,
+        9,
+        44,
+        46,
+        74,
+        86
+      ],
+      "Miss": [
+        8,
+        52,
+        65,
+        81,
+        88,
+        103
+      ],
+      "Passive": [
+        10,
+        51,
+        56,
+        71,
+        78,
+        94
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 12,
+        "available_Miss": 6,
+        "available_Passive": 20,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 7,
+        "available_Miss": 3,
+        "available_Passive": 20,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 11,
+        "available_Miss": 3,
+        "available_Passive": 60,
+        "selected_each": 3
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 1,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 9,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 4,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 50,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 5,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Richards_2017-10-30": {
+    "primary": {
+      "Go": [
+        6,
+        7,
+        9,
+        11,
+        21,
+        22,
+        23,
+        24,
+        27,
+        64,
+        68,
+        92,
+        96,
+        97,
+        114,
+        124,
+        138,
+        163,
+        185,
+        205,
+        210
+      ],
+      "Miss": [
+        1,
+        12,
+        32,
+        50,
+        82,
+        83,
+        131,
+        132,
+        149,
+        153,
+        157,
+        164,
+        166,
+        180,
+        190,
+        195,
+        202,
+        203,
+        208,
+        218,
+        219
+      ],
+      "Passive": [
+        2,
+        5,
+        8,
+        9,
+        14,
+        19,
+        25,
+        26,
+        33,
+        37,
+        39,
+        40,
+        42,
+        57,
+        60,
+        65,
+        67,
+        69,
+        93,
+        104,
+        108
+      ]
+    },
+    "joint": {
+      "Go": [
+        64,
+        74,
+        97,
+        101,
+        102,
+        115,
+        129,
+        135,
+        140,
+        141,
+        161
+      ],
+      "Miss": [
+        32,
+        82,
+        83,
+        131,
+        132,
+        149,
+        157,
+        166,
+        180,
+        203,
+        208
+      ],
+      "Passive": [
+        2,
+        6,
+        9,
+        20,
+        23,
+        33,
+        52,
+        72,
+        82,
+        94,
+        106
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 24,
+        "available_Miss": 8,
+        "available_Passive": 20,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 17,
+        "available_Miss": 5,
+        "available_Passive": 20,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 32,
+        "available_Miss": 8,
+        "available_Passive": 60,
+        "selected_each": 8
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 6,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 10,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 7,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 10,
+        "available_Miss": 1,
+        "available_Passive": 50,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 15,
+        "available_Miss": 6,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Richards_2017-10-31": {
+    "primary": {
+      "Go": [
+        1,
+        5,
+        6,
+        10,
+        27,
+        33,
+        37,
+        55,
+        56,
+        63,
+        66,
+        79,
+        80,
+        82,
+        85,
+        96,
+        108,
+        112,
+        114,
+        115,
+        119,
+        121,
+        123,
+        125,
+        145,
+        173,
+        192,
+        193,
+        200,
+        203,
+        207,
+        212,
+        216,
+        228,
+        239
+      ],
+      "Miss": [
+        34,
+        48,
+        58,
+        71,
+        72,
+        76,
+        83,
+        88,
+        120,
+        127,
+        142,
+        148,
+        151,
+        153,
+        158,
+        160,
+        163,
+        166,
+        174,
+        179,
+        180,
+        183,
+        184,
+        185,
+        186,
+        196,
+        211,
+        217,
+        233,
+        234,
+        235,
+        240,
+        245,
+        246,
+        249
+      ],
+      "Passive": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        10,
+        15,
+        16,
+        17,
+        19,
+        22,
+        24,
+        26,
+        29,
+        35,
+        39,
+        40,
+        41,
+        43,
+        44,
+        49,
+        50,
+        61,
+        64,
+        72,
+        74,
+        83,
+        88,
+        92,
+        94,
+        95,
+        96,
+        98,
+        99,
+        102
+      ]
+    },
+    "joint": {
+      "Go": [
+        66,
+        77,
+        80,
+        82,
+        85,
+        91,
+        97,
+        104,
+        121,
+        173,
+        192,
+        204,
+        205,
+        208,
+        210
+      ],
+      "Miss": [
+        34,
+        71,
+        88,
+        151,
+        153,
+        158,
+        174,
+        184,
+        196,
+        217,
+        233,
+        235,
+        240,
+        245,
+        246
+      ],
+      "Passive": [
+        6,
+        14,
+        22,
+        26,
+        38,
+        42,
+        46,
+        47,
+        53,
+        60,
+        62,
+        69,
+        83,
+        102,
+        105
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 32,
+        "available_Miss": 13,
+        "available_Passive": 20,
+        "selected_each": 13
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 22,
+        "available_Miss": 6,
+        "available_Passive": 20,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 26,
+        "available_Miss": 16,
+        "available_Passive": 60,
+        "selected_each": 16
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 0,
+        "available_Miss": 7,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 8,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 21,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 6,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 6,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 8,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 8,
+        "available_Miss": 10,
+        "available_Passive": 50,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 12,
+        "available_Miss": 5,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Richards_2017-11-01": {
+    "primary": {
+      "Go": [
+        1,
+        8,
+        12,
+        23,
+        26,
+        34,
+        45,
+        48,
+        50,
+        70,
+        72,
+        83,
+        94,
+        99,
+        102,
+        106,
+        131,
+        138,
+        139,
+        148,
+        167
+      ],
+      "Miss": [
+        35,
+        52,
+        55,
+        57,
+        76,
+        78,
+        113,
+        119,
+        121,
+        122,
+        124,
+        125,
+        126,
+        129,
+        136,
+        144,
+        156,
+        168,
+        169,
+        170,
+        177
+      ],
+      "Passive": [
+        5,
+        6,
+        9,
+        19,
+        20,
+        26,
+        37,
+        38,
+        40,
+        46,
+        52,
+        53,
+        54,
+        61,
+        70,
+        85,
+        89,
+        94,
+        97,
+        101,
+        104
+      ]
+    },
+    "joint": {
+      "Go": [
+        1,
+        7,
+        23,
+        34,
+        40,
+        61,
+        82,
+        94,
+        100,
+        102
+      ],
+      "Miss": [
+        52,
+        57,
+        78,
+        121,
+        126,
+        129,
+        144,
+        156,
+        169,
+        177
+      ],
+      "Passive": [
+        6,
+        31,
+        58,
+        65,
+        68,
+        75,
+        91,
+        98,
+        105,
+        109
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 8,
+        "available_Miss": 9,
+        "available_Passive": 20,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 19,
+        "available_Miss": 3,
+        "available_Passive": 20,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 25,
+        "available_Miss": 10,
+        "available_Passive": 60,
+        "selected_each": 10
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 4,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 9,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 6,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 8,
+        "available_Miss": 4,
+        "available_Passive": 50,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 11,
+        "available_Miss": 5,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Richards_2017-11-02": {
+    "primary": {
+      "Go": [
+        0,
+        4,
+        5,
+        7,
+        12,
+        13,
+        16,
+        20,
+        22,
+        36,
+        42,
+        50,
+        56,
+        57,
+        65,
+        67,
+        68,
+        69,
+        70,
+        74,
+        76,
+        81,
+        82,
+        95,
+        98,
+        101,
+        103,
+        112,
+        114,
+        130,
+        131,
+        132,
+        136,
+        138,
+        139,
+        141,
+        144,
+        160,
+        171,
+        181,
+        186,
+        195,
+        196,
+        211,
+        215,
+        226,
+        231,
+        234,
+        244,
+        266
+      ],
+      "Miss": [
+        8,
+        11,
+        23,
+        29,
+        34,
+        41,
+        48,
+        52,
+        53,
+        54,
+        64,
+        78,
+        84,
+        87,
+        109,
+        124,
+        140,
+        142,
+        147,
+        149,
+        150,
+        155,
+        157,
+        161,
+        164,
+        167,
+        170,
+        176,
+        180,
+        184,
+        187,
+        191,
+        202,
+        203,
+        206,
+        210,
+        224,
+        229,
+        232,
+        233,
+        236,
+        237,
+        239,
+        243,
+        249,
+        252,
+        254,
+        264,
+        284,
+        288
+      ],
+      "Passive": [
+        0,
+        3,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        25,
+        27,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        38,
+        39,
+        45,
+        46,
+        48,
+        49,
+        55,
+        57,
+        58,
+        59,
+        61,
+        65,
+        67,
+        68,
+        70,
+        72,
+        74,
+        78,
+        81,
+        82,
+        84,
+        87,
+        90,
+        91,
+        93,
+        95,
+        96,
+        97,
+        98,
+        99,
+        103,
+        108,
+        109
+      ]
+    },
+    "joint": {
+      "Go": [
+        12,
+        18,
+        27,
+        42,
+        56,
+        57,
+        74,
+        76,
+        98,
+        101,
+        103,
+        112,
+        114,
+        115,
+        130,
+        131,
+        141,
+        144,
+        181,
+        186,
+        196,
+        200,
+        215,
+        266
+      ],
+      "Miss": [
+        11,
+        23,
+        29,
+        38,
+        78,
+        87,
+        96,
+        155,
+        161,
+        164,
+        176,
+        180,
+        184,
+        187,
+        191,
+        210,
+        223,
+        224,
+        236,
+        237,
+        249,
+        258,
+        263,
+        264
+      ],
+      "Passive": [
+        5,
+        10,
+        11,
+        20,
+        22,
+        23,
+        24,
+        27,
+        31,
+        33,
+        34,
+        37,
+        39,
+        44,
+        47,
+        55,
+        61,
+        65,
+        78,
+        81,
+        84,
+        98,
+        104,
+        109
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 21,
+        "available_Miss": 17,
+        "available_Passive": 20,
+        "selected_each": 17
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 5,
+        "available_Miss": 13,
+        "available_Passive": 20,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 28,
+        "available_Miss": 32,
+        "available_Passive": 60,
+        "selected_each": 28
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 2,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 13,
+        "available_Miss": 9,
+        "available_Passive": 10,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 1,
+        "available_Miss": 9,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 9,
+        "available_Miss": 20,
+        "available_Passive": 50,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 11,
+        "available_Miss": 6,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 5,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Tatum_2017-12-06": {
+    "primary": {
+      "Go": [
+        41,
+        55,
+        63,
+        85,
+        113,
+        114,
+        142,
+        228,
+        267,
+        272,
+        274
+      ],
+      "Miss": [
+        11,
+        109,
+        167,
+        280,
+        281,
+        284,
+        285,
+        290,
+        295,
+        296,
+        300
+      ],
+      "Passive": [
+        14,
+        18,
+        20,
+        27,
+        40,
+        45,
+        90,
+        92,
+        104,
+        105,
+        108
+      ]
+    },
+    "joint": {
+      "Go": [
+        4,
+        55,
+        163,
+        166,
+        168,
+        181,
+        187
+      ],
+      "Miss": [
+        109,
+        280,
+        281,
+        284,
+        285,
+        295,
+        300
+      ],
+      "Passive": [
+        11,
+        18,
+        24,
+        48,
+        71,
+        103,
+        106
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 24,
+        "available_Miss": 2,
+        "available_Passive": 20,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 30,
+        "available_Miss": 3,
+        "available_Passive": 20,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 39,
+        "available_Miss": 6,
+        "available_Passive": 60,
+        "selected_each": 6
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 12,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 13,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 5,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 13,
+        "available_Miss": 5,
+        "available_Passive": 50,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 16,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 6,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Tatum_2017-12-07": {
+    "primary": {
+      "Go": [
+        11,
+        17,
+        21,
+        28,
+        32,
+        44,
+        60,
+        77,
+        90,
+        109,
+        115,
+        138,
+        141,
+        142,
+        156,
+        157,
+        163,
+        176,
+        183,
+        187,
+        207,
+        208,
+        221,
+        228
+      ],
+      "Miss": [
+        7,
+        15,
+        29,
+        39,
+        40,
+        98,
+        99,
+        103,
+        105,
+        122,
+        166,
+        167,
+        172,
+        174,
+        201,
+        202,
+        204,
+        210,
+        215,
+        229,
+        232,
+        233,
+        241,
+        244
+      ],
+      "Passive": [
+        0,
+        4,
+        5,
+        7,
+        11,
+        15,
+        27,
+        30,
+        37,
+        39,
+        44,
+        51,
+        52,
+        59,
+        70,
+        72,
+        74,
+        78,
+        86,
+        96,
+        99,
+        100,
+        107,
+        108
+      ]
+    },
+    "joint": {
+      "Go": [
+        28,
+        60,
+        101,
+        115,
+        139,
+        177,
+        190,
+        197,
+        203
+      ],
+      "Miss": [
+        7,
+        98,
+        99,
+        103,
+        105,
+        122,
+        166,
+        172,
+        233
+      ],
+      "Passive": [
+        11,
+        18,
+        62,
+        64,
+        65,
+        81,
+        91,
+        104,
+        105
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 17,
+        "available_Miss": 11,
+        "available_Passive": 20,
+        "selected_each": 11
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 14,
+        "available_Miss": 4,
+        "available_Passive": 20,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 24,
+        "available_Miss": 9,
+        "available_Passive": 60,
+        "selected_each": 9
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 0,
+        "available_Miss": 6,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 0,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 14,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 4,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 6,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 10,
+        "available_Miss": 4,
+        "available_Passive": 50,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 8,
+        "available_Miss": 4,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  },
+  "Tatum_2017-12-08": {
+    "primary": {
+      "Go": [
+        24,
+        48,
+        54,
+        67,
+        80,
+        85,
+        87,
+        94,
+        99,
+        104,
+        107,
+        136
+      ],
+      "Miss": [
+        58,
+        78,
+        89,
+        135,
+        148,
+        149,
+        153,
+        154,
+        155,
+        159,
+        161,
+        169
+      ],
+      "Passive": [
+        3,
+        12,
+        18,
+        29,
+        37,
+        54,
+        62,
+        75,
+        82,
+        90,
+        95,
+        100
+      ]
+    },
+    "joint": {
+      "Go": [
+        37,
+        67,
+        85,
+        94,
+        95,
+        105,
+        107
+      ],
+      "Miss": [
+        58,
+        148,
+        149,
+        154,
+        159,
+        161,
+        169
+      ],
+      "Passive": [
+        12,
+        31,
+        59,
+        68,
+        70,
+        83,
+        91
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 13,
+        "available_Miss": 5,
+        "available_Passive": 20,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 11,
+        "available_Miss": 6,
+        "available_Passive": 20,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 27,
+        "available_Miss": 1,
+        "available_Passive": 60,
+        "selected_each": 1
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 0,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 0,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 10,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 3,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 10,
+        "available_Miss": 0,
+        "available_Passive": 50,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 9,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Tatum_2017-12-09": {
+    "primary": {
+      "Go": [
+        16,
+        21,
+        24,
+        51,
+        61,
+        65,
+        92,
+        93,
+        102,
+        104,
+        108,
+        112,
+        116,
+        122,
+        124,
+        125,
+        135,
+        164,
+        194
+      ],
+      "Miss": [
+        25,
+        52,
+        59,
+        86,
+        95,
+        120,
+        128,
+        145,
+        147,
+        162,
+        166,
+        168,
+        171,
+        175,
+        176,
+        178,
+        179,
+        185,
+        193
+      ],
+      "Passive": [
+        0,
+        18,
+        20,
+        22,
+        24,
+        28,
+        41,
+        51,
+        57,
+        58,
+        66,
+        73,
+        85,
+        93,
+        98,
+        102,
+        105,
+        107,
+        108
+      ]
+    },
+    "joint": {
+      "Go": [
+        2,
+        5,
+        21,
+        49,
+        61,
+        65,
+        80,
+        83,
+        104,
+        109,
+        112,
+        116,
+        124,
+        195
+      ],
+      "Miss": [
+        25,
+        52,
+        86,
+        95,
+        120,
+        147,
+        162,
+        168,
+        171,
+        176,
+        178,
+        179,
+        185,
+        193
+      ],
+      "Passive": [
+        8,
+        24,
+        25,
+        32,
+        33,
+        35,
+        37,
+        41,
+        49,
+        51,
+        79,
+        83,
+        107,
+        109
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 11,
+        "available_Miss": 8,
+        "available_Passive": 20,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 6,
+        "available_Miss": 8,
+        "available_Passive": 20,
+        "selected_each": 6
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 18,
+        "available_Miss": 5,
+        "available_Passive": 60,
+        "selected_each": 5
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 1,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.25,
+        "available_Go": 1,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 5,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 1,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 1
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 2,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.5,
+        "available_Go": 1,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 2,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 4,
+        "available_Miss": 4,
+        "available_Passive": 50,
+        "selected_each": 4
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 7,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 3,
+        "available_Miss": 1,
+        "available_Passive": 10,
+        "selected_each": 1
+      }
+    ]
+  },
+  "Theiler_2017-10-11": {
+    "primary": {
+      "Go": [
+        4,
+        9,
+        15,
+        21,
+        40,
+        57,
+        81,
+        104,
+        107,
+        145,
+        165,
+        167,
+        173,
+        174,
+        202,
+        222,
+        234,
+        256,
+        268,
+        273,
+        289
+      ],
+      "Miss": [
+        3,
+        31,
+        39,
+        51,
+        52,
+        64,
+        77,
+        117,
+        123,
+        125,
+        175,
+        183,
+        223,
+        255,
+        264,
+        274,
+        290,
+        301,
+        307,
+        320,
+        336
+      ],
+      "Passive": [
+        0,
+        5,
+        10,
+        19,
+        29,
+        30,
+        31,
+        48,
+        50,
+        53,
+        54,
+        57,
+        60,
+        72,
+        75,
+        76,
+        77,
+        97,
+        98,
+        105,
+        108
+      ]
+    },
+    "joint": {
+      "Go": [
+        15,
+        25,
+        26,
+        37,
+        57,
+        104,
+        174,
+        192,
+        195,
+        204,
+        205,
+        206,
+        239,
+        275,
+        314
+      ],
+      "Miss": [
+        3,
+        39,
+        51,
+        52,
+        64,
+        77,
+        117,
+        123,
+        183,
+        223,
+        255,
+        264,
+        274,
+        290,
+        307
+      ],
+      "Passive": [
+        5,
+        10,
+        15,
+        24,
+        48,
+        50,
+        52,
+        54,
+        63,
+        75,
+        76,
+        91,
+        92,
+        98,
+        104
+      ]
+    },
+    "matching_primary": [
+      {
+        "contrast_right": 0.25,
+        "available_Go": 18,
+        "available_Miss": 9,
+        "available_Passive": 20,
+        "selected_each": 9
+      },
+      {
+        "contrast_right": 0.5,
+        "available_Go": 39,
+        "available_Miss": 8,
+        "available_Passive": 20,
+        "selected_each": 8
+      },
+      {
+        "contrast_right": 1.0,
+        "available_Go": 33,
+        "available_Miss": 4,
+        "available_Passive": 60,
+        "selected_each": 4
+      }
+    ],
+    "matching_joint": [
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.0,
+        "available_Go": 7,
+        "available_Miss": 5,
+        "available_Passive": 10,
+        "selected_each": 5
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 0.5,
+        "available_Go": 4,
+        "available_Miss": 1,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.25,
+        "contrast_left": 1.0,
+        "available_Go": 7,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.0,
+        "available_Go": 19,
+        "available_Miss": 3,
+        "available_Passive": 10,
+        "selected_each": 3
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 0.25,
+        "available_Go": 12,
+        "available_Miss": 3,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 0.5,
+        "contrast_left": 1.0,
+        "available_Go": 8,
+        "available_Miss": 2,
+        "available_Passive": 10,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.0,
+        "available_Go": 20,
+        "available_Miss": 2,
+        "available_Passive": 50,
+        "selected_each": 2
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.25,
+        "available_Go": 10,
+        "available_Miss": 2,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 0.5,
+        "available_Go": 3,
+        "available_Miss": 0,
+        "available_Passive": 0,
+        "selected_each": 0
+      },
+      {
+        "contrast_right": 1.0,
+        "contrast_left": 1.0,
+        "available_Go": 0,
+        "available_Miss": 0,
+        "available_Passive": 10,
+        "selected_each": 0
+      }
+    ]
+  }
+}

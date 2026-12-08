@@ -1,0 +1,12 @@
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_preflight.py --mode Validate
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_source_integrity.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_behavior_concordance.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_validate_invariants.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_validate_artifacts.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_export_models.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_compare_frozen.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe -m ipykernel install --user --name ipm-project --display-name Python IPM Project
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_intro_notebooks.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_notebook.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_report.py
+Completed mode Validate. Receipt: <PROJECT_ROOT>\work\run_records\Validate_20261208_165507_349.json

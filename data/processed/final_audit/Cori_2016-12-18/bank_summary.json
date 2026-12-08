@@ -1,0 +1,13 @@
+{
+  "session": "Cori_2016-12-18",
+  "discovery_trials": 71,
+  "evaluation_trials": 82,
+  "train_eligible_units": 245,
+  "source_included_units": 346,
+  "source_only_units": 128,
+  "train_only_units": 27,
+  "rows": 10981,
+  "population_units": 119,
+  "elapsed_seconds": 1.83,
+  "subject_filter_applied": true
+}

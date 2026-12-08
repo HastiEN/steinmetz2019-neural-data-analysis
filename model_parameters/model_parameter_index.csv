@@ -1,0 +1,15 @@
+session,cluster_id,original_id,filename,has_predictable_full_kernels
+Cori_2016-12-17,1097,813,Cori_2016-12-17__cluster_1097.mat,True
+Cori_2016-12-17,1145,952,Cori_2016-12-17__cluster_1145.mat,True
+Forssmann_2017-11-02,767,582,Forssmann_2017-11-02__cluster_767.mat,True
+Hench_2017-06-18,440,132,Hench_2017-06-18__cluster_440.mat,True
+Hench_2017-06-18,1217,686,Hench_2017-06-18__cluster_1217.mat,True
+Moniz_2017-05-15,594,561,Moniz_2017-05-15__cluster_594.mat,True
+Radnitz_2017-01-08,467,968,Radnitz_2017-01-08__cluster_467.mat,True
+Radnitz_2017-01-09,832,478,Radnitz_2017-01-09__cluster_832.mat,True
+Radnitz_2017-01-10,754,123,Radnitz_2017-01-10__cluster_754.mat,True
+Radnitz_2017-01-12,1025,992,Radnitz_2017-01-12__cluster_1025.mat,True
+Richards_2017-11-01,791,1013,Richards_2017-11-01__cluster_791.mat,True
+Tatum_2017-12-07,651,354,Tatum_2017-12-07__cluster_651.mat,True
+Tatum_2017-12-07,665,405,Tatum_2017-12-07__cluster_665.mat,True
+Tatum_2017-12-07,892,1029,Tatum_2017-12-07__cluster_892.mat,True

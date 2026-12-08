@@ -1,0 +1,9 @@
+<PROJECT_ROOT>\scripts\final_audit_late_vispm.py:92: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'bank.mat',variable_names=['A','discovery']);odd=d['discovery'].ravel().astype(bool)
+Late VISpm preparation complete: residual

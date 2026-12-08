@@ -1,0 +1,5317 @@
+{
+  "status": "passed",
+  "sessions": 39,
+  "native_output_files_compared": 390,
+  "max_abs_numerical_error": 0.0,
+  "tolerance": {
+    "atol": 1e-10,
+    "rtol": 1e-10
+  },
+  "records": [
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-14",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_full.mat",
+      "variables": [
+        "full_cv",
+        "full_score",
+        "full_rank",
+        "predictable",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_kernels_full.mat",
+      "variables": [
+        "K",
+        "Wfull",
+        "intercepts",
+        "baseline",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_nested_Choice.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_residual_Choice.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_nested_Action.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_residual_Action.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_nested_ContraVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_residual_ContraVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_nested_IpsiVision.mat",
+      "variables": [
+        "nested_cv",
+        "nested_score",
+        "nested_rank",
+        "selective",
+        "Wtest",
+        "folds",
+        "uids",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "file": "rrr_residual_IpsiVision.mat",
+      "variables": [
+        "R",
+        "Wno",
+        "cluster_ids",
+        "original_ids"
+      ],
+      "max_abs_error": 0.0
+    }
+  ],
+  "scope": "Actual new full/exclusion/nested/kernel outputs compared with explicitly supplied reference banks. MAT timestamp headers excluded."
+}

@@ -1,0 +1,599 @@
+{
+  "status": "passed",
+  "files_compared": 96,
+  "byte_identical": 88,
+  "numerical_tolerance": {
+    "atol": 1e-10,
+    "rtol": 1e-10
+  },
+  "max_abs_numerical_error": 0.0,
+  "neuron_identities_unchanged": true,
+  "failures": [],
+  "records": [
+    {
+      "file": "data/processed/final_audit/full_model_results.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_mouse_means.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_CA1.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_CP.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_GPe.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_LGd.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_LP.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_MOs.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_MRN.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_SCm.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_SUB.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_VISa.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_VISp.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_VISpm.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_joint_ZI.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_CA1.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_CA1.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_CP.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_GPe.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_LGd.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_LP.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_MOs.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_MRN.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_SCm.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_SUB.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_VISa.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_VISp.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_VISpm.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_common_joint_ZI.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_CP.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_GPe.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_LGd.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_LP.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_MOs.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_MRN.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_SCm.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_SUB.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_VISa.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_VISp.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_VISpm.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_primary_ZI.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_CA1.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_CP.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_GPe.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_LGd.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_LP.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_MOs.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_MRN.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_SCm.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_SUB.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_VISa.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_VISp.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_VISpm.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_neurons_without_boundary_ZI.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/baseline_seed_sensitivity.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/behavior_concordance.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/example_neurons.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/extended_data_6b.pdf",
+      "byte_identical": false,
+      "max_abs_numerical_error": 0.0,
+      "difference": "PDF metadata/serialization only; page drawing commands identical",
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/extended_data_6b.png",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/figure_2abc.pdf",
+      "byte_identical": false,
+      "max_abs_numerical_error": 0.0,
+      "difference": "PDF metadata/serialization only; page drawing commands identical",
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/figure_2abc.png",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/figure_2abc_SUB767_alternative.pdf",
+      "byte_identical": false,
+      "max_abs_numerical_error": 0.0,
+      "difference": "PDF metadata/serialization only; page drawing commands identical",
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/figure_2abc_SUB767_alternative.png",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/figure_4e.pdf",
+      "byte_identical": false,
+      "max_abs_numerical_error": 0.0,
+      "difference": "PDF metadata/serialization only; page drawing commands identical",
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/figure_4e.png",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/figure_4e_curves.npz",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/figure_5a.pdf",
+      "byte_identical": false,
+      "max_abs_numerical_error": 0.0,
+      "difference": "PDF metadata/serialization only; page drawing commands identical",
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/figure_5a.png",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/heldout_model_validation.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/heldout_raw_phenotypes.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/ipsilateral_contrast_counts.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/kernel_components.pdf",
+      "byte_identical": false,
+      "max_abs_numerical_error": 0.0,
+      "difference": "PDF metadata/serialization only; page drawing commands identical",
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/kernel_components.png",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/lambda_path_sensitivity.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/mouse_cluster_bootstrap.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/neuron_selection_all_discovery.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/original_ED6b_curve_comparison.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/original_ED6b_digitized_curves.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/panel_decisions.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/population_curves.npz",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/population_sensitivity.pdf",
+      "byte_identical": false,
+      "max_abs_numerical_error": 0.0,
+      "difference": "PDF metadata/serialization only; page drawing commands identical",
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/population_sensitivity.png",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/population_unit_membership.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/raster_condition_counts.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/raster_condition_counts_SUB767_alternative.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/raster_event_audit.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/raster_event_audit_SUB767_alternative.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/raw_vs_smoothed_baselines.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/requested_neuron_reevaluation.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/seed_direction_robustness.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/seed_robustness.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/session_inclusion.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/source_ED6b_comparison.pdf",
+      "byte_identical": false,
+      "max_abs_numerical_error": 0.0,
+      "difference": "PDF metadata/serialization only; page drawing commands identical",
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/source_ED6b_comparison.png",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/unit_mask_vs_paper_counts.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    },
+    {
+      "file": "figures/final_audit/VISpm_late_model_results.csv",
+      "byte_identical": true,
+      "max_abs_numerical_error": 0.0,
+      "status": "passed"
+    }
+  ],
+  "scope": "Comparison against immutable v2 outputs. Expected data are used only for regression checks, never for fitting/matching or replacing failed outputs."
+}

@@ -1,0 +1,130 @@
+Archive MD5 independently rechecked.
+{
+  "archive_md5_rechecked": "e7b684888dfdc350e5b6a4baf04221e0",
+  "files_hashed": 1159,
+  "author_repository_commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+  "glmnet_repository_commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+  "printed_paper_neuron_counts_identical_to_released_masks": false,
+  "interpretation": "Released inclusion vectors are verified as source files, but do not by themselves establish identical final paper unit membership. Regional count discrepancies are retained and quantified."
+}
+{
+  "totals": {
+    "included_trials": 9538,
+    "valid_trials": 6474,
+    "source_NoGo_trials": 2775,
+    "source_NoGo_with_interval_overlap": 15,
+    "source_Go_trials": 3699,
+    "Go_final_choice_disagrees": 223,
+    "positive_feedback_unilateral_Go": 1763,
+    "positive_feedback_initial_incorrect": 3,
+    "initial_correct_final_negative_feedback": 31,
+    "passive_events": 4370,
+    "passive_events_with_interval_overlap": 634
+  },
+  "interpretation": "Released first-onset conditions are preserved. Physical interval overlap and final registered choice are distinct diagnostics. Correct rasters require unilateral stimulus, initial movement in the correct direction and positive feedback; this stricter display conjunction is documented."
+}
+<PROJECT_ROOT>\scripts\final_audit_validate_invariants.py:56: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat',variable_names=['A','Y','trial_id','discovery','cluster_ids'])
+Invariant checks passed: Cori_2016-12-14
+Invariant checks passed: Cori_2016-12-17
+Invariant checks passed: Cori_2016-12-18
+Invariant checks passed: Forssmann_2017-11-01
+Invariant checks passed: Forssmann_2017-11-02
+Invariant checks passed: Forssmann_2017-11-04
+Invariant checks passed: Forssmann_2017-11-05
+Invariant checks passed: Hench_2017-06-15
+Invariant checks passed: Hench_2017-06-16
+Invariant checks passed: Hench_2017-06-17
+Invariant checks passed: Hench_2017-06-18
+Invariant checks passed: Lederberg_2017-12-05
+Invariant checks passed: Lederberg_2017-12-06
+Invariant checks passed: Lederberg_2017-12-07
+Invariant checks passed: Lederberg_2017-12-08
+Invariant checks passed: Lederberg_2017-12-09
+Invariant checks passed: Lederberg_2017-12-10
+Invariant checks passed: Lederberg_2017-12-11
+Invariant checks passed: Moniz_2017-05-15
+Invariant checks passed: Moniz_2017-05-16
+Invariant checks passed: Moniz_2017-05-18
+Invariant checks passed: Muller_2017-01-07
+Invariant checks passed: Muller_2017-01-08
+Invariant checks passed: Muller_2017-01-09
+Invariant checks passed: Radnitz_2017-01-08
+Invariant checks passed: Radnitz_2017-01-09
+Invariant checks passed: Radnitz_2017-01-10
+Invariant checks passed: Radnitz_2017-01-11
+Invariant checks passed: Radnitz_2017-01-12
+Invariant checks passed: Richards_2017-10-29
+Invariant checks passed: Richards_2017-10-30
+Invariant checks passed: Richards_2017-10-31
+Invariant checks passed: Richards_2017-11-01
+Invariant checks passed: Richards_2017-11-02
+Invariant checks passed: Tatum_2017-12-06
+Invariant checks passed: Tatum_2017-12-07
+Invariant checks passed: Tatum_2017-12-08
+Invariant checks passed: Tatum_2017-12-09
+Invariant checks passed: Theiler_2017-10-11
+{
+  "status": "passed",
+  "sessions": 39,
+  "moment_cv_vs_direct_max_abs_error": 3.907985046680551e-14,
+  "raw_spike_baseline_max_abs_error": 1.4210854715202004e-14,
+  "source_masks_exact_sessions": 39,
+  "evaluation_trials_not_used_for_basis_or_ranking": true,
+  "independence_limit": "Legacy plots already viewed; new computational split is disjoint, not prospective blinding.",
+  "author_smoothing_lookahead_ms": 5,
+  "strict_smoothing_lookahead_ms": 0
+}
+{
+  "status": "passed",
+  "raw_raster_rows_checked": 1025,
+  "max_marker_time_error_s": 0.0,
+  "independent_CDF_curve_mean_max_error": 1.3904787294904963e-06,
+  "independent_CDF_curve_SEM_max_error": 6.293660952394475e-07,
+  "figure4_discovery_qualified": 8,
+  "figure4_evaluation_confirmed": 7,
+  "figure4_evaluation_failures": [
+    {
+      "session": "Hench_2017-06-18",
+      "cluster_id": 1217,
+      "heldout_Choice_ev": -0.0055595647617709965
+    }
+  ],
+  "figure4_evaluation_did_not_change_identities": true,
+  "lambda_path_Choice_EV_max_difference": 4.6134863474989185e-05,
+  "lambda_path_classifications_unchanged_for_checked_cells": true,
+  "SUB_decision": "Retain594;767 alternative not established as scientifically superior",
+  "VISpm_decision": "1145;late-window Action model supports the post-movement phenotype",
+  "not_claimed": [
+    "exact final paper session/unit membership",
+    "original example cell recovery",
+    "original random matching draws",
+    "paper-wide .33% false-positive calibration",
+    "original nested ANOVA",
+    "prospective blinding",
+    "causality"
+  ]
+}
+Exported fitted models: 14
+Installed kernelspec ipm-project in <USER_HOME>\AppData\Roaming\jupyter\kernels\ipm-project
+<PROJECT_ROOT>\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executed unified notebook: 01_inspect_data
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executed unified notebook: 02_analysis_walkthrough
+<PROJECT_ROOT>\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Converting notebook <PROJECT_ROOT>\notebooks\03_final_scientific_audit.ipynb to html
+[NbConvertApp] WARNING | Alternative text is missing on 6 image(s).
+[NbConvertApp] Writing 3858874 bytes to <PROJECT_ROOT>\deliverables\final_scientific_audit\Final_Scientific_Audit.html
+Executed notebook: <PROJECT_ROOT>\notebooks\03_final_scientific_audit.ipynb
+<PROJECT_ROOT>\deliverables\final_scientific_audit\Hasti_Ebrahimzadeh_Final_Scientific_Audit.pdf
+Six report pages; eight standalone figure pages.

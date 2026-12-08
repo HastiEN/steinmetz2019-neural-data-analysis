@@ -1,0 +1,13 @@
+{
+  "session": "Tatum_2017-12-06",
+  "discovery_trials": 91,
+  "evaluation_trials": 85,
+  "train_eligible_units": 381,
+  "source_included_units": 473,
+  "source_only_units": 124,
+  "train_only_units": 32,
+  "rows": 11269,
+  "population_units": 76,
+  "elapsed_seconds": 2.52,
+  "subject_filter_applied": true
+}

@@ -1,0 +1,10 @@
+{
+  "family": "Helvetica Neue LT Std Roman",
+  "pdf_base_font": "HelveticaNeueLTStd-Roman2",
+  "source": "Steinmetz_2019.pdf, PDF page 6, Choice encoding label",
+  "font_file": "resources/fonts/HelveticaNeueLTStd-Roman.cff",
+  "font_sha256": "c952440aa6215a9442678489cc44be25c9613f2d071e5f16d2e073a602ff615d",
+  "substitute_font_used": false,
+  "scope": "all six final response figures: titles, axis labels, ticks, legends, annotations",
+  "numeric_results_unchanged": true
+}

@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "sessions_processed": 39,
+  "matched_primary_sessions": 35,
+  "matched_without_boundary_sessions": 34,
+  "joint_matched_sessions": 27,
+  "seeds": [
+    2026,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "same_population_across_conditions": true,
+  "sampling_without_replacement": true,
+  "contrast_count_equality_checked_every_seed": true,
+  "primary_seed_ids_equal_previous_verified_pipeline": true,
+  "windows": {
+    "pretrial_250_50ms": [
+      -0.25,
+      -0.05
+    ],
+    "engagement_200_0ms": [
+      -0.2,
+      0
+    ],
+    "legacy_100_0ms": [
+      -0.1,
+      0
+    ],
+    "visual_50_150ms": [
+      0.05,
+      0.15
+    ]
+  },
+  "paper_session_count_reason": "Not established. Exactly-10 boundary is a sensitivity, not a justified exclusion.",
+  "published_source_mask_use": "Exact released neuron masks for population figures; independent discovery-only eligibility for kernel example selection."
+}

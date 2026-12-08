@@ -1,0 +1,1351 @@
+{
+  "scope": "All submission-owned Python source and native MATLAB stages, not optional historical scripts outside this release.",
+  "python_scripts": [
+    {
+      "file": "scripts/final_audit_behavior_concordance.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import json",
+        "import numpy as np",
+        "import pandas as pd"
+      ],
+      "file_reads": [
+        {
+          "line": 10,
+          "expression": "pd.read_csv(folder / 'trials.csv')"
+        },
+        {
+          "line": 11,
+          "expression": "np.load(raw / 'wheelMoves.intervals.npy')"
+        },
+        {
+          "line": 17,
+          "expression": "pd.read_csv(folder / 'events.csv')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_build_bank.py",
+      "syntax": "passed",
+      "imports": [
+        "import os",
+        "import sys, json, time, warnings, shutil",
+        "from pathlib import Path",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import io, stats",
+        "from final_audit_core import *",
+        "from final_audit_preprocess import preprocess_session",
+        "from final_audit_cache import check_bank, bank_signature, seal_bank, invalidate_models"
+      ],
+      "file_reads": [
+        {
+          "line": 32,
+          "expression": "pd.read_csv(preprocess_session(path, ROOT))"
+        },
+        {
+          "line": 39,
+          "expression": "np.load(path / 'wheelMoves.intervals.npy')"
+        },
+        {
+          "line": 49,
+          "expression": "np.lib.format.open_memmap(dest / 'event_rates.npy', mode='w+', dtype='float32', shape=(len(pop_events), len(author_ids), len(TIME)))"
+        },
+        {
+          "line": 139,
+          "expression": "pd.read_csv(OUT / s['session'] / 'units.csv')"
+        },
+        {
+          "line": 154,
+          "expression": "io.loadmat(dest / 'kernel_bank.mat')"
+        },
+        {
+          "line": 185,
+          "expression": "np.load(p / 'covariance.npz')"
+        },
+        {
+          "line": 187,
+          "expression": "pd.read_csv(p / 'units.csv')"
+        },
+        {
+          "line": 26,
+          "expression": "done.read_text()"
+        },
+        {
+          "line": 28,
+          "expression": "np.load(path / 'spikes.times.npy')"
+        },
+        {
+          "line": 36,
+          "expression": "np.load(path / 'passiveVisual.times.npy')"
+        },
+        {
+          "line": 37,
+          "expression": "np.load(path / 'passiveVisual.contrastLeft.npy')"
+        },
+        {
+          "line": 38,
+          "expression": "np.load(path / 'passiveVisual.contrastRight.npy')"
+        },
+        {
+          "line": 160,
+          "expression": "np.load(dest / 'covariance.npz')"
+        },
+        {
+          "line": 29,
+          "expression": "np.load(path / 'spikes.clusters.npy')"
+        },
+        {
+          "line": 34,
+          "expression": "np.load(ref / f'{path.name}_has{x}.npy')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_cache.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import argparse, hashlib, json, shutil, time",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import io",
+        "from final_audit_preprocess import digest"
+      ],
+      "file_reads": [
+        {
+          "line": 27,
+          "expression": "pd.read_csv(folder / 'trials.csv')"
+        },
+        {
+          "line": 27,
+          "expression": "pd.read_csv(folder / 'units.csv')"
+        },
+        {
+          "line": 27,
+          "expression": "pd.read_csv(folder / 'events.csv')"
+        },
+        {
+          "line": 27,
+          "expression": "pd.read_csv(folder / 'population_units.csv')"
+        },
+        {
+          "line": 32,
+          "expression": "io.loadmat(folder / 'kernel_bank.mat')"
+        },
+        {
+          "line": 39,
+          "expression": "np.load(folder / 'event_rates.npy', mmap_mode='r', allow_pickle=False)"
+        },
+        {
+          "line": 83,
+          "expression": "io.loadmat(path)"
+        },
+        {
+          "line": 24,
+          "expression": "(folder / 'bank_summary.json').read_text()"
+        },
+        {
+          "line": 41,
+          "expression": "np.load(folder / 'baseline_estimators.npz', allow_pickle=False)"
+        },
+        {
+          "line": 44,
+          "expression": "np.load(folder / 'discovery_metrics.npz', allow_pickle=False)"
+        },
+        {
+          "line": 46,
+          "expression": "np.load(folder / 'covariance.npz', allow_pickle=False)"
+        },
+        {
+          "line": 93,
+          "expression": "io.loadmat(path.parent / 'rrr_full.mat')"
+        },
+        {
+          "line": 117,
+          "expression": "(base / f'cache_phase_{upstream}.json').read_bytes()"
+        },
+        {
+          "line": 49,
+          "expression": "(folder / 'bank_cache_manifest.json').read_text()"
+        },
+        {
+          "line": 115,
+          "expression": "p.read_bytes()"
+        },
+        {
+          "line": 119,
+          "expression": "mp.read_text()"
+        },
+        {
+          "line": 84,
+          "expression": "io.loadmat(path.parent / 'kernel_bank.mat', variable_names=['cluster_ids', 'trial_id'])"
+        },
+        {
+          "line": 113,
+          "expression": "io.loadmat(p)"
+        },
+        {
+          "line": 96,
+          "expression": "io.loadmat(path.parent / 'kernel_bank.mat', variable_names=['trial_id'])"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_compare_frozen.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import hashlib, json",
+        "import numpy as np",
+        "import pandas as pd",
+        "from PIL import Image, ImageChops",
+        "from pypdf import PdfReader"
+      ],
+      "file_reads": [
+        {
+          "line": 9,
+          "expression": "(ROOT / 'reference_results/frozen_scientific_manifest.json').read_text()"
+        },
+        {
+          "line": 44,
+          "expression": "(ROOT / 'reference_results/final_panel_manifest.json').read_text()"
+        },
+        {
+          "line": 45,
+          "expression": "(ROOT / 'logs/final_audit/final_panel_manifest.json').read_text()"
+        },
+        {
+          "line": 20,
+          "expression": "pd.read_csv(actual)"
+        },
+        {
+          "line": 20,
+          "expression": "pd.read_csv(expected)"
+        },
+        {
+          "line": 16,
+          "expression": "expected.read_bytes()"
+        },
+        {
+          "line": 17,
+          "expression": "actual.read_bytes()"
+        },
+        {
+          "line": 26,
+          "expression": "np.load(actual, allow_pickle=False)"
+        },
+        {
+          "line": 26,
+          "expression": "np.load(expected, allow_pickle=False)"
+        },
+        {
+          "line": 34,
+          "expression": "Image.open(actual)"
+        },
+        {
+          "line": 34,
+          "expression": "Image.open(expected)"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_compare_models.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import argparse, json",
+        "import numpy as np",
+        "from scipy import io"
+      ],
+      "file_reads": [
+        {
+          "line": 24,
+          "expression": "io.loadmat(folder / filename, variable_names=keys)"
+        },
+        {
+          "line": 25,
+          "expression": "io.loadmat(reference / folder.name / filename, variable_names=keys)"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_download.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import argparse, hashlib, json, urllib.request"
+      ],
+      "file_reads": [
+        {
+          "line": 25,
+          "expression": "urllib.request.urlopen(req, timeout=90)"
+        },
+        {
+          "line": 14,
+          "expression": "path.open('rb')"
+        },
+        {
+          "line": 31,
+          "expression": "partial.open(mode)"
+        },
+        {
+          "line": 9,
+          "expression": "(ROOT / 'resources/dataset_manifest.json').read_text()"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_evaluate_locked.py",
+      "syntax": "passed",
+      "imports": [
+        "import sys, json, hashlib",
+        "from pathlib import Path",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import io",
+        "from final_audit_core import variance_explained, exact_baseline, unit_table"
+      ],
+      "file_reads": [
+        {
+          "line": 10,
+          "expression": "(LOG / 'example_selection_locked.json').read_bytes()"
+        },
+        {
+          "line": 16,
+          "expression": "io.loadmat(BASE / 'rrr_residual_bases.mat')"
+        },
+        {
+          "line": 11,
+          "expression": "(LOG / 'example_selection_lock_sha256.txt').read_text()"
+        },
+        {
+          "line": 16,
+          "expression": "io.loadmat(BASE / 'rrr_bases.mat')"
+        },
+        {
+          "line": 34,
+          "expression": "io.loadmat(folder / 'kernel_bank.mat')"
+        },
+        {
+          "line": 34,
+          "expression": "io.loadmat(folder / 'rrr_kernels_full.mat')"
+        },
+        {
+          "line": 35,
+          "expression": "io.loadmat(folder / 'rrr_full.mat')"
+        },
+        {
+          "line": 35,
+          "expression": "pd.read_csv(folder / 'trials.csv')"
+        },
+        {
+          "line": 37,
+          "expression": "pd.read_csv(folder / 'events.csv')"
+        },
+        {
+          "line": 62,
+          "expression": "io.loadmat(late / 'bank.mat')"
+        },
+        {
+          "line": 62,
+          "expression": "io.loadmat(BASE / 'late_vispm' / 'residual_bases.mat')"
+        },
+        {
+          "line": 64,
+          "expression": "io.loadmat(late / f'residual_{name}.mat')"
+        },
+        {
+          "line": 64,
+          "expression": "io.loadmat(late / f'nested_{name}.mat')"
+        },
+        {
+          "line": 36,
+          "expression": "np.load(raw / 'spikes.times.npy')"
+        },
+        {
+          "line": 36,
+          "expression": "np.load(raw / 'spikes.clusters.npy')"
+        },
+        {
+          "line": 53,
+          "expression": "io.loadmat(folder / f'rrr_residual_{name}.mat')"
+        },
+        {
+          "line": 53,
+          "expression": "io.loadmat(folder / f'rrr_nested_{name}.mat')"
+        },
+        {
+          "line": 95,
+          "expression": "(LOG / 'example_selection_locked.json').read_bytes()"
+        },
+        {
+          "line": 38,
+          "expression": "np.load(raw / 'clusters.originalIDs.npy')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_export_models.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import json",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import io"
+      ],
+      "file_reads": [
+        {
+          "line": 16,
+          "expression": "pd.read_csv(ROOT / 'figures' / 'final_audit' / 'heldout_model_validation.csv')"
+        },
+        {
+          "line": 17,
+          "expression": "io.loadmat(BASE / 'rrr_bases.mat', variable_names=['Bfull'])"
+        },
+        {
+          "line": 24,
+          "expression": "io.loadmat(folder / 'rrr_full.mat')"
+        },
+        {
+          "line": 28,
+          "expression": "io.loadmat(folder / 'rrr_kernels_full.mat')"
+        },
+        {
+          "line": 35,
+          "expression": "io.loadmat(folder / f'rrr_nested_{name}.mat')"
+        },
+        {
+          "line": 36,
+          "expression": "io.loadmat(folder / f'rrr_residual_{name}.mat', variable_names=['Wno', 'cluster_ids'])"
+        },
+        {
+          "line": 19,
+          "expression": "io.loadmat(BASE / filename)"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_figures.py",
+      "syntax": "passed",
+      "imports": [
+        "import sys, json, argparse",
+        "from pathlib import Path",
+        "import numpy as np",
+        "import pandas as pd",
+        "import matplotlib",
+        "import matplotlib.pyplot as plt",
+        "from matplotlib.lines import Line2D",
+        "from figure_style import apply_reference_font",
+        "from final_audit_core import sample_global_rates, interpolate_rates, DT, MOVE_LAGS, VISUAL_LAGS",
+        "from scipy import io"
+      ],
+      "file_reads": [
+        {
+          "line": 25,
+          "expression": "np.load(OUT / 'population_curves.npz')"
+        },
+        {
+          "line": 26,
+          "expression": "pd.read_csv(OUT / 'population_unit_membership.csv')"
+        },
+        {
+          "line": 43,
+          "expression": "pd.read_csv(OUT / 'original_ED6b_digitized_curves.csv')"
+        },
+        {
+          "line": 43,
+          "expression": "np.load(OUT / 'population_curves.npz')"
+        },
+        {
+          "line": 56,
+          "expression": "pd.read_csv(OUT / 'baseline_seed_sensitivity.csv')"
+        },
+        {
+          "line": 85,
+          "expression": "pd.read_csv(OUT / 'heldout_model_validation.csv')"
+        },
+        {
+          "line": 78,
+          "expression": "(LOG / 'final_panel_manifest.json').read_text()"
+        },
+        {
+          "line": 96,
+          "expression": "pd.read_csv(BASE / s / 'trials.csv')"
+        },
+        {
+          "line": 96,
+          "expression": "pd.read_csv(BASE / s / 'events.csv')"
+        },
+        {
+          "line": 137,
+          "expression": "pd.read_csv(BASE / s / 'trials.csv')"
+        },
+        {
+          "line": 167,
+          "expression": "io.loadmat(BASE / r['session'] / 'rrr_kernels_full.mat')"
+        },
+        {
+          "line": 163,
+          "expression": "(LOG / 'final_panel_manifest.json').read_text()"
+        },
+        {
+          "line": 81,
+          "expression": "(LOG / 'example_selection_locked.json').read_text()"
+        },
+        {
+          "line": 95,
+          "expression": "np.load(raw / 'spikes.times.npy')"
+        },
+        {
+          "line": 95,
+          "expression": "np.load(raw / 'spikes.clusters.npy')"
+        },
+        {
+          "line": 135,
+          "expression": "np.load(raw / 'spikes.times.npy')"
+        },
+        {
+          "line": 135,
+          "expression": "np.load(raw / 'spikes.clusters.npy')"
+        },
+        {
+          "line": 136,
+          "expression": "np.load(raw / 'clusters._phy_annotation.npy')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_finalize_panels.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import json, hashlib",
+        "import pandas as pd"
+      ],
+      "file_reads": [
+        {
+          "line": 6,
+          "expression": "(LOG / 'example_selection_locked.json').read_bytes()"
+        },
+        {
+          "line": 8,
+          "expression": "pd.read_csv(OUT / 'neuron_selection_all_discovery.csv')"
+        },
+        {
+          "line": 8,
+          "expression": "pd.read_csv(OUT / 'heldout_model_validation.csv')"
+        },
+        {
+          "line": 7,
+          "expression": "(LOG / 'example_selection_lock_sha256.txt').read_text()"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_finish_rrr.py",
+      "syntax": "passed",
+      "imports": [
+        "import shutil, subprocess, sys",
+        "from pathlib import Path"
+      ],
+      "file_reads": [],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_intro_notebooks.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import json, os, sys",
+        "import nbformat",
+        "from nbclient import NotebookClient",
+        "from final_audit_runtime import NOTEBOOK_SETUP"
+      ],
+      "file_reads": [
+        {
+          "line": 41,
+          "expression": "(ROOT / 'logs' / 'final_audit' / 'final_panel_manifest.json').read_bytes()"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_late_vispm.py",
+      "syntax": "passed",
+      "imports": [
+        "import os",
+        "import sys, json, argparse, subprocess",
+        "from pathlib import Path",
+        "from final_audit_runtime import matlab_command",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import io, stats",
+        "from final_audit_core import *"
+      ],
+      "file_reads": [
+        {
+          "line": 35,
+          "expression": "pd.read_csv(folder / 'units.csv')"
+        },
+        {
+          "line": 38,
+          "expression": "pd.read_csv(folder / 'trials.csv')"
+        },
+        {
+          "line": 80,
+          "expression": "io.loadmat(BASE / 'bases.mat')"
+        },
+        {
+          "line": 89,
+          "expression": "io.loadmat(BASE / 'bases.mat')"
+        },
+        {
+          "line": 28,
+          "expression": "(LOG / f'late_vispm_{name}.log').open('w', encoding='utf-8')"
+        },
+        {
+          "line": 39,
+          "expression": "np.load(raw / 'spikes.times.npy')"
+        },
+        {
+          "line": 39,
+          "expression": "np.load(raw / 'spikes.clusters.npy')"
+        },
+        {
+          "line": 93,
+          "expression": "io.loadmat(folder / 'bank.mat', variable_names=['A', 'discovery'])"
+        },
+        {
+          "line": 81,
+          "expression": "io.loadmat(folder / 'full.mat')"
+        },
+        {
+          "line": 94,
+          "expression": "io.loadmat(folder / f'residual_{name}.mat')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_nested_bases.py",
+      "syntax": "passed",
+      "imports": [
+        "import sys, json, argparse",
+        "from pathlib import Path",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import io",
+        "from final_audit_core import covariance_basis"
+      ],
+      "file_reads": [
+        {
+          "line": 13,
+          "expression": "io.loadmat(BASE / 'rrr_bases.mat')"
+        },
+        {
+          "line": 18,
+          "expression": "io.loadmat(p / 'rrr_full.mat')"
+        },
+        {
+          "line": 19,
+          "expression": "pd.read_csv(p / 'units.csv')"
+        },
+        {
+          "line": 38,
+          "expression": "io.loadmat(p / 'kernel_bank.mat', variable_names=['A', 'discovery'])"
+        },
+        {
+          "line": 39,
+          "expression": "io.loadmat(p / f'rrr_residual_{name}.mat', variable_names=['R'])"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_notebook.py",
+      "syntax": "passed",
+      "imports": [
+        "import json, os, subprocess, sys",
+        "from pathlib import Path",
+        "import nbformat",
+        "from nbclient import NotebookClient",
+        "from final_audit_runtime import NOTEBOOK_SETUP"
+      ],
+      "file_reads": [
+        {
+          "line": 38,
+          "expression": "(ROOT / 'logs' / 'final_audit' / 'final_panel_manifest.json').read_bytes()"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_population.py",
+      "syntax": "passed",
+      "imports": [
+        "import sys, json, time",
+        "from pathlib import Path",
+        "import numpy as np",
+        "import pandas as pd"
+      ],
+      "file_reads": [
+        {
+          "line": 35,
+          "expression": "(ROOT / 'reference_results' / 'matched_event_ids.json').read_text()"
+        },
+        {
+          "line": 38,
+          "expression": "pd.read_csv(folder / 'events.csv')"
+        },
+        {
+          "line": 38,
+          "expression": "pd.read_csv(folder / 'population_units.csv')"
+        },
+        {
+          "line": 73,
+          "expression": "np.load(folder / 'event_rates.npy', mmap_mode='r')"
+        },
+        {
+          "line": 74,
+          "expression": "np.load(folder / 'baseline_estimators.npz')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_population_summary.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import json",
+        "import numpy as np",
+        "import pandas as pd",
+        "from PIL import Image"
+      ],
+      "file_reads": [
+        {
+          "line": 9,
+          "expression": "pd.read_csv(OUT / 'baseline_seed_sensitivity.csv')"
+        },
+        {
+          "line": 10,
+          "expression": "pd.read_csv(OUT / 'baseline_mouse_means.csv')"
+        },
+        {
+          "line": 39,
+          "expression": "np.load(OUT / 'population_curves.npz')"
+        },
+        {
+          "line": 35,
+          "expression": "Image.open(source)"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_preflight.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import argparse, importlib.metadata as metadata, importlib.util, json, platform, sys, subprocess",
+        "from final_audit_provenance import verify_references",
+        "from final_audit_runtime import matlab_executable",
+        "from final_audit_cache import check_bank, bank_signature, manage_phase"
+      ],
+      "file_reads": [
+        {
+          "line": 35,
+          "expression": "(root / 'resources/input_sha256_manifest.json').read_text()"
+        },
+        {
+          "line": 17,
+          "expression": "file.read_text()"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [
+        "C:/Windows/Fonts"
+      ],
+      "absolute_path_disposition": "Only documented Windows Arial location or configurable MATLAB fallback; no hard-coded project root."
+    },
+    {
+      "file": "scripts/final_audit_preprocess.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import argparse, hashlib, json",
+        "import numpy as np",
+        "import pandas as pd"
+      ],
+      "file_reads": [
+        {
+          "line": 36,
+          "expression": "np.load(path / 'wheelMoves.intervals.npy', allow_pickle=False)"
+        },
+        {
+          "line": 18,
+          "expression": "path.open('rb')"
+        },
+        {
+          "line": 31,
+          "expression": "meta.read_text()"
+        },
+        {
+          "line": 34,
+          "expression": "np.load(path / name, allow_pickle=False)"
+        },
+        {
+          "line": 51,
+          "expression": "np.load(ref / f'{path.name}_has{x}.npy', allow_pickle=False)"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_provenance.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import json, subprocess, hashlib"
+      ],
+      "file_reads": [
+        {
+          "line": 8,
+          "expression": "path.open('rb')"
+        },
+        {
+          "line": 13,
+          "expression": "(root / 'resources/reference_provenance.json').read_text()"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_report.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import csv, json, hashlib, io",
+        "from xml.sax.saxutils import escape",
+        "from PIL import Image",
+        "from pypdf import PdfReader, PdfWriter",
+        "from reportlab.pdfgen import canvas",
+        "from reportlab.lib import colors",
+        "from reportlab.lib.pagesizes import A4",
+        "from reportlab.lib.styles import ParagraphStyle",
+        "from reportlab.platypus import Paragraph, Table, TableStyle",
+        "from reportlab.pdfbase import pdfmetrics",
+        "from reportlab.pdfbase.ttfonts import TTFont"
+      ],
+      "file_reads": [
+        {
+          "line": 25,
+          "expression": "(LOG / 'audit_summary.json').read_text()"
+        },
+        {
+          "line": 25,
+          "expression": "(LOG / 'final_artifact_validation.json').read_text()"
+        },
+        {
+          "line": 52,
+          "expression": "Image.open(p)"
+        },
+        {
+          "line": 150,
+          "expression": "(DEST / 'Final_High_Resolution_Figures.pdf').open('wb')"
+        },
+        {
+          "line": 28,
+          "expression": "(FIG / name).open(newline='', encoding='utf-8-sig')"
+        },
+        {
+          "line": 151,
+          "expression": "path.read_bytes()"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [
+        "C:/Windows/Fonts"
+      ],
+      "absolute_path_disposition": "Only documented Windows Arial location or configurable MATLAB fallback; no hard-coded project root."
+    },
+    {
+      "file": "scripts/final_audit_resources.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import concurrent.futures",
+        "import hashlib",
+        "import json",
+        "import urllib.request",
+        "import zipfile",
+        "import io"
+      ],
+      "file_reads": [
+        {
+          "line": 23,
+          "expression": "urllib.request.urlopen(req, timeout=30)"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_runtime.py",
+      "syntax": "passed",
+      "imports": [
+        "import os",
+        "import shutil",
+        "from pathlib import Path"
+      ],
+      "file_reads": [],
+      "historical_processed_reads": [],
+      "absolute_literals": [
+        "C:/Program Files/MATLAB/R2024b/bin/matlab.exe"
+      ],
+      "absolute_path_disposition": "Only documented Windows Arial location or configurable MATLAB fallback; no hard-coded project root."
+    },
+    {
+      "file": "scripts/final_audit_select_examples.py",
+      "syntax": "passed",
+      "imports": [
+        "import sys, json, hashlib, warnings",
+        "from pathlib import Path",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import io, stats",
+        "from final_audit_core import MOVE_LAGS, VISUAL_LAGS"
+      ],
+      "file_reads": [
+        {
+          "line": 52,
+          "expression": "pd.read_csv(late_base / 'late_raw_discovery.csv')"
+        },
+        {
+          "line": 16,
+          "expression": "pd.read_csv(folder / 'units.csv')"
+        },
+        {
+          "line": 16,
+          "expression": "pd.read_csv(folder / 'trials.csv')"
+        },
+        {
+          "line": 16,
+          "expression": "io.loadmat(folder / 'rrr_full.mat')"
+        },
+        {
+          "line": 23,
+          "expression": "io.loadmat(folder / 'rrr_kernels_full.mat')"
+        },
+        {
+          "line": 37,
+          "expression": "np.load(folder / 'discovery_metrics.npz')"
+        },
+        {
+          "line": 55,
+          "expression": "io.loadmat(folder / 'full.mat')"
+        },
+        {
+          "line": 117,
+          "expression": "(ROOT / 'reference_results/example_selection_locked.json').read_text()"
+        },
+        {
+          "line": 20,
+          "expression": "io.loadmat(folder / f'rrr_nested_{name}.mat')"
+        },
+        {
+          "line": 56,
+          "expression": "io.loadmat(folder / f'nested_{g}.mat')"
+        },
+        {
+          "line": 123,
+          "expression": "prior.read_bytes()"
+        },
+        {
+          "line": 125,
+          "expression": "(LOG / 'example_selection_locked.json').read_bytes()"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_source_integrity.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import hashlib, json, subprocess",
+        "import pandas as pd",
+        "from final_audit_provenance import verify_references"
+      ],
+      "file_reads": [
+        {
+          "line": 25,
+          "expression": "(ROOT / 'resources/input_sha256_manifest.json').read_text()"
+        },
+        {
+          "line": 11,
+          "expression": "path.open('rb')"
+        },
+        {
+          "line": 31,
+          "expression": "pd.read_csv(p)"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_validate_artifacts.py",
+      "syntax": "passed",
+      "imports": [
+        "import sys, json, hashlib",
+        "from pathlib import Path",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import io",
+        "from final_audit_core import author_window, unit_table, DT"
+      ],
+      "file_reads": [
+        {
+          "line": 11,
+          "expression": "pd.read_csv(OUT / 'example_neurons.csv')"
+        },
+        {
+          "line": 11,
+          "expression": "pd.read_csv(OUT / 'heldout_model_validation.csv')"
+        },
+        {
+          "line": 47,
+          "expression": "np.load(OUT / 'figure_4e_curves.npz')"
+        },
+        {
+          "line": 71,
+          "expression": "pd.read_csv(OUT / 'lambda_path_sensitivity.csv')"
+        },
+        {
+          "line": 87,
+          "expression": "pd.read_csv(BASE / 'full_model_results.csv')"
+        },
+        {
+          "line": 10,
+          "expression": "(LOG / 'final_panel_manifest.json').read_text()"
+        },
+        {
+          "line": 24,
+          "expression": "pd.read_csv(OUT / f'raster_event_audit{suffix}.csv')"
+        },
+        {
+          "line": 52,
+          "expression": "pd.read_csv(BASE / s / 'trials.csv')"
+        },
+        {
+          "line": 85,
+          "expression": "(LOG / 'source_integrity.json').read_text()"
+        },
+        {
+          "line": 85,
+          "expression": "(LOG / 'numerical_invariants.json').read_text()"
+        },
+        {
+          "line": 86,
+          "expression": "(LOG / 'population_validation.json').read_text()"
+        },
+        {
+          "line": 86,
+          "expression": "(LOG / 'heldout_validation.json').read_text()"
+        },
+        {
+          "line": 28,
+          "expression": "pd.read_csv(BASE / s / 'trials.csv')"
+        },
+        {
+          "line": 28,
+          "expression": "pd.read_csv(BASE / s / 'events.csv')"
+        },
+        {
+          "line": 51,
+          "expression": "np.load(raw / 'spikes.times.npy')"
+        },
+        {
+          "line": 51,
+          "expression": "np.load(raw / 'spikes.clusters.npy')"
+        },
+        {
+          "line": 27,
+          "expression": "np.load(raw / 'spikes.times.npy')"
+        },
+        {
+          "line": 27,
+          "expression": "np.load(raw / 'spikes.clusters.npy')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_validate_invariants.py",
+      "syntax": "passed",
+      "imports": [
+        "import sys, json, warnings",
+        "from pathlib import Path",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import io",
+        "from final_audit_core import author_window, author_smooth, strict_smooth, exact_baseline"
+      ],
+      "file_reads": [
+        {
+          "line": 29,
+          "expression": "pd.read_csv(folder / 'trials.csv')"
+        },
+        {
+          "line": 29,
+          "expression": "pd.read_csv(folder / 'units.csv')"
+        },
+        {
+          "line": 40,
+          "expression": "np.load(source / 'wheelMoves.intervals.npy')"
+        },
+        {
+          "line": 47,
+          "expression": "np.load(folder / 'event_rates.npy', mmap_mode='r')"
+        },
+        {
+          "line": 48,
+          "expression": "pd.read_csv(folder / 'events.csv')"
+        },
+        {
+          "line": 48,
+          "expression": "pd.read_csv(folder / 'population_units.csv')"
+        },
+        {
+          "line": 48,
+          "expression": "np.load(folder / 'baseline_estimators.npz')"
+        },
+        {
+          "line": 56,
+          "expression": "io.loadmat(folder / 'kernel_bank.mat', variable_names=['A', 'Y', 'trial_id', 'discovery', 'cluster_ids'])"
+        },
+        {
+          "line": 40,
+          "expression": "np.load(source / 'wheelMoves.type.npy')"
+        },
+        {
+          "line": 41,
+          "expression": "np.load(source / 'trials.feedback_times.npy')"
+        },
+        {
+          "line": 49,
+          "expression": "np.load(source / 'spikes.times.npy')"
+        },
+        {
+          "line": 49,
+          "expression": "np.load(source / 'spikes.clusters.npy')"
+        },
+        {
+          "line": 34,
+          "expression": "np.load(source / 'trials.included.npy')"
+        },
+        {
+          "line": 37,
+          "expression": "np.load(ref / 'trials' / f'{name}_has{k}.npy')"
+        },
+        {
+          "line": 39,
+          "expression": "np.load(ref / 'neurons' / f'{name}_inclNeurons.npy')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/final_audit_validate_matlab.py",
+      "syntax": "passed",
+      "imports": [
+        "import sys, json",
+        "from pathlib import Path",
+        "import numpy as np",
+        "from scipy import io",
+        "from final_audit_core import covariance_basis, author_smooth, author_predictor, author_window"
+      ],
+      "file_reads": [
+        {
+          "line": 8,
+          "expression": "io.loadmat(ROOT / 'logs' / 'final_audit' / 'matlab_reference_fixture.mat')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/figure_style.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import matplotlib as mpl",
+        "from matplotlib import font_manager"
+      ],
+      "file_reads": [],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "scripts/extract_analysis_files.py",
+      "syntax": "passed",
+      "imports": [
+        "import io",
+        "import json",
+        "import tarfile",
+        "import zipfile",
+        "import hashlib",
+        "from pathlib import Path"
+      ],
+      "file_reads": [
+        {
+          "line": 20,
+          "expression": "tarfile.open(fileobj=stream, mode='r|*')"
+        },
+        {
+          "line": 35,
+          "expression": "archive.open('rb')"
+        },
+        {
+          "line": 41,
+          "expression": "zip_file.open('allData.tar')"
+        },
+        {
+          "line": 42,
+          "expression": "tarfile.open(fileobj=tar_stream, mode='r|')"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    },
+    {
+      "file": "src/final_audit_core.py",
+      "syntax": "passed",
+      "imports": [
+        "from pathlib import Path",
+        "import numpy as np",
+        "import pandas as pd",
+        "from scipy import sparse, signal, linalg, stats, ndimage"
+      ],
+      "file_reads": [
+        {
+          "line": 75,
+          "expression": "pd.read_csv(path / 'channels.brainLocation.tsv', sep='\\t')"
+        },
+        {
+          "line": 74,
+          "expression": "np.load(path / name)"
+        },
+        {
+          "line": 85,
+          "expression": "np.load(ref)"
+        }
+      ],
+      "historical_processed_reads": [],
+      "absolute_literals": [],
+      "absolute_path_disposition": "none"
+    }
+  ],
+  "native_matlab_stages": [
+    {
+      "file": "scripts/final_audit_lambda_sensitivity.m",
+      "root_resolution": "fileparts(fileparts(mfilename('fullpath')))",
+      "cache_execution": "Run through validated phase preflight/cache receipts in the PowerShell runner."
+    },
+    {
+      "file": "scripts/final_audit_late_vispm_native.m",
+      "root_resolution": "fileparts(fileparts(mfilename('fullpath')))",
+      "cache_execution": "Run through validated phase preflight/cache receipts in the PowerShell runner."
+    },
+    {
+      "file": "scripts/final_audit_matlab_fixture.m",
+      "root_resolution": "fileparts(fileparts(mfilename('fullpath')))",
+      "cache_execution": "Run through validated phase preflight/cache receipts in the PowerShell runner."
+    },
+    {
+      "file": "scripts/final_audit_rrr_phase1.m",
+      "root_resolution": "fileparts(fileparts(mfilename('fullpath')))",
+      "cache_execution": "Run through validated phase preflight/cache receipts in the PowerShell runner."
+    },
+    {
+      "file": "scripts/final_audit_rrr_phase2.m",
+      "root_resolution": "fileparts(fileparts(mfilename('fullpath')))",
+      "cache_execution": "Run through validated phase preflight/cache receipts in the PowerShell runner."
+    },
+    {
+      "file": "scripts/final_audit_rrr_phase3.m",
+      "root_resolution": "fileparts(fileparts(mfilename('fullpath')))",
+      "cache_execution": "Run through validated phase preflight/cache receipts in the PowerShell runner."
+    },
+    {
+      "file": "scripts/final_audit_rrr_phase4.m",
+      "root_resolution": "fileparts(fileparts(mfilename('fullpath')))",
+      "cache_execution": "Run through validated phase preflight/cache receipts in the PowerShell runner."
+    }
+  ],
+  "external_prerequisites": "STANDALONE_INSTALLATION.txt; pinned requirements; resources/reference_provenance.json",
+  "dynamic_tests": "See standalone_audit_evidence and the validation report. Syntax/I-O inspection does not substitute for actual execution."
+}

@@ -1,0 +1,6 @@
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_preflight.py --mode Rebuild
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_preprocess.py
+Running: C:\Program Files\MATLAB\R2024b\bin\matlab.exe -batch addpath('<PROJECT_ROOT>/scripts'); final_audit_matlab_fixture
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_validate_matlab.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_build_bank.py
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\scripts\final_audit_source_integrity.py

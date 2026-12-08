@@ -1,0 +1,13 @@
+{
+  "session": "Hench_2017-06-17",
+  "discovery_trials": 159,
+  "evaluation_trials": 167,
+  "train_eligible_units": 518,
+  "source_included_units": 647,
+  "source_only_units": 173,
+  "train_only_units": 44,
+  "rows": 25041,
+  "population_units": 184,
+  "elapsed_seconds": 4.71,
+  "subject_filter_applied": true
+}

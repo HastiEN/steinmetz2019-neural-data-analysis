@@ -1,0 +1,19 @@
+Distributed coding of choice, action, and engagement across the mouse brain 
+
+Nicholas A. Steinmetz1,3*, Peter Zatka-Haas2, Matteo Carandini1,4, Kenneth D. Harris2,4
+
+1Institute of Ophthalmology, 2Institute of Neurology, University College London, London, UK. 3Present address: Department of Biological Structure, University of Washington, Seattle, WA. 4These authors jointly supervised this work: Matteo Carandini, Kenneth D. Harris
+
+*To whom correspondence should be addressed. nick.steinmetz@gmail.com
+
+
+Supplementary Information Guide
+
+Supplementary Discussion: Additional interpretation of the data presentation in the main text. 
+Supplementary Table 1: Subjects included in the study
+Supplementary Table 2: Recording sessions
+Supplementary Table 3: Simultaneously recorded areas. 
+Supplementary Figure 1: Statistical tests to measure responsiveness in different task windows. 
+Supplementary Figure 2: Statistically responsive neurons by firing rate and waveform amplitude. 
+Supplementary Figure 3: Engagement Index differs between Go and Miss trials even for otherwise non-responsive neurons.  
+Supplementary Figure 4: Hypothetical circuit organization and dynamics. 

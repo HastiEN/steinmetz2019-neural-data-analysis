@@ -1,0 +1,228 @@
+{
+  "status": "scientific_analysis_completed_with_explicit_limits",
+  "raw_sessions": 39,
+  "mice": 10,
+  "train_only_eligible_units": 12164,
+  "full_model_CV_predictable_units": 3493,
+  "original_kernel_model": {
+    "Vision_bins_each": 90,
+    "Vision_groups": 6,
+    "Action_bins": 55,
+    "Choice_bins": 55,
+    "bin_s": 0.005,
+    "full_basis_fit_components": 200,
+    "full_CV_prefix_ranks": 50,
+    "exclusion_components": 75,
+    "residual_components": 18,
+    "full_folds": 5,
+    "nested_folds": 10,
+    "elastic_net_alpha": 0.5,
+    "lambda": 0.5,
+    "shared_basis_inner_CV": "not crossvalidated within odd trials, following author approach; even trials excluded"
+  },
+  "supplementary_VISpm_model": {
+    "Action_Choice_window_s": [
+      -0.25,
+      0.15
+    ],
+    "evaluation_window": "post-movement to +150ms, capped at stimulus+400ms",
+    "not_original_model": true
+  },
+  "source_integrity": {
+    "archive_md5_rechecked": "e7b684888dfdc350e5b6a4baf04221e0",
+    "files_hashed": 1159,
+    "author_repository_commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+    "glmnet_repository_commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+    "reference_verification": {
+      "steinmetz-et-al-2019": {
+        "commit": "9a0bea8f33e4f43b4881c5e5756aad21cdbb9920",
+        "url": "https://github.com/nsteinme/steinmetz-et-al-2019",
+        "files_verified": 206,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      },
+      "glmnet_matlab": {
+        "commit": "86c1b0366cbe040b996c2ab5151a5ac9e5aab6ed",
+        "url": "https://github.com/lachioma/glmnet_matlab",
+        "files_verified": 40,
+        "verification": "recorded pinned commit; distributed snapshot hashes verified (.git absent)"
+      }
+    },
+    "input_hashes_compared_with_pinned_snapshot": 1159,
+    "printed_paper_neuron_counts_identical_to_released_masks": false,
+    "interpretation": "Released inclusion vectors are verified as source files, but do not by themselves establish identical final paper unit membership. Regional count discrepancies are retained and quantified."
+  },
+  "numerical_checks": {
+    "status": "passed",
+    "sessions": 39,
+    "moment_cv_vs_direct_max_abs_error": 3.907985046680551e-14,
+    "raw_spike_baseline_max_abs_error": 1.4210854715202004e-14,
+    "source_masks_exact_sessions": 39,
+    "evaluation_trials_not_used_for_basis_or_ranking": true,
+    "independence_limit": "Legacy plots already viewed; new computational split is disjoint, not prospective blinding.",
+    "author_smoothing_lookahead_ms": 5,
+    "strict_smoothing_lookahead_ms": 0
+  },
+  "population_checks": {
+    "status": "passed",
+    "sessions_processed": 39,
+    "matched_primary_sessions": 35,
+    "matched_without_boundary_sessions": 34,
+    "joint_matched_sessions": 27,
+    "seeds": [
+      2026,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "same_population_across_conditions": true,
+    "sampling_without_replacement": true,
+    "contrast_count_equality_checked_every_seed": true,
+    "primary_seed_ids_equal_previous_verified_pipeline": true,
+    "windows": {
+      "pretrial_250_50ms": [
+        -0.25,
+        -0.05
+      ],
+      "engagement_200_0ms": [
+        -0.2,
+        0
+      ],
+      "legacy_100_0ms": [
+        -0.1,
+        0
+      ],
+      "visual_50_150ms": [
+        0.05,
+        0.15
+      ]
+    },
+    "paper_session_count_reason": "Not established. Exactly-10 boundary is a sensitivity, not a justified exclusion.",
+    "published_source_mask_use": "Exact released neuron masks for population figures; independent discovery-only eligibility for kernel example selection."
+  },
+  "artifact_checks": {
+    "status": "passed",
+    "selected_identity_checks": [
+      {
+        "panel": "figure_2abc",
+        "region": "SUB",
+        "session": "Moniz_2017-05-15",
+        "cluster_id": 594,
+        "original_id": 561
+      },
+      {
+        "panel": "figure_2abc",
+        "region": "VISpm",
+        "session": "Cori_2016-12-17",
+        "cluster_id": 1145,
+        "original_id": 952
+      },
+      {
+        "panel": "figure_2abc",
+        "region": "ZI",
+        "session": "Richards_2017-11-01",
+        "cluster_id": 791,
+        "original_id": 1013
+      },
+      {
+        "panel": "figure_4e",
+        "region": "MRN",
+        "session": "Tatum_2017-12-07",
+        "cluster_id": 892,
+        "original_id": 1029
+      },
+      {
+        "panel": "figure_4e",
+        "region": "MRN",
+        "session": "Radnitz_2017-01-09",
+        "cluster_id": 832,
+        "original_id": 478
+      },
+      {
+        "panel": "figure_4e",
+        "region": "SCm",
+        "session": "Tatum_2017-12-07",
+        "cluster_id": 651,
+        "original_id": 354
+      },
+      {
+        "panel": "figure_4e",
+        "region": "SCm",
+        "session": "Tatum_2017-12-07",
+        "cluster_id": 665,
+        "original_id": 405
+      },
+      {
+        "panel": "figure_4e",
+        "region": "MOs",
+        "session": "Radnitz_2017-01-10",
+        "cluster_id": 754,
+        "original_id": 123
+      },
+      {
+        "panel": "figure_4e",
+        "region": "MOs",
+        "session": "Radnitz_2017-01-08",
+        "cluster_id": 467,
+        "original_id": 968
+      },
+      {
+        "panel": "figure_4e",
+        "region": "CP",
+        "session": "Hench_2017-06-18",
+        "cluster_id": 1217,
+        "original_id": 686
+      },
+      {
+        "panel": "figure_4e",
+        "region": "CP",
+        "session": "Hench_2017-06-18",
+        "cluster_id": 440,
+        "original_id": 132
+      }
+    ],
+    "raw_raster_rows_checked": 1025,
+    "max_marker_time_error_s": 0.0,
+    "independent_CDF_curve_mean_max_error": 1.3904787294904963e-06,
+    "independent_CDF_curve_SEM_max_error": 6.293660952394475e-07,
+    "figure4_discovery_qualified": 8,
+    "figure4_evaluation_confirmed": 7,
+    "figure4_evaluation_failures": [
+      {
+        "session": "Hench_2017-06-18",
+        "cluster_id": 1217,
+        "heldout_Choice_ev": -0.0055595647617709965
+      }
+    ],
+    "figure4_evaluation_did_not_change_identities": true,
+    "lambda_path_Choice_EV_max_difference": 4.6134863474989185e-05,
+    "lambda_path_classifications_unchanged_for_checked_cells": true,
+    "SUB_decision": "Retain594;767 alternative not established as scientifically superior",
+    "VISpm_decision": "1145;late-window Action model supports the post-movement phenotype",
+    "not_claimed": [
+      "exact final paper session/unit membership",
+      "original example cell recovery",
+      "original random matching draws",
+      "paper-wide .33% false-positive calibration",
+      "original nested ANOVA",
+      "prospective blinding",
+      "causality"
+    ]
+  }
+}

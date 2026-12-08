@@ -1,0 +1,364 @@
+{
+  "status": "passed",
+  "sessions": 39,
+  "moment_cv_vs_direct_max_abs_error": 3.907985046680551e-14,
+  "raw_spike_baseline_max_abs_error": 1.4210854715202004e-14,
+  "source_masks_exact_sessions": 39,
+  "evaluation_trials_not_used_for_basis_or_ranking": true,
+  "independence_limit": "Legacy plots already viewed; new computational split is disjoint, not prospective blinding.",
+  "author_smoothing_lookahead_ms": 5,
+  "strict_smoothing_lookahead_ms": 0,
+  "session_checks": [
+    {
+      "session": "Cori_2016-12-14",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.2496518115340223
+    },
+    {
+      "session": "Cori_2016-12-17",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.0340348357357243
+    },
+    {
+      "session": "Cori_2016-12-18",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.133249893056586
+    },
+    {
+      "session": "Forssmann_2017-11-01",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.920016286153839
+    },
+    {
+      "session": "Forssmann_2017-11-02",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.9307404530706833
+    },
+    {
+      "session": "Forssmann_2017-11-04",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.849806733062451
+    },
+    {
+      "session": "Forssmann_2017-11-05",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.9705780215935533
+    },
+    {
+      "session": "Hench_2017-06-15",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.0832338956746526
+    },
+    {
+      "session": "Hench_2017-06-16",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.11723407236002
+    },
+    {
+      "session": "Hench_2017-06-17",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 1.9840323044298884
+    },
+    {
+      "session": "Hench_2017-06-18",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.0836242534406892
+    },
+    {
+      "session": "Lederberg_2017-12-05",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.115717158233565
+    },
+    {
+      "session": "Lederberg_2017-12-06",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 1.8150305178378403
+    },
+    {
+      "session": "Lederberg_2017-12-07",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 1.7698531208501436
+    },
+    {
+      "session": "Lederberg_2017-12-08",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.114353256901495
+    },
+    {
+      "session": "Lederberg_2017-12-09",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.0294237390360195
+    },
+    {
+      "session": "Lederberg_2017-12-10",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.0344071910012644
+    },
+    {
+      "session": "Lederberg_2017-12-11",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 1.9402550214371104
+    },
+    {
+      "session": "Moniz_2017-05-15",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.100036283155447
+    },
+    {
+      "session": "Moniz_2017-05-16",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.5996300150678735
+    },
+    {
+      "session": "Moniz_2017-05-18",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.5992431735251387
+    },
+    {
+      "session": "Muller_2017-01-07",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.0332479471420584
+    },
+    {
+      "session": "Muller_2017-01-08",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.033248260102937
+    },
+    {
+      "session": "Muller_2017-01-09",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.083249808626306
+    },
+    {
+      "session": "Radnitz_2017-01-08",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.0832539963124646
+    },
+    {
+      "session": "Radnitz_2017-01-09",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.0324495752503253
+    },
+    {
+      "session": "Radnitz_2017-01-10",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.0488347718388695
+    },
+    {
+      "session": "Radnitz_2017-01-11",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.333238162165003
+    },
+    {
+      "session": "Radnitz_2017-01-12",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 3.166452872552952
+    },
+    {
+      "session": "Richards_2017-10-29",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.069995328878349
+    },
+    {
+      "session": "Richards_2017-10-30",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.0400392470028237
+    },
+    {
+      "session": "Richards_2017-10-31",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 1.965227874006871
+    },
+    {
+      "session": "Richards_2017-11-01",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 1.8801846976770094
+    },
+    {
+      "session": "Richards_2017-11-02",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.0651586416544205
+    },
+    {
+      "session": "Tatum_2017-12-06",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 1.9002395281693225
+    },
+    {
+      "session": "Tatum_2017-12-07",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.297421947943519
+    },
+    {
+      "session": "Tatum_2017-12-08",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.100148678976211
+    },
+    {
+      "session": "Tatum_2017-12-09",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 2.184475941922983
+    },
+    {
+      "session": "Theiler_2017-10-11",
+      "source_trial_masks_equal": true,
+      "source_unit_mask_equal": true,
+      "literal_matlab_flags_equal": true,
+      "native_design_direction_check": true,
+      "finite_nonnegative_population_rates": true,
+      "minimum_eligible_stimulus_gap_s": 1.8894128402787373
+    }
+  ]
+}

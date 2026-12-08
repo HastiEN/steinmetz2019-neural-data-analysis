@@ -1,0 +1,16 @@
+{
+  "totals": {
+    "included_trials": 9538,
+    "valid_trials": 6474,
+    "source_NoGo_trials": 2775,
+    "source_NoGo_with_interval_overlap": 15,
+    "source_Go_trials": 3699,
+    "Go_final_choice_disagrees": 223,
+    "positive_feedback_unilateral_Go": 1763,
+    "positive_feedback_initial_incorrect": 3,
+    "initial_correct_final_negative_feedback": 31,
+    "passive_events": 4370,
+    "passive_events_with_interval_overlap": 634
+  },
+  "interpretation": "Released first-onset conditions are preserved. Physical interval overlap and final registered choice are distinct diagnostics. Correct rasters require unilateral stimulus, initial movement in the correct direction and positive feedback; this stricter display conjunction is documented."
+}

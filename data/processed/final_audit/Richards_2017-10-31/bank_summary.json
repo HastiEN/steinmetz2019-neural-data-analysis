@@ -1,0 +1,13 @@
+{
+  "session": "Richards_2017-10-31",
+  "discovery_trials": 85,
+  "evaluation_trials": 89,
+  "train_eligible_units": 225,
+  "source_included_units": 281,
+  "source_only_units": 82,
+  "train_only_units": 26,
+  "rows": 12364,
+  "population_units": 99,
+  "elapsed_seconds": 1.13,
+  "subject_filter_applied": true
+}

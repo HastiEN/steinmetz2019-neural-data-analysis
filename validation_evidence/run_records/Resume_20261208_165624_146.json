@@ -1,0 +1,85 @@
+{
+  "mode": "Resume",
+  "stages": [
+    {
+      "started_utc": "2026-12-08T16:56:24.1474536Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_preflight.py",
+        "--mode",
+        "Resume"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:25.1000581Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:25.1006018Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_preprocess.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:27.3650011Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:27.3694405Z",
+      "arguments": [
+        "-batch",
+        "addpath('<PROJECT_ROOT>/scripts'); final_audit_matlab_fixture"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:40.9436075Z",
+      "executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:40.9443675Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_validate_matlab.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:56:42.6253553Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:56:42.6269953Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_build_bank.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:57:10.7908000Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:57:10.7916526Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_source_integrity.py"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:57:34.0503229Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:57:34.0512798Z",
+      "arguments": [
+        "<PROJECT_ROOT>\\scripts\\final_audit_cache.py",
+        "full"
+      ],
+      "exit_code": 0,
+      "finished_utc": "2026-12-08T16:57:35.2487524Z",
+      "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "started_utc": "2026-12-08T16:57:35.2491980Z",
+      "arguments": [
+        "-batch",
+        "addpath('<PROJECT_ROOT>/scripts'); final_audit_rrr_phase1"
+      ],
+      "exit_code": -1,
+      "finished_utc": "2026-12-08T17:09:32.0382331Z",
+      "executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe"
+    }
+  ],
+  "error": "Stage failed with exit code -1",
+  "full_rebuild_executed": false,
+  "status": "failed"
+}

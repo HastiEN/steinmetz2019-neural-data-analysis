@@ -1,0 +1,116 @@
+STEINMETZ2019 STANDALONE SUBMISSION — INSTALLATION AND EXECUTION
+
+This is a complete code-and-results submission, not a bundle of the 8.86-GB
+raw dataset or proprietary MATLAB. No historical processed files or .git
+directories are required. The scientific limitations in the PDF remain valid.
+
+1. Supported/tested runtime
+   Windows x64, PowerShell 7 (pwsh), Python 3.13.9, MATLAB R2024b with a working
+   license and Signal Processing Toolbox (gausswin). Other operating systems,
+   MATLAB releases and a second physical computer are not independently tested.
+   Report generation requires the standard Windows Arial fonts. Python package
+   versions are pinned in the two requirements-final-audit*.txt files.
+
+2. Python, from the extracted submission root in PowerShell
+   py -3.13 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements-final-audit.txt -r requirements-final-audit-report.txt
+   .\.venv\Scripts\python.exe scripts/final_audit_preflight.py --mode Review
+   .\RUN_FINAL_SCIENTIFIC_AUDIT.ps1 -Mode Review
+
+   A pre-existing environment can be supplied with -Python C:\path\python.exe.
+   All dependencies are still checked. Notebook generators use their own
+   submission root, so a stale IPM_PROJECT_ROOT environment variable cannot
+   silently redirect a runner execution to another project. Interactive
+   notebooks can use IPM_PROJECT_ROOT explicitly; each prints its actual root.
+
+3. Author code and glmnet
+   Both pinned source snapshots, licenses and the Windows glmnetMex.mexw64 are
+   included under references/. No cloning or network fetch is needed to review
+   or rebuild with those snapshots. resources/reference_provenance.json records
+   commit IDs and SHA-256 for every distributed reference file. With .git absent,
+   verification proves equality to the release snapshot and preserves the
+   recorded commit provenance; it does not pretend to run git rev-parse.
+
+   Install/license MATLAB separately. Set its location if not found on PATH:
+   $env:IPM_MATLAB='C:\Program Files\MATLAB\R2024b\bin\matlab.exe'
+   or pass -Matlab C:\path\matlab.exe to the runner.
+
+   The provided glmnet binary was executed successfully on the tested R2024b
+   installation. A compiler is unnecessary for that supported configuration.
+   For another MATLAB/architecture, rebuild a compatible binary using the pinned
+   repository's README and a supported Fortran toolchain, then record new binary
+   hashes/provenance, adapt the explicit supported-release assertion as part of
+   that separate port, and rerun the native numerical fixture. Such a port is not
+   validated by this release. Do not silently substitute MATLAB lassoglm or a
+   different Python regression implementation.
+
+4. Original dataset — required for Validate, Resume and Rebuild
+   Paper/data: doi:10.1038/s41586-019-1787-x; doi:10.6084/m9.figshare.9598406.
+   Archive URL: https://ndownloader.figshare.com/files/17387882
+   Exact file: data/original/spikeAndBehavioralData.zip
+   Size: 8,862,131,563 bytes; MD5: e7b684888dfdc350e5b6a4baf04221e0.
+
+   .\.venv\Scripts\python.exe scripts/final_audit_download.py
+   .\.venv\Scripts\python.exe scripts/extract_analysis_files.py
+
+   The download utility supports resuming .zip.part and fails on checksum errors.
+   Keep the verified original archive for the independent MD5 check. Extraction
+   streams the nested TARs into data/original/sessions/<mouse_date>/. The input
+   hash manifest verifies every used raw array/table and released source asset.
+   This input layout contains all 39 published sessions. Do not fabricate absent
+   trials, infer missing spikes from plots, or copy historical author_aligned
+   tables into the submission. Preprocessing derives trial tables anew from raw
+   trial/wheel arrays and the released behavioral masks.
+
+5. Execution modes
+   Review: executes the three review notebooks and generates the report from
+   bundled outputs. Missing raw checks are explicitly SKIPPED. It does not fit
+   models or establish a raw-data rebuild. It works without the dataset/MATLAB.
+
+   Validate: requires original raw inputs and complete computational banks and
+   model caches. Verifies source hashes, cache fingerprints, raw invariants and
+   final artifacts, then compares scientific outputs with the frozen v2 baseline.
+   It fails with instructions to use Resume if computational caches are omitted.
+
+   Resume: checks prerequisites, generates raw-derived preprocessing, rebuilds
+   any incomplete/stale bank, validates native caches and computes missing/stale
+   fits, then performs population analysis, frozen comparisons and validation.
+   An invalid bank invalidates all dependent full/exclusion/nested/kernel fits.
+   The supplementary late VISpm stage is recomputed rather than blindly cached.
+   A native fitting launch is skipped only when every required output has passed
+   structural/signature validation and its plan has zero pending outputs. This
+   is explicitly recorded as cache_reused, never as new fitting. Rebuild rejects
+   an unexpected zero-work native stage rather than claiming a scratch run.
+
+   Rebuild: after preflight, archives derived data, figures, logs and deliverables
+   under work/final_audit_runs, then executes all computational stages from raw
+   inputs. Raw inputs, immutable reference results and source snapshots are kept.
+   It takes substantially longer than Review/Validate and needs adequate disk
+   space for banks and archived runs. No success is recorded until every required
+   stage, numerical comparison and notebook/report execution completes.
+
+   .\RUN_FINAL_SCIENTIFIC_AUDIT.ps1 -Mode Validate
+   .\RUN_FINAL_SCIENTIFIC_AUDIT.ps1 -Mode Resume
+   .\RUN_FINAL_SCIENTIFIC_AUDIT.ps1 -Mode Rebuild
+
+   Static preflight verifies Python, MATLAB executable, glmnet/source snapshots,
+   fonts, raw-file availability and mode-specific caches. The mandatory native
+   fixture then actually executes MATLAB, gausswin and glmnet before model fitting.
+   work/run_records/*.json records mode, completed stages, exit codes and failure
+   reasons. Failed/missing stages never receive full_rebuild_executed=true.
+
+6. Scientific interpretation stays unchanged
+   CP 1217 failed independent even-trial evaluation and remains visibly marked.
+   35 versus 34 sessions is unresolved; omitting the exactly-10-trial Radnitz
+   session is a sensitivity, not a recovered author rule. Bases are learned on
+   all odd trials, not within inner folds; historical plots were already viewed.
+   The paper-wide 0.33% false-positive calibration and original nested ANOVA were
+   not rerun. The extra VISpm late-window model is supplementary. See the PDF for
+   the full limits. Expected/frozen results are only regression comparisons;
+   they are never inserted into model fits or used to force response patterns.
+
+Read the accompanying STANDALONE_VALIDATION_REPORT.txt for tests actually executed in this audit,
+including any failed attempts and limitations. PACKAGE_SHA256.json verifies every
+bundled file except itself. The ZIP has a separate SHA-256 checksum file.
+The ZIP contains COMPUTATIONAL_VALIDATION_REPORT.txt and run evidence; the
+accompanying report additionally records the final archive's smoke tests/SHA-256.

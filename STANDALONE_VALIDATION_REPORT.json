@@ -1,0 +1,238 @@
+{
+  "status": "passed_with_explicit_scope_limits",
+  "archive": {
+    "status": "passed",
+    "archive_sha256": "0e3205abe9a59d0cf16efaa01abaf0810d3ed4259d7edc8489ca5b99fd999800",
+    "archive_bytes": 136837744,
+    "members": 1111,
+    "all_member_checksums_verified": true,
+    "exact_final_zip_extracted_and_tested": true,
+    "extraction_path_contains_spaces": true,
+    "stale_environment_root_did_not_redirect_notebooks": true,
+    "no_git_metadata_required": true,
+    "no_historical_processed_files_present": true,
+    "modes": [
+      {
+        "mode": "Review",
+        "exit_code": 0,
+        "status": "passed",
+        "expectation_met": true,
+        "scope": "Python-only review with explicit raw skips",
+        "receipt": "Review_20261208_174113_063.json"
+      },
+      {
+        "mode": "Validate",
+        "exit_code": 1,
+        "status": "failed",
+        "expectation_met": true,
+        "scope": "expected prerequisite failure; raw archive/arrays absent",
+        "receipt": "Validate_20261208_174128_135.json"
+      },
+      {
+        "mode": "Resume",
+        "exit_code": 1,
+        "status": "failed",
+        "expectation_met": true,
+        "scope": "expected prerequisite failure; raw archive/arrays absent",
+        "receipt": "Resume_20261208_174129_636.json"
+      },
+      {
+        "mode": "Rebuild",
+        "exit_code": 1,
+        "status": "failed",
+        "expectation_met": true,
+        "scope": "expected prerequisite failure; raw archive/arrays absent",
+        "receipt": "Rebuild_20261208_174131_092.json"
+      }
+    ],
+    "review_notebooks": [
+      {
+        "file": "01_inspect_data.ipynb",
+        "executed_cells": 4,
+        "errors": 0,
+        "raw_checks_explicitly_skipped": true
+      },
+      {
+        "file": "02_analysis_walkthrough.ipynb",
+        "executed_cells": 7,
+        "errors": 0,
+        "raw_checks_explicitly_skipped": false
+      },
+      {
+        "file": "03_final_scientific_audit.ipynb",
+        "executed_cells": 12,
+        "errors": 0,
+        "raw_checks_explicitly_skipped": true
+      }
+    ],
+    "missing_data_rebuild_preserved_bundled_results": true,
+    "scope_limit": "This final-archive smoke test reused the same pinned Windows Python environment. Positive full-data mode results and real native recovery tests are recorded separately."
+  },
+  "computational": {
+    "status": "passed",
+    "mode_receipts": {
+      "Review": {
+        "status": "passed",
+        "stages": 5
+      },
+      "Validate": {
+        "status": "passed",
+        "stages": 11
+      },
+      "Resume": {
+        "status": "passed",
+        "stages": 37
+      },
+      "Rebuild": {
+        "status": "passed",
+        "stages": 37
+      }
+    },
+    "full_rebuild_executed": true,
+    "resume_verified_cache_hits": {
+      "full": 39,
+      "exclude": 156,
+      "nested": 156,
+      "kernels": 39
+    },
+    "native_files_compared": 390,
+    "native_max_abs_error": 0.0,
+    "scientific_assets_compared": 96,
+    "regenerated_assets_byte_identical": 88,
+    "numeric_max_abs_error": 0.0,
+    "canonical_delivered_scientific_assets_preserved": 96,
+    "raw_arrays_verified_after_fresh_archive_extraction": 936,
+    "actual_runtime": "Windows, Python 3.13.9 with pinned packages, MATLAB 24.2.0.2712019 (R2024b), pinned glmnet Windows MEX",
+    "scope_note": "Clean scratch pipeline completed before the final cache-hit dispatch improvement. The final controller was then exercised on real missing-output recovery, verified cache hits and the Rebuild zero-work guard. A second entire 39-session scratch pass after that controller-only change was not repeated.",
+    "not_executed": [
+      "new 8.86-GB network transfer",
+      "positive full dependency installation in another clean environment",
+      "second computer/OS",
+      "paper-wide false-positive calibration",
+      "original nested ANOVA"
+    ]
+  },
+  "native_dispatch": {
+    "zero_plan_skipped_native_fit": true,
+    "status": "passed",
+    "scope": "Real Native-Phase integration on one removed model output among 39 valid session banks, not a second complete scratch rebuild",
+    "nonzero_plan_executed_native_fit": true,
+    "rebuild_zero_work_guard_rejected": true,
+    "stages": [
+      {
+        "finished_utc": "2026-12-08T17:23:19.1730936Z",
+        "arguments": [
+          "D:\\IPM-PROJECT\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+          "full"
+        ],
+        "started_utc": "2026-12-08T17:23:17.5339871Z",
+        "executable": "D:\\IPM-PROJECT\\.venv\\Scripts\\python.exe",
+        "exit_code": 0
+      },
+      {
+        "finished_utc": "2026-12-08T17:24:11.5064050Z",
+        "arguments": [
+          "-batch",
+          "addpath('<PROJECT_ROOT>/work/standalone_audit_evidence/cache_fault_case/scripts'); final_audit_rrr_phase1"
+        ],
+        "started_utc": "2026-12-08T17:23:19.1918073Z",
+        "executable": "C:\\Program Files\\MATLAB\\R2024b\\bin\\matlab.exe",
+        "exit_code": 0
+      },
+      {
+        "finished_utc": "2026-12-08T17:24:12.9049430Z",
+        "arguments": [
+          "D:\\IPM-PROJECT\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+          "full",
+          "--seal"
+        ],
+        "started_utc": "2026-12-08T17:24:11.5080682Z",
+        "executable": "D:\\IPM-PROJECT\\.venv\\Scripts\\python.exe",
+        "exit_code": 0
+      },
+      {
+        "finished_utc": "2026-12-08T17:24:13.8887928Z",
+        "arguments": [
+          "D:\\IPM-PROJECT\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+          "full"
+        ],
+        "started_utc": "2026-12-08T17:24:12.9061088Z",
+        "executable": "D:\\IPM-PROJECT\\.venv\\Scripts\\python.exe",
+        "exit_code": 0
+      },
+      {
+        "execution": "cache_reused",
+        "phase": "full",
+        "validated_outputs": 39,
+        "computed_outputs": 0,
+        "exit_code": 0
+      },
+      {
+        "finished_utc": "2026-12-08T17:24:14.8156094Z",
+        "arguments": [
+          "D:\\IPM-PROJECT\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+          "full",
+          "--seal"
+        ],
+        "started_utc": "2026-12-08T17:24:13.8983822Z",
+        "executable": "D:\\IPM-PROJECT\\.venv\\Scripts\\python.exe",
+        "exit_code": 0
+      },
+      {
+        "finished_utc": "2026-12-08T17:24:15.7334417Z",
+        "arguments": [
+          "D:\\IPM-PROJECT\\work\\standalone_audit_evidence\\cache_fault_case\\scripts\\final_audit_cache.py",
+          "full"
+        ],
+        "started_utc": "2026-12-08T17:24:14.8164682Z",
+        "executable": "D:\\IPM-PROJECT\\.venv\\Scripts\\python.exe",
+        "exit_code": 0
+      }
+    ],
+    "recovered_full_cv_max_abs_error": 0.0
+  },
+  "artifact_QA": {
+    "status": "passed",
+    "notebooks": [
+      {
+        "file": "01_inspect_data.ipynb",
+        "executed_cells": 4,
+        "errors": 0
+      },
+      {
+        "file": "02_analysis_walkthrough.ipynb",
+        "executed_cells": 7,
+        "errors": 0
+      },
+      {
+        "file": "03_final_scientific_audit.ipynb",
+        "executed_cells": 12,
+        "errors": 0
+      }
+    ],
+    "all_profiles_manifest_hashes_match": true,
+    "figure_PDFs_render_pixel_identical": [
+      "extended_data_6b.pdf",
+      "figure_2abc.pdf",
+      "figure_2abc_SUB767_alternative.pdf",
+      "figure_4e.pdf",
+      "figure_5a.pdf",
+      "kernel_components.pdf",
+      "population_sensitivity.pdf",
+      "source_ED6b_comparison.pdf"
+    ],
+    "report_pages_render_pixel_identical_to_previously_visually_reviewed": 6,
+    "unchanged_mathematical_fitting_core_and_figure_source": [
+      "src/final_audit_core.py",
+      "scripts/final_audit_figures.py",
+      "scripts/final_audit_rrr_phase1.m",
+      "scripts/final_audit_rrr_phase2.m",
+      "scripts/final_audit_rrr_phase3.m",
+      "scripts/final_audit_rrr_phase4.m",
+      "scripts/final_audit_late_vispm_native.m",
+      "scripts/final_audit_lambda_sensitivity.m"
+    ],
+    "scope": "Final computed figures/report and notebook consistency; original six report pages were visually inspected in the earlier audit and current renders are pixel-identical."
+  },
+  "report_sha256": "01c542c3f8510060e8e972019dc79b6e6d42e933e3efcb03531aa4585418f248"
+}

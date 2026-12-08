@@ -1,0 +1,126 @@
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:62: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  ld=io.loadmat(late/'bank.mat');lb=io.loadmat(BASE/'late_vispm'/'residual_bases.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:62: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  ld=io.loadmat(late/'bank.mat');lb=io.loadmat(BASE/'late_vispm'/'residual_bases.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+<PROJECT_ROOT>\scripts\final_audit_evaluate_locked.py:34: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+        That means the default return type will be a sparse array.
+        Unless you use * instead of @, ** for matrix power, or you depend
+        on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+        See the spmatrix to sparray migration guide for details.
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+        
+  d=io.loadmat(folder/'kernel_bank.mat');K=io.loadmat(folder/'rrr_kernels_full.mat')
+region              session  cluster_id       selected_panel  heldout_full_ev  heldout_Choice_ev  raw_pre_contra_change  raw_pre_ipsi_change
+ VISpm      Cori_2016-12-17        1097 comparison_candidate           0.3854            -0.0156                12.8947               5.2381
+ VISpm      Cori_2016-12-17        1145          figure_2abc           0.5137             0.0029                34.7368               5.0000
+   SUB Forssmann_2017-11-02         767          figure_2abc           0.0528             0.0000                29.6667              34.6154
+    CP     Hench_2017-06-18         440            figure_4e           0.3694             0.0329                 5.3125              13.7500
+    CP     Hench_2017-06-18        1217            figure_4e           0.1144            -0.0056                18.5938               9.0000
+   SUB     Moniz_2017-05-15         594 comparison_candidate           0.1513             0.0005                38.9286              36.1111
+   MOs   Radnitz_2017-01-08         467            figure_4e           0.3552             0.0481                 1.1842              16.2500
+   MRN   Radnitz_2017-01-09         832            figure_4e           0.2952             0.0826                38.0769               6.2500
+   MOs   Radnitz_2017-01-10         754            figure_4e           0.4615             0.0901                30.9259               8.2000
+    CP   Radnitz_2017-01-12        1025 comparison_candidate           0.1094             0.0162               -18.4615              -1.1111
+    ZI  Richards_2017-11-01         791          figure_2abc           0.2963             0.0531                47.3529               3.8889
+   SCm     Tatum_2017-12-07         651            figure_4e           0.3052             0.0732                35.0000               1.8519
+   SCm     Tatum_2017-12-07         665            figure_4e           0.1060             0.0413                25.0000              -3.5185
+   MRN     Tatum_2017-12-07         892            figure_4e           0.0764             0.0661                28.1818              -9.4444
+{
+  "status": "completed",
+  "selection_lock_sha256": "7a52e4e2c3c8616c242f8641c7f4ef1aa2b8047d0e85c5868db61f7e2d317678",
+  "selection_unchanged_after_evaluation": true,
+  "figure4_selected": 8,
+  "figure4_heldout_Choice_above_2pct": 7,
+  "figure4_not_confirmed_heldout": [
+    {
+      "session": "Hench_2017-06-18",
+      "cluster_id": 1217,
+      "heldout_Choice_ev": -0.0055595647617709965
+    }
+  ],
+  "note": "No reselection is permitted based on these evaluation results. Low or negative held-out EV remains a reported result; the paper false-positive rate is not transferred to this new split/cohort."
+}

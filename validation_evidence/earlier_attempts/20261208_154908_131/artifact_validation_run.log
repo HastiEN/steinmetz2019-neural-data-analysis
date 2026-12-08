@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "raw_raster_rows_checked": 1025,
+  "max_marker_time_error_s": 0.0,
+  "independent_CDF_curve_mean_max_error": 1.3904787294904963e-06,
+  "independent_CDF_curve_SEM_max_error": 6.293660952394475e-07,
+  "figure4_discovery_qualified": 8,
+  "figure4_evaluation_confirmed": 7,
+  "figure4_evaluation_failures": [
+    {
+      "session": "Hench_2017-06-18",
+      "cluster_id": 1217,
+      "heldout_Choice_ev": -0.0055595647617709965
+    }
+  ],
+  "figure4_evaluation_did_not_change_identities": true,
+  "lambda_path_Choice_EV_max_difference": 4.6134863474989185e-05,
+  "lambda_path_classifications_unchanged_for_checked_cells": true,
+  "SUB_decision": "Retain594;767 alternative not established as scientifically superior",
+  "VISpm_decision": "1145;late-window Action model supports the post-movement phenotype",
+  "not_claimed": [
+    "exact final paper session/unit membership",
+    "original example cell recovery",
+    "original random matching draws",
+    "paper-wide .33% false-positive calibration",
+    "original nested ANOVA",
+    "prospective blinding",
+    "causality"
+  ]
+}

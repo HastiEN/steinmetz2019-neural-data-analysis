@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "notebooks": [
+    {
+      "file": "01_inspect_data.ipynb",
+      "executed_cells": 4,
+      "errors": 0
+    },
+    {
+      "file": "02_analysis_walkthrough.ipynb",
+      "executed_cells": 7,
+      "errors": 0
+    },
+    {
+      "file": "03_final_scientific_audit.ipynb",
+      "executed_cells": 12,
+      "errors": 0
+    }
+  ],
+  "all_profiles_manifest_hashes_match": true,
+  "figure_PDFs_render_pixel_identical": [
+    "extended_data_6b.pdf",
+    "figure_2abc.pdf",
+    "figure_2abc_SUB767_alternative.pdf",
+    "figure_4e.pdf",
+    "figure_5a.pdf",
+    "kernel_components.pdf",
+    "population_sensitivity.pdf",
+    "source_ED6b_comparison.pdf"
+  ],
+  "report_pages_render_pixel_identical_to_previously_visually_reviewed": 6,
+  "unchanged_mathematical_fitting_core_and_figure_source": [
+    "src/final_audit_core.py",
+    "scripts/final_audit_figures.py",
+    "scripts/final_audit_rrr_phase1.m",
+    "scripts/final_audit_rrr_phase2.m",
+    "scripts/final_audit_rrr_phase3.m",
+    "scripts/final_audit_rrr_phase4.m",
+    "scripts/final_audit_late_vispm_native.m",
+    "scripts/final_audit_lambda_sensitivity.m"
+  ],
+  "scope": "Final computed figures/report and notebook consistency; original six report pages were visually inspected in the earlier audit and current renders are pixel-identical."
+}

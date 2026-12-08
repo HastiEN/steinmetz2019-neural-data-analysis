@@ -1,0 +1,8 @@
+* -text
+references/** linguist-vendored=true
+resources/** linguist-vendored=true
+data/** linguist-generated=true
+figures/** linguist-generated=true
+logs/** linguist-generated=true
+validation_evidence/** linguist-generated=true
+reference_results/** linguist-generated=true

@@ -1,0 +1,7 @@
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\work\standalone_audit_evidence\cache_fault_case\scripts\final_audit_cache.py full
+Running: C:\Program Files\MATLAB\R2024b\bin\matlab.exe -batch addpath('<PROJECT_ROOT>/work/standalone_audit_evidence/cache_fault_case/scripts'); final_audit_rrr_phase1
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\work\standalone_audit_evidence\cache_fault_case\scripts\final_audit_cache.py full --seal
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\work\standalone_audit_evidence\cache_fault_case\scripts\final_audit_cache.py full
+Verified cache hit: full, 39 outputs; no MATLAB fit launched.
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\work\standalone_audit_evidence\cache_fault_case\scripts\final_audit_cache.py full --seal
+Running: <PROJECT_ROOT>\.venv\Scripts\python.exe <PROJECT_ROOT>\work\standalone_audit_evidence\cache_fault_case\scripts\final_audit_cache.py full

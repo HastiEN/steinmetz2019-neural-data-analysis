@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "faults": [
+    {
+      "fault": "missing events.csv",
+      "rejected": true,
+      "reason": "ValueError: missing/empty events.csv"
+    },
+    {
+      "fault": "missing population_units.csv",
+      "rejected": true,
+      "reason": "ValueError: missing/empty population_units.csv"
+    },
+    {
+      "fault": "missing event_rates.npy",
+      "rejected": true,
+      "reason": "ValueError: missing/empty event_rates.npy"
+    },
+    {
+      "fault": "missing baseline_estimators.npz",
+      "rejected": true,
+      "reason": "ValueError: missing/empty baseline_estimators.npz"
+    },
+    {
+      "fault": "missing units.csv",
+      "rejected": true,
+      "reason": "ValueError: missing/empty units.csv"
+    },
+    {
+      "fault": "missing kernel_bank.mat",
+      "rejected": true,
+      "reason": "ValueError: missing/empty kernel_bank.mat"
+    },
+    {
+      "fault": "missing trials.csv",
+      "rejected": true,
+      "reason": "ValueError: missing/empty trials.csv"
+    },
+    {
+      "fault": "missing discovery_metrics.npz",
+      "rejected": true,
+      "reason": "ValueError: missing/empty discovery_metrics.npz"
+    },
+    {
+      "fault": "missing covariance.npz",
+      "rejected": true,
+      "reason": "ValueError: missing/empty covariance.npz"
+    },
+    {
+      "fault": "corrupt kernel_bank.mat",
+      "rejected": true,
+      "reason": "MatReadError: Mat file appears to be truncated"
+    },
+    {
+      "fault": "corrupt event_rates.npy",
+      "rejected": true,
+      "reason": "ValueError: This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`."
+    },
+    {
+      "fault": "corrupt baseline_estimators.npz",
+      "rejected": true,
+      "reason": "ValueError: This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`."
+    },
+    {
+      "fault": "corrupt discovery_metrics.npz",
+      "rejected": true,
+      "reason": "ValueError: This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`."
+    },
+    {
+      "fault": "corrupt covariance.npz",
+      "rejected": true,
+      "reason": "ValueError: This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`."
+    }
+  ],
+  "real_automatic_recomputation": "Executed on a complete copied session bank after removing baseline_estimators.npz while bank_summary.json remained.",
+  "rebuilt_design_responses_ids_and_baselines_exactly_equal": true,
+  "truncated_and_nonfinite_native_model_MAT_rejected": true,
+  "scope": "Isolated one-session bank recovery; no selected scientific outputs or original raw arrays were modified."
+}
